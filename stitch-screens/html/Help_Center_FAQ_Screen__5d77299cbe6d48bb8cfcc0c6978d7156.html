@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<title>Trung tâm trợ giúp</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Header Section -->
+<div class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center p-4 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Trung tâm trợ giúp</h1>
+</div>
+<!-- Search Bar -->
+<div class="px-4 pb-4">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-slate-200/50 dark:bg-slate-800/50 overflow-hidden">
+<div class="text-slate-500 dark:text-slate-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:outline-none focus:ring-0 h-full placeholder:text-slate-500 dark:placeholder:text-slate-400 px-3 text-base font-normal" placeholder="Tìm kiếm trợ giúp" value=""/>
+</div>
+</label>
+</div>
+</div>
+<!-- Popular Topics Grid -->
+<section class="mt-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight px-4 pb-3 pt-4">Chủ đề phổ biến</h3>
+<div class="grid grid-cols-2 gap-3 px-4">
+<div class="flex flex-col gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 items-start shadow-sm transition-all hover:border-primary/50">
+<div class="text-primary bg-primary/10 p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-sm font-bold">Tài khoản</h2>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 items-start shadow-sm transition-all hover:border-primary/50">
+<div class="text-primary bg-primary/10 p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">storefront</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-sm font-bold">Đăng ký cửa hàng</h2>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 items-start shadow-sm transition-all hover:border-primary/50">
+<div class="text-primary bg-primary/10 p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">grade</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-sm font-bold">Đánh giá &amp; Xếp hạng</h2>
+</div>
+<div class="flex flex-col gap-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 items-start shadow-sm transition-all hover:border-primary/50">
+<div class="text-primary bg-primary/10 p-2 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-sm font-bold">Quyền riêng tư</h2>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="mt-6 mb-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight px-4 pb-3">Câu hỏi thường gặp</h3>
+<div class="px-4 space-y-2">
+<!-- FAQ Item 1 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-slate-900 dark:text-slate-100 font-medium">Làm sao để thêm quán mới?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-slate-900 dark:text-slate-100 font-medium">Làm thế nào để báo cáo thông tin sai?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-slate-900 dark:text-slate-100 font-medium">Làm sao để xóa tài khoản?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+<button class="w-full flex items-center justify-between p-4 text-left">
+<span class="text-slate-900 dark:text-slate-100 font-medium">Chính sách bảo mật là gì?</span>
+<span class="material-symbols-outlined text-slate-400">expand_more</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Support Contact Link -->
+<div class="px-4 text-center mt-6">
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Bạn không tìm thấy câu trả lời?</p>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline transition-all" href="#">
+<span class="material-symbols-outlined text-xl">headset_mic</span>
+            Liên hệ chúng tôi
+        </a>
+</div>
+<!-- Floating Action Button (Alternative Contact Method) -->
+<div class="fixed bottom-24 right-4">
+<button class="bg-primary text-white size-14 rounded-full shadow-lg flex items-center justify-center hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">chat</span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pb-6 pt-2 z-20">
+<div class="flex gap-2 max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">search</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">help</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Hỗ trợ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Cá nhân</p>
+</a>
+</div>
+</div>
+</body></html>

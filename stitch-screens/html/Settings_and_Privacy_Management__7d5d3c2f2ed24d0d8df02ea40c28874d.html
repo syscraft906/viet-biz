@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto bg-white dark:bg-background-dark shadow-xl overflow-x-hidden">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-background-dark p-4 border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Cài đặt &amp; Quyền riêng tư</h2>
+</div>
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Category: Tài khoản -->
+<div class="px-4 py-3">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2">Tài khoản</h3>
+<div class="space-y-1 bg-white dark:bg-background-dark rounded-xl">
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Chỉnh sửa hồ sơ</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">shield_lock</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Bảo mật</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Category: Tùy chỉnh -->
+<div class="px-4 py-3">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2">Tùy chỉnh</h3>
+<div class="space-y-1 bg-white dark:bg-background-dark rounded-xl">
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">language</span>
+</div>
+<div class="flex-1 text-left">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Ngôn ngữ</p>
+<p class="text-slate-500 text-xs">Tiếng Việt</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+<div class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">dark_mode</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Chế độ tối</p>
+<div class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Category: Quyền riêng tư -->
+<div class="px-4 py-3">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2">Quyền riêng tư</h3>
+<div class="space-y-1 bg-white dark:bg-background-dark rounded-xl">
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Quyền vị trí</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">database</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Quản lý dữ liệu</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Category: Hỗ trợ -->
+<div class="px-4 py-3">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2">Hỗ trợ</h3>
+<div class="space-y-1 bg-white dark:bg-background-dark rounded-xl">
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">help</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Trung tâm trợ giúp</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+<button class="w-full flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800 last:border-0">
+<div class="flex items-center justify-center rounded-lg bg-primary/10 text-primary shrink-0 size-10">
+<span class="material-symbols-outlined">info</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium flex-1 text-left">Về VietBiz</p>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Logout Button -->
+<div class="px-4 pt-8 pb-4">
+<button class="w-full flex items-center justify-center gap-2 bg-red-50 dark:bg-red-950/20 text-red-600 dark:text-red-400 font-bold py-4 rounded-xl border border-red-100 dark:border-red-900/50 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">logout</span>
+<span>Đăng xuất</span>
+</button>
+<p class="text-center text-slate-400 dark:text-slate-600 text-xs mt-6">Phiên bản 2.4.0 (VietBiz Vietnam)</p>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-20 max-w-[430px] mx-auto border-t border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-background-dark/80 backdrop-blur-lg px-4 pb-6 pt-3">
+<div class="flex justify-between items-center">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-none">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">search</span>
+<p class="text-[10px] font-medium leading-none">Tìm kiếm</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-none">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<p class="text-[10px] font-medium leading-none">Cài đặt</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

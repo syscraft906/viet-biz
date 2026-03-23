@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Business Owner Dashboard</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container (iOS Mobile Form Factor) -->
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl">
+<!-- Header -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">menu</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Business Center</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="relative flex items-center justify-center rounded-full size-10 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">notifications</span>
+<span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-red-500 border border-white"></span>
+</button>
+</div>
+</div>
+<!-- Business Profile Section -->
+<div class="p-4">
+<div class="flex w-full items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-20 w-20 shadow-inner border border-slate-100 dark:border-slate-800" data-alt="Traditional Vietnamese pho restaurant interior shot" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFjlUWwNtibtZ6U4yE_Twe7lZRsZtjmS3PPPWvrm3sjkJ6SFiQCpkdXgd5JEcHjEJ21I9onSlktTodagO0yOEuJgxOcuDBpVw-TGNW2AHbUNzOWboyjdL8_YqiqYvm9Gvb6B4N949AxEQJ_mMgiU7BVAqcMtYoDq-A1vodjEnlJug561DHV6aDUmr1BlLNwbNx3auHuVGKy1C2Vw4QmiTtp4w3z5n2WiWufq7HtW62v13FhNKUHRTkM75NOjX9xX0Ox-ZLe9-tF9I");'></div>
+<div class="flex flex-col flex-1">
+<div class="flex items-center gap-1.5">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Phở Gia Truyền</p>
+<span class="material-symbols-outlined text-primary text-[18px]" title="Verified Owner">verified</span>
+</div>
+<div class="flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-slate-500 text-sm">location_on</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Hoàn Kiếm, Hà Nội</p>
+</div>
+<div class="mt-2 inline-flex items-center self-start px-2 py-0.5 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wider">
+                        Verified Owner
+                    </div>
+</div>
+</div>
+</div>
+<!-- Key Metrics Section -->
+<div class="px-4 py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold mb-3 px-1">Performance Overview</h3>
+<div class="grid grid-cols-1 gap-3">
+<div class="flex items-center justify-between rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg bg-blue-50 dark:bg-blue-900/30 text-primary">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide">Profile Views</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">1,240</p>
+</div>
+</div>
+<div class="text-green-600 dark:text-green-400 text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm mr-1">trending_up</span>+12%
+                    </div>
+</div>
+<div class="flex items-center justify-between rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg bg-yellow-50 dark:bg-yellow-900/30 text-yellow-600">
+<span class="material-symbols-outlined">reviews</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide">Total Reviews</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">86</p>
+</div>
+</div>
+<div class="text-green-600 dark:text-green-400 text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm mr-1">trending_up</span>+5%
+                    </div>
+</div>
+<div class="flex items-center justify-between rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg bg-green-50 dark:bg-green-900/30 text-green-600">
+<span class="material-symbols-outlined">star</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide">Avg Rating</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">4.8</p>
+</div>
+</div>
+<div class="text-green-600 dark:text-green-400 text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm mr-1">add</span>0.1
+                    </div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Section -->
+<div class="px-4 py-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold mb-3 px-1">Quick Actions</h3>
+<div class="grid grid-cols-1 gap-3">
+<button class="flex items-center gap-3 w-full bg-primary text-white p-4 rounded-xl shadow-md active:scale-[0.98] transition-all">
+<div class="flex items-center justify-center size-10 rounded-lg bg-white/20">
+<span class="material-symbols-outlined">edit_note</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Edit Business Info</p>
+<p class="text-xs text-white/80">Update hours, phone, or menu</p>
+</div>
+<span class="material-symbols-outlined text-white/60">chevron_right</span>
+</button>
+<button class="flex items-center gap-3 w-full bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm active:scale-[0.98] transition-all">
+<div class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary relative">
+<span class="material-symbols-outlined">chat</span>
+<!-- Notification Badge -->
+<span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-[10px] text-white font-bold ring-2 ring-white dark:ring-slate-900">3</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Reply to Reviews</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">3 new reviews pending</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-700">chevron_right</span>
+</button>
+<button class="flex items-center gap-3 w-full bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm active:scale-[0.98] transition-all">
+<div class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">add_a_photo</span>
+</div>
+<div class="flex-1 text-left">
+<p class="font-bold text-sm">Post an Update</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Share news, deals, or photos</p>
+</div>
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-700">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Spacer for Bottom Nav -->
+<div class="h-24"></div>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 pb-8 pt-2 px-6 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-primary fill-[1]">dashboard</span>
+<span class="text-[10px] font-bold text-primary">Dashboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 dark:text-slate-600" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">analytics</span>
+<span class="text-[10px] font-medium group-hover:text-primary transition-colors">Insights</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 dark:text-slate-600" href="#">
+<div class="flex items-center justify-center size-12 -mt-6 bg-primary rounded-full shadow-lg shadow-primary/40 border-4 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-white">add</span>
+</div>
+<span class="text-[10px] font-medium group-hover:text-primary transition-colors mt-0.5">Create</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 dark:text-slate-600" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">message</span>
+<span class="text-[10px] font-medium group-hover:text-primary transition-colors">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 group text-slate-400 dark:text-slate-600" href="#">
+<span class="material-symbols-outlined group-hover:text-primary transition-colors">settings</span>
+<span class="text-[10px] font-medium group-hover:text-primary transition-colors">Settings</span>
+</a>
+</div>
+</div>
+</body></html>

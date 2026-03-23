@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tin nhắn - Empty State</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .ios-status-bar {
+            height: 44px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- iOS Status Bar Placeholder -->
+<div class="ios-status-bar flex items-center justify-between px-8 pt-4">
+<span class="text-sm font-semibold">9:41</span>
+<div class="flex gap-1.5 items-center">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center">Tin nhắn</h2>
+<div class="size-10 flex items-center justify-end">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">settings</span>
+</div>
+</div>
+<!-- Main Content (Empty State) -->
+<div class="flex flex-1 flex-col items-center justify-center px-8 py-12">
+<div class="flex flex-col items-center gap-8 w-full">
+<!-- Minimalist Illustration Container -->
+<div class="relative flex items-center justify-center w-48 h-48 rounded-full bg-primary/5 dark:bg-primary/10">
+<div class="relative flex items-center justify-center w-32 h-32 rounded-3xl bg-white dark:bg-slate-800 shadow-xl">
+<span class="material-symbols-outlined text-primary text-[64px]" style="font-variation-settings: 'FILL' 1">chat_bubble</span>
+<div class="absolute -top-2 -right-2 bg-primary text-white w-10 h-10 rounded-full flex items-center justify-center border-4 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-[24px] font-bold">add</span>
+</div>
+</div>
+<!-- Decorative elements -->
+<div class="absolute top-4 left-4 w-4 h-4 rounded-full bg-primary/20"></div>
+<div class="absolute bottom-8 right-2 w-6 h-6 rounded-full bg-primary/30"></div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center gap-3">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight text-center">
+                        Chưa có cuộc trò chuyện nào
+                    </h3>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-relaxed text-center max-w-[280px]">
+                        Bắt đầu nhắn tin với các cửa hàng để hỏi về sản phẩm hoặc đặt chỗ
+                    </p>
+</div>
+<!-- Action Button -->
+<button class="flex w-full max-w-[240px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-6 bg-primary text-white text-base font-bold transition-all active:scale-95 shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined mr-2">search</span>
+<span class="truncate">Tìm cửa hàng</span>
+</button>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-4 pb-8 pt-3">
+<div class="flex items-end justify-around">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<p class="text-[10px] font-medium">Trang chủ</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">explore</span>
+<p class="text-[10px] font-medium">Khám phá</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[26px]" style="font-variation-settings: 'FILL' 1">chat_bubble</span>
+<p class="text-[10px] font-medium">Tin nhắn</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">favorite</span>
+<p class="text-[10px] font-medium">Yêu thích</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<p class="text-[10px] font-medium">Cá nhân</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

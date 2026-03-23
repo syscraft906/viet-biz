@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Đặt Hướng Dẫn Viên</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Đặt hướng dẫn viên</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-12 bg-transparent text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto">
+<!-- Section: Guest Type -->
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] px-4 pb-2 pt-6">Chọn loại hình khách</h3>
+<div class="flex px-4 py-3">
+<div class="flex h-12 flex-1 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-slate-600 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Cá nhân</span>
+<input class="invisible w-0" name="guest_type" type="radio" value="Cá nhân"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-slate-600 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Theo nhóm</span>
+<input checked="" class="invisible w-0" name="guest_type" type="radio" value="Theo nhóm"/>
+</label>
+</div>
+</div>
+<!-- Section: Guest Counter -->
+<div class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 min-h-[72px] py-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center rounded-xl bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Số lượng khách</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal">Tối đa 10 khách/lượt đặt</p>
+</div>
+</div>
+<div class="shrink-0">
+<div class="flex items-center gap-4 text-slate-900 dark:text-slate-100 bg-slate-100 dark:bg-slate-800 p-1 rounded-full px-3">
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-background-light dark:bg-background-dark shadow-sm border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="text-lg font-bold w-6 text-center">4</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-white shadow-sm">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<p class="text-primary text-xs font-medium leading-normal pb-3 pt-3 px-4 italic bg-primary/5">
+                * Phụ phí nhóm được áp dụng cho đoàn từ 4 người trở lên.
+            </p>
+<!-- Section: Shuttle Service -->
+<div class="mt-6 px-4">
+<div class="flex items-center justify-between p-4 bg-slate-100 dark:bg-slate-800/50 rounded-2xl border border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="text-slate-600 dark:text-slate-400 flex items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 shrink-0 size-12">
+<span class="material-symbols-outlined">airport_shuttle</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Yêu cầu xe đưa đón</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Dành cho đoàn đông người</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Summary Details -->
+<div class="mt-8 px-4 space-y-3">
+<h4 class="text-slate-500 dark:text-slate-400 text-sm font-semibold uppercase tracking-wider">Chi tiết tạm tính</h4>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-600 dark:text-slate-400">Phí hướng dẫn viên (4 khách)</span>
+<span class="text-slate-900 dark:text-slate-100 font-medium">1.200.000đ</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-600 dark:text-slate-400">Phụ phí nhóm (4+)</span>
+<span class="text-slate-900 dark:text-slate-100 font-medium">200.000đ</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-600 dark:text-slate-400">Xe đưa đón (16 chỗ)</span>
+<span class="text-slate-900 dark:text-slate-100 font-medium">500.000đ</span>
+</div>
+</div>
+</div>
+<!-- Bottom Payment Section -->
+<div class="p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pb-10">
+<div class="flex items-center justify-between mb-4">
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Tạm tính</p>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold tracking-tight">1.900.000đ</p>
+</div>
+<div class="text-primary flex items-center gap-1 text-sm font-bold">
+<span>Xem chi tiết</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl text-lg transition-colors shadow-lg shadow-primary/20">
+                Tiếp tục đặt chỗ
+            </button>
+</div>
+</div>
+</body></html>

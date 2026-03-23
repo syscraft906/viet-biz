@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .masonry-grid {
+            column-count: 2;
+            column-gap: 0.75rem;
+        }
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 0.75rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative mx-auto max-w-[430px] min-h-screen bg-background-light dark:bg-background-dark flex flex-col shadow-2xl">
+<!-- Header Section -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pt-4 pb-2">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">Thư viện câu chuyện</h1>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">more_horiz</span>
+</button>
+</div>
+<!-- Search Bar -->
+<div class="relative mb-4">
+<label class="flex items-center w-full h-12 bg-slate-200/50 dark:bg-slate-800/50 rounded-xl px-4 transition-all focus-within:ring-2 focus-within:ring-primary/50">
+<span class="material-symbols-outlined text-slate-500 mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-base w-full placeholder:text-slate-500" placeholder="Tìm kiếm câu chuyện..." type="text"/>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+<button class="flex h-9 items-center justify-center px-4 rounded-full bg-primary text-white text-sm font-semibold whitespace-nowrap">
+                    Tất cả
+                </button>
+<button class="flex h-9 items-center justify-center px-4 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap">
+                    Ẩm thực
+                </button>
+<button class="flex h-9 items-center justify-center px-4 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap">
+                    Nghề thủ công
+                </button>
+<button class="flex h-9 items-center justify-center px-4 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap">
+                    Lịch sử
+                </button>
+<button class="flex h-9 items-center justify-center px-4 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 text-sm font-medium whitespace-nowrap">
+                    Cà phê
+                </button>
+</div>
+</header>
+<!-- Main Gallery Grid -->
+<main class="flex-1 px-4 py-2">
+<div class="masonry-grid">
+<!-- Story Card 1 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[3/4]">
+<div class="absolute top-3 left-3 z-10">
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider shadow-lg">Mới</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Vietnamese pho noodle soup close up" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBc4bh0hU2cXyvg4PUdgjSM4KlplmX9dzEWSafAflrbEecSE43z5hZkLr7LSKOq4rcgwhYmO7Bmf5p10Aq63SFBeyacXzKR2Y_TC7IEq3zhttZ1NKbfnxL4pqvl3p_Kw-TEY0ajukV-atFaAqdCs9xgghrs1FkVLaFwfEYw0AwZ5xYDavITjaA_OWGTq7qb3J3R2FAJqtpobj33FD9XbU5tOQLU2XchiFRxyYGicTVRUFTeUeFaMumfWpElxZ03Iv_rEb5WE8XdeoM');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Phở Gia Truyền</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Bí quyết nước dùng của bà hơn 50 năm...</h3>
+</div>
+</div>
+<!-- Story Card 2 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[3/5]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Traditional Vietnamese pottery workshop" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCA44lmT1OgBA3by4X0sfkhaYBHIdcqLXSvjLvb_pnOLiavsD5xtOrhijbPjZspQ5mbGkh-7ZEIoffTljPfSuyUoyDuZ72ZWFaF4MVlt5D6tA-1aEuHW17yE_Ij-AT7odknf3q0kKKGg9H8txbX7GBEm8abTk70Buub3yUl6QLL72MlIN2lVWAZkM6u9xWZUUlKqXSLfUyKi1s5KXmZrsUEIGPOjDapug6PdERSVgYFnl0YCMDI1_7p-htIntlwUHSNEozXyJaeu5Y');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Gốm Bát Tràng</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Nghệ thuật nhào nặn đất từ bàn tay nghệ nhân</h3>
+</div>
+</div>
+<!-- Story Card 3 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[1/1]">
+<div class="absolute top-3 left-3 z-10">
+<span class="bg-orange-500 text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider shadow-lg">Hot</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Vintage Hanoi cafe interior" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvPPANS1ypXh3tvh8drD-1nUmpAK1lcMffoyeKTvAWuC3RTwVnMlzjWsH2HkL8Pex54vmIXyeQ-WG0_O5c_NkSnjSkpvt9y_7gRC-2TqoeKM22xD4ut1huUDnhD0HU_8qYFnl0KGY0lbm_A7cZ3zLEPcK8vXQDrXXsFVRDy4O9l9_eNJV8EoBtT9pSRtSmyVkWMur01web4dNAw1YQSdMMYbaUy7eNc4VJz-jYUL3V8O5ZrHLm4JEIvIH-Lbm_jgK8l68xUmVO-io');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Cafe Giảng</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Hương vị Cafe trứng huyền thoại phố cổ</h3>
+</div>
+</div>
+<!-- Story Card 4 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Silk weaving loom process" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAzhFIdsHy48BgfaPM56_jpwkDx3np6ciJues4Awxw0L9CiqUcdNYvIIv9XVYOc4ko9zXHoAoMSQqhGr-pax6_VC-83IRG6kD7lY1p47L25NqjNniyMpEM07-t5zQ5_Uf2SXflup7zH61F9zADimkXbPgNkd8SlXNfEQtvwfdqGOdChVPPQ06W4WV9OvXofsYeqL91G0H8VuPW6fznW_Ow8M5MOsNg7zaD4BPOuwvctLjsiM8YByw-dELbnmxotefQyzX0vmqFzTBI');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Lụa Vạn Phúc</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Dệt nên giấc mơ từ những sợi tơ tằm óng ả</h3>
+</div>
+</div>
+<!-- Story Card 5 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[3/5]">
+<div class="absolute top-3 left-3 z-10">
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider shadow-lg">Mới</span>
+</div>
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Traditional Ao Dai tailoring workshop" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCsA4LqdPeXKb_By0SQIRJcxWr6VzwsjebRpArPUSxpGgzaSr-LCf4vasTGMbm9jpUvwKsLdzBxW8qJQMwfuFGZLmWLJgSfgCnR6d70Oe4Y5Xc5VoO5r7zF_Wi1jokbRIkvVYp2Npr34U2KZpcQxO_EsJLrmT48Vl5IIcV5b1TVw1vzB51IK76OWxZXzxFNL9mCAHM1Z0_8eHjaveREvcov2fXctOMLtOh2Fn7bGZMqa2CXk0giywfWy661LSO27M97k1eUeRZVT9w');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Áo Dài Trạch Xá</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Giữ hồn cốt Việt qua từng đường kim mũi chỉ</h3>
+</div>
+</div>
+<!-- Story Card 6 -->
+<div class="masonry-item relative group overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800 aspect-[3/4]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Vietnamese street food market stalls" style="background-image: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvF1LO1d62hspYGi82rNaMweVAu3I7CyPDHNFstRgOENXoP6Y2rI3lHYyyDi58VybZCV6DTr2A6XbsuUxNJnObAqrqksvCHRh-vHabrLPx648AjVWvywT9_T955YQFYU_zPeehuAsnTSp45ywTO0Jiz5QnGgsJFepQ8hurjTWr8a2yqknL7HQUeTa-EwpRfXq-g8UryVi-qPDj4Bz_RVBqsta3YZ0M1XmNkMcscnY6ge0y3QzO9OMuxAt9JVVUUds9-yQqUvYZ1ew');"></div>
+<div class="absolute bottom-0 left-0 p-4 w-full">
+<p class="text-white/80 text-xs font-medium mb-1">Bánh Mì Phượng</p>
+<h3 class="text-white text-base font-bold leading-tight line-clamp-2">Câu chuyện về ổ bánh mì ngon nhất Hội An</h3>
+</div>
+</div>
+</div>
+<div class="h-20"></div> <!-- Spacer for Nav -->
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2 flex justify-around items-center z-30">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">auto_stories</span>
+<span class="text-[10px] font-bold">Câu chuyện</span>
+</a>
+<div class="relative -top-4">
+<button class="bg-primary text-white p-3 rounded-full shadow-lg shadow-primary/40 flex items-center justify-center">
+<span class="material-symbols-outlined">map</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px] font-medium">Đã lưu</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Cá nhân</span>
+</a>
+</nav>
+</div>
+</body></html>

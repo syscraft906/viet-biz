@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Đặt lịch Người dẫn đường</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container (Phone Mockup) -->
+<div class="relative flex min-h-screen w-full flex-col max-w-[480px] mx-auto bg-white dark:bg-slate-900 shadow-xl overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-4 py-4 border-b border-slate-200 dark:border-slate-800">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back_ios</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight pr-8">Đặt lịch Người dẫn đường</h1>
+</div>
+<div class="flex flex-col gap-6 p-4 pb-32">
+<!-- Guide Preview Card -->
+<div class="flex items-center gap-4 bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/10">
+<div class="h-16 w-16 rounded-full overflow-hidden border-2 border-primary">
+<img class="h-full w-full object-cover" data-alt="Portrait of a friendly local guide smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaqiM2d0HK6FS8gyWdX5Re_14naGYMxHk3PShJ95sSKFfEOKG0WWm7Rt7cEYnZofa3Vghhv94pVyfNySWDSaXpnlqYPu-GueedO4ap8tv83mZ0ousOaIejGVwc8fi7lPurQ5irlWx8IY1dsK7bpM50S7AcSHTbVDUigByTY2nzazWiKRft9n-hRHJTWxRGRG_ok-CNap0T-qHa_gOS1EkrgUKM4yt6V6NCiEhPhMJ2T8BJp04zKP8lZRQ8dPetbfKwWxg27oo1r-M"/>
+</div>
+<div>
+<p class="text-sm font-medium text-primary">Bạn đang đặt lịch với</p>
+<h3 class="text-lg font-bold">Linh Nguyễn</h3>
+<div class="flex items-center gap-1 text-sm text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm fill-1 text-yellow-500">star</span>
+<span>4.9 (120 đánh giá)</span>
+</div>
+</div>
+</div>
+<!-- Booking Form -->
+<div class="flex flex-col gap-4">
+<h2 class="text-xl font-bold px-1">Thông tin chuyến đi</h2>
+<!-- Date Picker -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-600 dark:text-slate-400 ml-1">Ngày đi</label>
+<div class="relative group">
+<input class="w-full h-14 pl-4 pr-12 rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-primary text-base" placeholder="Chọn ngày" readonly="" type="text" value="15 Tháng 10, 2023"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary">calendar_today</span>
+</div>
+</div>
+<!-- Hours Selector -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-600 dark:text-slate-400 ml-1">Số giờ thuê (Dự kiến)</label>
+<div class="relative group">
+<select class="w-full h-14 pl-4 pr-12 rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-primary appearance-none text-base">
+<option value="2">2 giờ</option>
+<option selected="" value="4">4 giờ (Nửa ngày)</option>
+<option value="8">8 giờ (Cả ngày)</option>
+<option value="custom">Tùy chỉnh</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none group-focus-within:text-primary">schedule</span>
+</div>
+</div>
+<!-- Meeting Point -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-600 dark:text-slate-400 ml-1">Điểm hẹn</label>
+<div class="relative group">
+<input class="w-full h-14 pl-4 pr-12 rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-primary text-base" placeholder="Nhập địa chỉ hoặc tên khách sạn" type="text"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 flex items-center text-primary font-medium hover:opacity-80">
+<span class="material-symbols-outlined">map</span>
+</button>
+</div>
+<div class="flex items-center gap-2 mt-1 px-1">
+<span class="material-symbols-outlined text-primary text-sm">info</span>
+<p class="text-xs text-slate-500">Bạn có thể trao đổi thêm điểm hẹn sau khi đặt.</p>
+</div>
+</div>
+<!-- Map Preview Shortcut -->
+<div class="w-full h-32 rounded-xl overflow-hidden relative border border-slate-200 dark:border-slate-700">
+<img class="w-full h-full object-cover brightness-90" data-alt="Abstract map of Hanoi city streets" data-location="Hanoi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArdcc4zAOf_5Qpt_OsNRzpDMU2_NPmsZQY4VQ8DN4VKt2TCHrkVpcUBB8GcgIRK17amBWLGVf611HBInLiB0Rn-vGGFmegbit3MZUIwnZPMIibPrU8mwnEYges3pXo7ppwmo8d48O_UNUqGqnRLn3JcYqm8k2JSr_j5CfSvYXMTcckyQyoSW-ab_egzP0cyaAWjVJbeZmFhn3xdKTfla__dX6kz35jQC7JRnRfc0JHFkfpQs5GRmxhY55MK0zULu7wCOm6BEQF6Ng"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<button class="bg-white/90 dark:bg-slate-900/90 px-4 py-2 rounded-full text-sm font-bold shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-base">location_on</span>
+                            Chọn trên bản đồ
+                        </button>
+</div>
+</div>
+<!-- Special Request -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-600 dark:text-slate-400 ml-1">Yêu cầu đặc biệt</label>
+<textarea class="w-full p-4 rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-primary text-base resize-none" placeholder="Ví dụ: Tôi muốn tìm quán bún chả không quá đông, hoặc muốn đi chụp ảnh phố cổ..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Sticky Bottom Bar -->
+<div class="fixed bottom-0 w-full max-w-[480px] bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-4 pb-8 space-y-4">
+<div class="flex justify-between items-center px-1">
+<div class="flex flex-col">
+<span class="text-sm text-slate-500 dark:text-slate-400 font-medium">Tạm tính (4 giờ)</span>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-bold text-primary">600.000đ</span>
+<span class="text-xs text-slate-400 line-through">750.000đ</span>
+</div>
+</div>
+<div class="bg-primary/10 text-primary text-xs font-bold px-2 py-1 rounded-full">
+                    -20% Ưu đãi
+                </div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-colors shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                Gửi yêu cầu đặt lịch
+                <span class="material-symbols-outlined text-lg">send</span>
+</button>
+<p class="text-[10px] text-center text-slate-400 uppercase tracking-widest font-bold">
+                Thanh toán an toàn qua cổng VNPay/Momo
+            </p>
+</div>
+</div>
+</body></html>

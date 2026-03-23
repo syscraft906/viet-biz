@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Báo cáo thành công</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden mx-auto max-w-[430px]">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-[28px]">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Báo cáo thành công</h2>
+</div>
+<div class="flex-1 flex flex-col items-center px-6 overflow-y-auto">
+<!-- Illustration Container -->
+<div class="w-full @container py-6">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden bg-primary/10 rounded-xl min-h-64 relative" data-alt="Illustration of a friendly character giving a thumbs up or a checkmark" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3wRXz6Trzmltl8jdmeqbfnz9ODPB7RX89scNvcGPiZU9Mwtubc9Ivt5zelJ_VSrTYVn6fz1gYV8-Zb2-xNX5HAutI6zoI0P5Q7otnlORzQ5Q7v-8jgvZ7n-cofCjbDRnHDXb2F-JuaT3aVm4XC21kxoPVU70RCbiVjRbzsBk6zjmms9bsu8KGsYVWalwr8iK1rWspwl8gjuuZu8-fiDFfj35LpwXzP21xX_n7pYOllY38Y6CH8C-JZbUWFtgGWDlGuykMZFeGZQ0");'>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-[120px] opacity-80">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Success Message -->
+<h1 class="text-slate-900 dark:text-slate-100 tracking-light text-[32px] font-bold leading-tight text-center pb-3 pt-4">Cảm ơn bạn!</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed text-center px-4">
+                Cộng đồng và đội ngũ kiểm duyệt sẽ xem xét đóng góp của bạn để cải thiện danh bạ tốt hơn.
+            </p>
+<!-- Rewards Card -->
+<div class="w-full flex flex-wrap gap-4 py-8">
+<div class="flex min-w-[158px] flex-1 flex-col gap-3 rounded-xl p-6 bg-primary/10 border border-primary/20">
+<div class="flex items-center justify-between">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Điểm đóng góp</p>
+<span class="material-symbols-outlined text-primary">military_tech</span>
+</div>
+<div class="flex items-baseline gap-2">
+<p class="text-primary tracking-light text-4xl font-bold leading-tight">+50</p>
+<p class="text-emerald-600 dark:text-emerald-400 text-sm font-bold leading-normal bg-emerald-100 dark:bg-emerald-900/30 px-2 py-0.5 rounded-full">+10% bonus</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Bạn đã thăng hạng trong bảng xếp hạng tuần này!</p>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="p-6 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 active:scale-[0.98] transition-all">
+<span>Quay lại trang chủ</span>
+<span class="material-symbols-outlined text-[20px]">home</span>
+</button>
+<button class="w-full mt-3 bg-transparent text-primary font-semibold py-3 rounded-xl hover:bg-primary/5">
+                Xem chi tiết báo cáo
+            </button>
+</div>
+</div>
+</body></html>

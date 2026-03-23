@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sửa máy lạnh - AC Repair Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white shadow-xl">
+<!-- Header Section -->
+<div class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 py-3">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-900">arrow_back</span>
+<h1 class="text-xl font-bold tracking-tight">Sửa máy lạnh</h1>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-slate-900">search</span>
+<span class="material-symbols-outlined text-slate-900">tune</span>
+</div>
+</div>
+<!-- Quick Filters -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar pb-1">
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-primary/10 px-4 py-1.5 border border-primary/20">
+<span class="material-symbols-outlined text-primary text-[18px]">bolt</span>
+<span class="text-sm font-semibold text-primary">Có thợ ngay</span>
+</button>
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-slate-100 px-4 py-1.5 border border-slate-200">
+<span class="material-symbols-outlined text-slate-600 text-[18px]">verified_user</span>
+<span class="text-sm font-medium text-slate-700">Bảo hành tận nơi</span>
+</button>
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-slate-100 px-4 py-1.5 border border-slate-200">
+<span class="material-symbols-outlined text-slate-600 text-[18px]">sell</span>
+<span class="text-sm font-medium text-slate-700">Giá niêm yết</span>
+</button>
+</div>
+</div>
+<!-- Tips Banner -->
+<div class="p-4">
+<div class="flex items-center gap-4 rounded-xl bg-gradient-to-r from-primary/10 to-blue-50 p-4 border border-primary/10">
+<div class="flex-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-primary text-sm">lightbulb</span>
+<p class="text-[10px] font-bold uppercase tracking-wider text-primary">Mẹo hay hôm nay</p>
+</div>
+<p class="text-sm font-bold leading-tight text-slate-900">Mẹo tiết kiệm điện khi dùng máy lạnh</p>
+<p class="text-xs text-slate-600 mt-1">Giảm ngay 20% hóa đơn tiền điện mùa nóng với các bước đơn giản...</p>
+</div>
+<div class="h-16 w-16 shrink-0 rounded-lg bg-center bg-cover border-2 border-white shadow-sm" data-alt="Illustration of an energy efficient air conditioner" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAH5wrIxypAqLlVM301hqYXFiK5I_hSAwFASkKJeMPAm5OrDM7J4Nk2ja5gtNkN73HsIOiM_ErIrG-RyaVm7QTtPhjjrxMIXiwoSoOz557FPfF9OI18MJwcFQ7xGoEfPDS0p8sFqci8bPzWxZTihTHk9p0ktN7JYJ4bljHH760Zv6wTtOYf4tN0g-RlJlcWymadMbLwHvdmIa-vt6VGdlubs5Su5DqGDXdYGUynoMpVKM7_p2mU01Hd6qFvsrquqMqiJPCmpT5Drks')"></div>
+</div>
+</div>
+<!-- Section Title -->
+<div class="px-4 pb-2">
+<h2 class="text-lg font-bold text-slate-900">Thợ chuyên nghiệp gần bạn</h2>
+<p class="text-xs text-slate-500">Dựa trên vị trí của bạn tại TP. Hồ Chí Minh</p>
+</div>
+<!-- Service Provider List -->
+<div class="flex flex-col gap-4 p-4">
+<!-- Provider Card 1 -->
+<div class="flex flex-col rounded-xl border border-slate-100 bg-white p-4 shadow-sm">
+<div class="flex gap-4">
+<div class="relative h-16 w-16 shrink-0">
+<div class="h-full w-full rounded-lg bg-center bg-cover" data-alt="Portrait of a professional AC technician" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZKOwvM4eGmOmgToTnOhIF3FQvKD3OIaXSA683Opx2BxGlLWjRydcSILh0oOiM5Wa9OEERm4nVAWhlKVrtu1DKsGjZwhAL4PAy0JjaHAaTWer7x5hb0nRaGsZU6bHfLw6f9xij3DYy04DVbaWDa2Mrb1gi4DzDAkGDUD9H9zSZxg4a1UIcfdX6pA2QAXgdoDYcULbd-HHinLwRMw3AKubggc2Zt5JALJmRxD5n2TUQ3dnJ4mKCvLJyhddjnnUwcgv_0Yhe5baR-ew')"></div>
+<div class="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary border-2 border-white">
+<span class="material-symbols-outlined text-white text-[14px]">check_circle</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-bold text-slate-900">Điện Lạnh Gia Phát</h3>
+<p class="text-xs text-slate-500">12 năm kinh nghiệm • Q. Bình Thạnh</p>
+</div>
+<div class="flex items-center gap-1 rounded bg-yellow-50 px-1.5 py-0.5">
+<span class="material-symbols-outlined text-yellow-600 text-[14px] fill-1">star</span>
+<span class="text-xs font-bold text-yellow-700">4.9</span>
+</div>
+</div>
+<!-- Service Tags -->
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Vệ sinh máy</span>
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Nạp gas</span>
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Sửa board mạch</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-tight">Giá khởi điểm</p>
+<p class="text-sm font-bold text-primary">150.000đ</p>
+</div>
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary py-2.5 text-sm font-bold text-white shadow-sm active:scale-[0.98]">
+                        Gửi yêu cầu báo giá
+                    </button>
+</div>
+</div>
+<!-- Provider Card 2 -->
+<div class="flex flex-col rounded-xl border border-slate-100 bg-white p-4 shadow-sm">
+<div class="flex gap-4">
+<div class="relative h-16 w-16 shrink-0">
+<div class="h-full w-full rounded-lg bg-center bg-cover" data-alt="Company logo for air conditioning services" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQPC5_LLniHkJbONNFKJVj8ZRrB8VuRQouwyPY2Wl7H1gYQr14CoIVae7vJR1wfqfJc7Pmr-B_Ccesf9yjH0bo7zp-tF8sVNV0d5dtuyax1ZTbY-6mA9GpXWkLvrnDtVogU5-OsKh9vqH22VSB8gta8KQUlgP_SH5-0MwyabbmuMZphwQzHfDY7aDALiTWU3FdbQsi4DYahbzbQITY_iTrZdm1IORuDTRmrx5FEvyTMvNm65-iGwTtxTilUAJFPX0imQEVZ0icr5E')"></div>
+<div class="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary border-2 border-white">
+<span class="material-symbols-outlined text-white text-[14px]">check_circle</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-bold text-slate-900">Điện Lạnh Bách Khoa</h3>
+<p class="text-xs text-slate-500">8 năm kinh nghiệm • Q.10</p>
+</div>
+<div class="flex items-center gap-1 rounded bg-yellow-50 px-1.5 py-0.5">
+<span class="material-symbols-outlined text-yellow-600 text-[14px] fill-1">star</span>
+<span class="text-xs font-bold text-yellow-700">4.8</span>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Lắp đặt mới</span>
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Vệ sinh máy</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-tight">Giá khởi điểm</p>
+<p class="text-sm font-bold text-primary">180.000đ</p>
+</div>
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary py-2.5 text-sm font-bold text-white shadow-sm active:scale-[0.98]">
+                        Gửi yêu cầu báo giá
+                    </button>
+</div>
+</div>
+<!-- Provider Card 3 -->
+<div class="flex flex-col rounded-xl border border-slate-100 bg-white p-4 shadow-sm">
+<div class="flex gap-4">
+<div class="relative h-16 w-16 shrink-0">
+<div class="h-full w-full rounded-lg bg-center bg-cover" data-alt="Technician repair kit and uniform" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDrWhQtoNvO8CXAh1gf45CE1PFT3X6bM7yMfoUkH2VcMu8qf1aVnD4reByy1nliW7vCbnUkbEBm6ilAewTpTq8tQVl6dH1ZVmDc_S8Z22fTwUAAUzUY62zVT8qGVc_fkjcwDyNdTZeIZpAmJlc9VlUboIfs3LvzTihESXHEop_q-kDD7ej6-aC6ZSSduqZHlicjrzqZzzreFfhNIpopDZnlv6oQS0sB1n3XKlPrQGRo9pxTlIpDYralvbXxf5l6BWHlOF9B06ybKGc')"></div>
+<div class="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-primary border-2 border-white">
+<span class="material-symbols-outlined text-white text-[14px]">check_circle</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<div class="flex items-start justify-between">
+<div>
+<h3 class="font-bold text-slate-900">Thợ Sửa Nhanh 247</h3>
+<p class="text-xs text-slate-500">5 năm kinh nghiệm • Q. Tân Phú</p>
+</div>
+<div class="flex items-center gap-1 rounded bg-yellow-50 px-1.5 py-0.5">
+<span class="material-symbols-outlined text-yellow-600 text-[14px] fill-1">star</span>
+<span class="text-xs font-bold text-yellow-700">4.7</span>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-1.5">
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Sửa board mạch</span>
+<span class="rounded bg-slate-50 px-2 py-0.5 text-[10px] font-medium text-slate-600 border border-slate-100">Khắc phục xì gas</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-tight">Giá khởi điểm</p>
+<p class="text-sm font-bold text-primary">120.000đ</p>
+</div>
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-primary py-2.5 text-sm font-bold text-white shadow-sm active:scale-[0.98]">
+                        Gửi yêu cầu báo giá
+                    </button>
+</div>
+</div>
+</div>
+<!-- Spacer for Bottom Nav -->
+<div class="h-24"></div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 mx-auto max-w-md border-t border-slate-200 bg-white/95 backdrop-blur-md px-4 pb-6 pt-2">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 rounded-full text-primary" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<p class="text-xs font-semibold leading-normal tracking-[0.015em]">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-[24px]">description</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Yêu cầu</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<div class="absolute top-0 right-0 h-2 w-2 rounded-full bg-red-500 border border-white"></div>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Thông báo</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Cá nhân</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

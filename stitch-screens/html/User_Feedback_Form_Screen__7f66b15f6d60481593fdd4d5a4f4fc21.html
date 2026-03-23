@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-xl">
+<!-- Top Navigation Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Góp ý ứng dụng</h2>
+</div>
+<div class="flex flex-col px-4 pt-6">
+<h1 class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight pb-2">Chúng tôi có thể làm tốt hơn không?</h1>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Ý kiến của bạn giúp chúng tôi cải thiện dịch vụ tốt hơn cho cộng đồng.</p>
+</div>
+<!-- Feedback Categories -->
+<div class="px-4 pt-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight mb-3">Loại góp ý</h3>
+<div class="flex gap-2 flex-wrap">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-primary text-white px-5 transition-colors">
+<span class="text-sm font-semibold">Báo lỗi</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-5 hover:bg-primary/20 transition-colors">
+<span class="text-sm font-semibold">Gợi ý tính năng</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-5 hover:bg-primary/20 transition-colors">
+<span class="text-sm font-semibold">Khác</span>
+</button>
+</div>
+</div>
+<!-- Input Area -->
+<div class="px-4 pt-6">
+<label class="flex flex-col w-full">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal pb-3">Nội dung góp ý</p>
+<div class="relative">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 min-h-[160px] placeholder:text-slate-400 p-4 text-base font-normal leading-relaxed" placeholder="Hãy chia sẻ chi tiết vấn đề hoặc ý tưởng của bạn..."></textarea>
+</div>
+</label>
+</div>
+<!-- Image Attachment -->
+<div class="px-4 pt-4">
+<button class="flex items-center gap-2 px-4 py-3 w-full border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span class="text-sm font-medium">Đính kèm ảnh (Tối đa 3 ảnh)</span>
+</button>
+</div>
+<!-- Satisfaction Rating -->
+<div class="px-4 pt-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight text-center mb-4">Mức độ hài lòng của bạn</h3>
+<div class="flex justify-between items-center px-4">
+<div class="flex flex-col items-center gap-1 cursor-pointer group">
+<span class="text-3xl grayscale group-hover:grayscale-0 transition-all">😠</span>
+<span class="text-[10px] text-slate-500 uppercase font-bold">Rất tệ</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer group">
+<span class="text-3xl grayscale group-hover:grayscale-0 transition-all">🙁</span>
+<span class="text-[10px] text-slate-500 uppercase font-bold">Tệ</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer group">
+<span class="text-3xl transition-all">😐</span>
+<span class="text-[10px] text-primary uppercase font-bold">Bình thường</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer group">
+<span class="text-3xl grayscale group-hover:grayscale-0 transition-all">🙂</span>
+<span class="text-[10px] text-slate-500 uppercase font-bold">Tốt</span>
+</div>
+<div class="flex flex-col items-center gap-1 cursor-pointer group">
+<span class="text-3xl grayscale group-hover:grayscale-0 transition-all">🤩</span>
+<span class="text-[10px] text-slate-500 uppercase font-bold">Rất tốt</span>
+</div>
+</div>
+</div>
+<!-- Submit Button Section -->
+<div class="mt-auto p-4 pt-10">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 transition-all active:scale-[0.98]">
+                Gửi góp ý
+            </button>
+<p class="text-center text-xs text-slate-500 mt-4 px-6 leading-relaxed">
+                Bằng cách gửi góp ý, bạn đồng ý với các <a class="text-primary underline" href="#">Điều khoản dịch vụ</a> của chúng tôi.
+            </p>
+</div>
+<!-- Bottom Safe Area Spacer -->
+<div class="h-8 bg-background-light dark:bg-background-dark"></div>
+</div>
+</body></html>

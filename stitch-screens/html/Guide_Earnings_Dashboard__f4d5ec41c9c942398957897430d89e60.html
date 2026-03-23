@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Thu nhập dẫn đường</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white dark:bg-slate-900 shadow-xl">
+<!-- Header -->
+<div class="flex items-center p-4 pb-2 justify-between sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Thu nhập dẫn đường</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full size-10 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</div>
+<!-- Monthly Overview Card -->
+<div class="p-4">
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-primary/10 border border-primary/20">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">Tổng thu nhập tháng này</p>
+<div class="flex items-baseline gap-2">
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-extrabold leading-tight">15.500.000₫</p>
+<span class="text-green-600 dark:text-green-400 text-sm font-bold flex items-center">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                        +12%
+                    </span>
+</div>
+<p class="text-slate-500 text-xs mt-1">So với tháng trước (13.840.000₫)</p>
+</div>
+</div>
+<!-- Balance Card -->
+<div class="px-4 py-2">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 overflow-hidden">
+<div class="flex w-full grow flex-col items-stretch justify-center gap-4 p-5">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Số dư hiện tại</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">3.250.000₫</p>
+</div>
+</div>
+<button class="w-full cursor-pointer items-center justify-center rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal hover:bg-primary/90 transition-all active:scale-[0.98]">
+                        Rút tiền
+                    </button>
+</div>
+</div>
+</div>
+<!-- Weekly Chart Placeholder -->
+<div class="px-4 pt-6 pb-2">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em]">Thu nhập tuần này</h3>
+<span class="text-primary text-sm font-medium">Xem chi tiết</span>
+</div>
+<div class="flex items-end justify-between h-32 px-2 gap-2">
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-12"></div>
+<span class="text-[10px] text-slate-500 font-medium">T2</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-20"></div>
+<span class="text-[10px] text-slate-500 font-medium">T3</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-16"></div>
+<span class="text-[10px] text-slate-500 font-medium">T4</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-primary rounded-t-sm h-28"></div>
+<span class="text-[10px] text-primary font-bold">T5</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-24"></div>
+<span class="text-[10px] text-slate-500 font-medium">T6</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-14"></div>
+<span class="text-[10px] text-slate-500 font-medium">T7</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-slate-200 dark:bg-slate-700 rounded-t-sm h-18"></div>
+<span class="text-[10px] text-slate-500 font-medium">CN</span>
+</div>
+</div>
+</div>
+<!-- Tour History -->
+<div class="px-4 py-6 mb-20">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] mb-4">Lịch sử chuyến đi</h3>
+<div class="flex flex-col gap-3">
+<!-- Tour Item 1 -->
+<div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50">
+<div class="size-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Traveler profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZNXrHgFFuCp1YSP4NzkktEQ-i9ME6LSfKBzB6L_y6mLEd4xhFL62tyE-i2FNAloS3Y3ZYFTKwSRB15m9Q49Xc0nf9DIFG7LRvMVDMDUTAC9RLO0KSGdAdEO4iSpwAOfN4j2_eYO6-GfPPVjrkRTnXq98MStNsoQFYuPWP6W3CxO7mAJPcy6SnlWjCul22WqtZAxnkMXiFLVHW_F5b0SvSlzHYcQn1xJ30zEKGYWlGN1-PQBfl_2ISWbbiKm_8keavMAZ71mBG9oI');"></div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="text-slate-900 dark:text-slate-100 font-bold truncate">Nguyễn Minh Tú</h4>
+<p class="text-primary font-bold">+850k</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Tour Phố Cổ Hội An • 15/10/2023</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-[10px] px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">4 giờ</span>
+<span class="text-[10px] text-slate-400">Phí sàn: -150k</span>
+</div>
+</div>
+</div>
+<!-- Tour Item 2 -->
+<div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50">
+<div class="size-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Tourist avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDG_UcJLngCC2Zg9KB9BQj-eDVaN4TKbzK0VvgaHm_dxoMH6YJ-PRlTnB8WU0VkoaZ4XpMkJObbRetetr703Ha-uoccw5JYeiwULzSDNssASfTeL-RCz9Ttc9pH8VRfXLE3WA03kMA9rfghKdb5kpzxYSmKvcSbToljs3jESMrMGCMDzGkQueEuir38E9RFlauFFJu6oNNyUsIWOQQHcOnaGoekwTCCO3yRK-dZx8xcdBlONMc4bt-pSziIff0EweuYsrQjcOGcMo');"></div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="text-slate-900 dark:text-slate-100 font-bold truncate">James Wilson</h4>
+<p class="text-primary font-bold">+1.200k</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Food Tour Đà Nẵng • 14/10/2023</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-[10px] px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">6 giờ</span>
+<span class="text-[10px] text-slate-400">Phí sàn: -200k</span>
+</div>
+</div>
+</div>
+<!-- Tour Item 3 -->
+<div class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50 opacity-80">
+<div class="size-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Customer face" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA71_tYuQxoq1BJAnoc5pQEbXKMC7dW4c_Xr_fgxOnl1zsQsI2QE5Cv4w7Qw7BZkbyXcNBsKnORowkK8tpje75DdXIDZtEYXLo5u93xr-aOvuJAYkiywupB-uhfbaGHPJPdhirlnJIAFhXzxFtyw3-bWTj9KkYJ0D0cU758zoMe9qZtNSXgpeh04ff-NR8mp_o0wSoblX9eciZSRtg_j-XM7veRFU9K0-WlSFI3BihDOyEMbDdWPY0qkdJeuq2YXOPX6XBxYchT31s');"></div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<h4 class="text-slate-900 dark:text-slate-100 font-bold truncate">Lê Thùy Chi</h4>
+<p class="text-primary font-bold">+450k</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">City Walk • 12/10/2023</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-[10px] px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">2 giờ</span>
+<span class="text-[10px] text-slate-400">Phí sàn: -80k</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2 flex justify-between items-center z-20">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<p class="text-[10px] font-medium">Chuyến đi</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-fill" style="font-variation-settings: 'FILL' 1">account_balance_wallet</span>
+<p class="text-[10px] font-bold">Thu nhập</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium">Hồ sơ</p>
+</a>
+</div>
+</div>
+</body></html>

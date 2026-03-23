@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Plumber Service Profile Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .fill-icon { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen pb-20">
+<!-- Header / Top Nav -->
+<div class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Chi tiết thợ</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</div>
+<!-- Profile Header Section -->
+<div class="flex p-6 @container">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 border-4 border-white dark:border-slate-800 shadow-lg" data-alt="Professional plumber in work uniform smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCLW4ZkjeR4pwfV5vpUTeX2Rsw3A5ra1t46UIOs0cViAHhcuN8-42A9t2DFVAlAFyCYeL6okY0u_1ltyUMjYRCBXk7v0b25yykhXoxfy-CwPDY8YdP3buioqj0Ix-WAniDTD2Z97hheRhFgWvJptkm1DlPWMCeWU-ppjxJvjBZhk4C05TrBl1E8fX2mSE5DRTySKm9J2bxikVJdgQxmk2yRDRQA7gOBb3x4H9yXzE53m6kvzdzwcWeOQC1Jgj0Y5aBQqKB4PCwQSJ0");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1 rounded-full border-2 border-white dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs fill-icon">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight text-center">Nguyễn Văn Nam</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-primary font-semibold text-sm">Thợ ống nước</span>
+<span class="w-1 h-1 bg-slate-300 dark:bg-slate-600 rounded-full"></span>
+<span class="text-slate-500 dark:text-slate-400 text-sm">10 năm kinh nghiệm</span>
+</div>
+<div class="flex items-center gap-1 mt-2 px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-sm fill-icon">verified_user</span>
+<span>Đã xác minh danh tính</span>
+</div>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="flex w-full justify-around py-2 border-y border-slate-100 dark:border-slate-800">
+<div class="text-center">
+<p class="text-lg font-bold">4.9</p>
+<p class="text-xs text-slate-500">Đánh giá</p>
+</div>
+<div class="text-center">
+<p class="text-lg font-bold">1,240</p>
+<p class="text-xs text-slate-500">Dự án</p>
+</div>
+<div class="text-center">
+<p class="text-lg font-bold">98%</p>
+<p class="text-xs text-slate-500">Hài lòng</p>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex w-full gap-3">
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-6 bg-primary/10 text-primary text-base font-bold flex-1 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">call</span>
+<span>Gọi điện</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-xl h-12 px-6 bg-primary text-white text-base font-bold flex-1 shadow-md shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span>Nhắn tin</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Services & Pricing -->
+<div class="px-4 py-6 bg-white dark:bg-slate-900/50">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight">Dịch vụ &amp; Bảng giá</h3>
+<span class="text-primary text-sm font-medium">Xem tất cả</span>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-center py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Thông tắc bồn cầu</p>
+<p class="text-slate-500 text-xs mt-0.5">Xử lý tắc nghẽn, khử mùi</p>
+</div>
+<p class="text-primary font-bold">200k - 500k</p>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Thay vòi nước</p>
+<p class="text-slate-500 text-xs mt-0.5">Lắp đặt vòi mới, sửa rò rỉ</p>
+</div>
+<p class="text-primary font-bold">100k - 150k</p>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Sửa đường ống bể</p>
+<p class="text-slate-500 text-xs mt-0.5">Dò rỉ âm tường, bục vỡ</p>
+</div>
+<p class="text-primary font-bold">Từ 300k</p>
+</div>
+<div class="flex justify-between items-center py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium">Lắp máy bơm nước</p>
+<p class="text-slate-500 text-xs mt-0.5">Lắp mới, thay tụ, bảo trì</p>
+</div>
+<p class="text-primary font-bold">250k - 400k</p>
+</div>
+</div>
+</div>
+<!-- Work Photos Gallery -->
+<div class="px-4 py-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight mb-4">Hình ảnh thi công</h3>
+<div class="grid grid-cols-3 gap-2">
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="Plumbing pipes repair work in bathroom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCRrEr0-5sY2S-YB5YrXLMbbk8RnvkAuElJq_l5Q2V8blNr1aXfedfshW2CQ_rsyb9r1KqDUFgVGyvjl0znQrtunf83QA2K9EsDqK7FWIqZEHUJX8lxI3E4ZMDVCI91-9E7DUoXz5ERcOrs1-idz_pMWTY0rfTJjuVxuSgviaXkev4T6KhBdDotzNvnR7Slz-zeAJn3mZmur-KurBthNzsl8LJjOQNeUylHlH7PWoxZraT4mzeb5aJz6DJnARBmpbdYkquZFSjbQiI');"></div>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up of a new kitchen faucet installation" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtwHlKEP9wnecYKZEiXJFlPDrSRFcHzMc9tFoEluDjGGdwuZc3vGFqWe_30fRpL-S_ii4ShXUsBRyL1jUD7ZWpVx3_OPHfNmXZ2SVSVhcKzyuIwxtb6pxwjVt3AE4Izm8TQXxDpowZ4IRpRCLiqXooREvO-8SDP4_rZyNHErdtc1d4x0qTghjeQK968YEtjaIWCso9ZRS5MMP9YzJrdrxJ05LWoq-ButwlCOKb3miezHfQCCXy6mkFqYCbUMpxlLiYpjQaPHfhQ7I');"></div>
+</div>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center opacity-60" data-alt="Under sink plumbing system being repaired" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRiNqnEtTuH7nJpagLPmOb5DlVc16hs3grH-9M0mWLENzqejtTDHVi2M6IcpKkASDTRQLnfWZr974oV5RjO1OczKZXiTTYs2IALKcbjz5koeX4gakg_BsHHLkxm3Zm4wafcX8WSVGbRtEoofZOMH1pr1FcMkfmXaZHmaGdcsPqu5HUM8a8aDEbdVIkL0SQjfS_7Y8WW389sUKM-rsV1BJ-XDyWKWqpfgalnDcpgtgYXt-DiVSUOLH9kIebwxnded10Z5oOh4jfX0Q');"></div>
+<div class="absolute inset-0 flex items-center justify-center font-bold text-white bg-black/40 text-lg">+12</div>
+</div>
+</div>
+</div>
+<!-- Certificates & Warranty -->
+<div class="px-4 py-6 bg-primary/5 dark:bg-primary/10 border-y border-primary/10 mb-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight mb-4">Chứng chỉ &amp; Bảo hành</h3>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">card_membership</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 font-bold">Chứng chỉ nghề Điện - Nước</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Cấp bởi Trường Nghề Kỹ Thuật (2014)</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 font-bold">Bảo hành 6 tháng</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Cam kết hỗ trợ sửa lại miễn phí nếu lỗi do kỹ thuật lắp đặt.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Map/Location Placeholder -->
+<div class="px-4 mb-10">
+<p class="text-slate-900 dark:text-slate-100 font-bold mb-3">Khu vực hoạt động</p>
+<div class="h-40 bg-slate-200 dark:bg-slate-800 rounded-xl flex items-center justify-center overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale" data-alt="Map showing service coverage area in the city" data-location="Hanoi, Vietnam" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDLSiU6rrqETmdtTaKKSDXaVCm5dsCRnnVOjs9SDS2LQgVD9dDyER-DLo433b1p2xPllyy1yJDDfEZGWYJ05FIqHYxWSCKi9sAFNBYFYx8S6dVfmoDgGq1XkCyz8QeT3X6rfto7OpZU7_dQFIE0bzZk0kbvKsOwvHGuI-o5dXUW1x4SsfWXUKgo5PiPwg4iENBhayNBi3zaEM_WtaeF3kerkmE6NAWe8BTGaabCQ4fuQOgXGkW7-TLu-d8I8_-E2wr-F0oGtYQ4hLk');"></div>
+<div class="relative z-10 flex flex-col items-center">
+<div class="bg-primary text-white p-2 rounded-full shadow-lg mb-2">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<p class="bg-white dark:bg-slate-900 px-3 py-1 rounded-full text-xs font-bold shadow-sm">Bán kính 10km quanh Q. Cầu Giấy</p>
+</div>
+</div>
+</div>
+<!-- Bottom Nav Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 flex border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-none">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">search</span>
+<p class="text-[10px] font-medium leading-none">Tìm kiếm</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-[10px] font-medium leading-none">Lịch hẹn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">person</span>
+<p class="text-[10px] font-bold leading-none">Cá nhân</p>
+</a>
+</div>
+</body></html>

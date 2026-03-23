@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined cursor-pointer">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Doanh thu của tôi</h2>
+<div class="size-10 flex items-center justify-end">
+<span class="material-symbols-outlined cursor-pointer">notifications</span>
+</div>
+</div>
+<!-- Total Earnings Card -->
+<div class="p-4">
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-slate-800 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex justify-between items-start">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Tổng thu nhập tháng này</p>
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-bold">15.500.000đ</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-500 text-sm">trending_up</span>
+<p class="text-emerald-500 text-sm font-bold">+12.5% <span class="text-slate-400 font-normal ml-1">so với tháng trước</span></p>
+</div>
+</div>
+</div>
+<!-- Chart Section -->
+<div class="px-4 py-2">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mb-4">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Biến động thu nhập</p>
+<div class="flex gap-2">
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded-full font-semibold">Hàng tuần</span>
+</div>
+</div>
+<div class="flex min-h-[160px] flex-col gap-4">
+<svg fill="none" height="120" preserveaspectratio="none" viewbox="0 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 109C18.15 109 18.15 21 36.3 21C54.46 21 54.46 41 72.6 41C90.76 41 90.76 93 108.9 93C127.07 93 127.07 33 145.2 33C163.38 33 163.38 101 181.5 101C199.69 101 199.69 61 217.8 61C236 61 236 45 254.1 45C272.3 45 272.3 121 290.4 121C308.6 121 308.6 149 326.7 149C344.9 149 344.9 1 363.07 1C381.2 1 381.2 81 399.38 81C417.5 81 417.5 129 435.6 129C453.8 129 453.8 25 472 25V149H0V109Z" fill="url(#chartGradient)"></path>
+<path d="M0 109C18.15 109 18.15 21 36.3 21C54.46 21 54.46 41 72.6 41C90.76 41 90.76 93 108.9 93C127.07 93 127.07 33 145.2 33C163.38 33 163.38 101 181.5 101C199.69 101 199.69 61 217.8 61C236 61 236 45 254.1 45C272.3 45 272.3 121 290.4 121C308.6 121 308.6 149 326.7 149C344.9 149 344.9 1 363.07 1C381.2 1 381.2 81 399.38 81C417.5 81 417.5 129 435.6 129C453.8 129 453.8 25 472 25" stroke="#197fe6" stroke-linecap="round" stroke-width="3"></path>
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#197fe6" stop-opacity="0.2"></stop>
+<stop offset="100%" stop-color="#197fe6" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="flex justify-between px-1">
+<p class="text-slate-400 text-[11px] font-bold">T2</p>
+<p class="text-slate-400 text-[11px] font-bold">T3</p>
+<p class="text-slate-400 text-[11px] font-bold">T4</p>
+<p class="text-slate-400 text-[11px] font-bold">T5</p>
+<p class="text-slate-400 text-[11px] font-bold">T6</p>
+<p class="text-slate-400 text-[11px] font-bold">T7</p>
+<p class="text-slate-400 text-[11px] font-bold">CN</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Available Balance Card -->
+<div class="p-4">
+<div class="flex items-center justify-between gap-4 rounded-xl bg-primary p-5 shadow-lg shadow-primary/20">
+<div class="flex flex-col gap-1">
+<p class="text-white/80 text-sm font-medium">Số dư khả dụng</p>
+<p class="text-white text-2xl font-bold">8.250.000đ</p>
+</div>
+<button class="flex items-center justify-center rounded-lg bg-white text-primary px-6 py-2 text-sm font-bold shadow-sm active:scale-95 transition-transform">
+                    Rút tiền
+                </button>
+</div>
+</div>
+<!-- Filters -->
+<div class="px-4 py-2">
+<div class="flex gap-2 overflow-x-auto no-scrollbar">
+<button class="whitespace-nowrap rounded-full bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-4 py-1.5 text-sm font-medium">Tuần này</button>
+<button class="whitespace-nowrap rounded-full bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700 px-4 py-1.5 text-sm font-medium">Tháng này</button>
+<button class="whitespace-nowrap rounded-full bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700 px-4 py-1.5 text-sm font-medium">Tùy chỉnh</button>
+</div>
+</div>
+<!-- Transaction History -->
+<div class="p-4 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold">Lịch sử giao dịch</h3>
+<p class="text-primary text-sm font-medium">Xem tất cả</p>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Transaction Item 1 -->
+<div class="flex items-center justify-between p-3 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">cleaning_services</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Nguyễn Văn An</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Dọn dẹp nhà cửa • 14:30, 24/05</p>
+</div>
+</div>
+<p class="text-emerald-500 text-sm font-bold">+450.000đ</p>
+</div>
+<!-- Transaction Item 2 -->
+<div class="flex items-center justify-between p-3 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">plumbing</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Trần Thị Bích</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Sửa ống nước • 10:15, 24/05</p>
+</div>
+</div>
+<p class="text-emerald-500 text-sm font-bold">+320.000đ</p>
+</div>
+<!-- Transaction Item 3 -->
+<div class="flex items-center justify-between p-3 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">electrical_services</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Lê Minh Tâm</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Sửa điện lạnh • 08:00, 23/05</p>
+</div>
+</div>
+<p class="text-emerald-500 text-sm font-bold">+1.200.000đ</p>
+</div>
+<!-- Transaction Item 4 -->
+<div class="flex items-center justify-between p-3 bg-white dark:bg-slate-800 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center text-slate-500">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">Rút tiền về NH</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Techcombank • 17:45, 22/05</p>
+</div>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">-2.000.000đ</p>
+</div>
+</div>
+</div>
+<div class="h-20"></div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pb-6 pt-2 z-20">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-[10px] font-medium">Lịch hẹn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<p class="text-[10px] font-bold">Thu nhập</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium">Tài khoản</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

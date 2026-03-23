@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .ios-shadow {
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        input[type="checkbox"]:checked {
+            background-image: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27white%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-200">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Hoàn tất công việc</h1>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</div>
+<main class="max-w-md mx-auto pb-32">
+<!-- Job ID & Customer Info -->
+<div class="p-4 bg-white dark:bg-slate-900 mb-2 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-3">
+<div class="size-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">plumbing</span>
+</div>
+<div>
+<p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Mã đơn hàng: #99281</p>
+<h2 class="text-base font-bold">Thông tắc bồn rửa mặt &amp; Thay vòi</h2>
+</div>
+</div>
+</div>
+<!-- Section: Completed Items Checklist -->
+<section class="mt-4 px-4">
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-wide mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">fact_check</span>
+                Các hạng mục đã sửa
+            </h3>
+<div class="space-y-1 bg-white dark:bg-slate-900 rounded-xl overflow-hidden ios-shadow border border-slate-100 dark:border-slate-800">
+<label class="flex items-center gap-4 p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input checked="" class="size-5 rounded border-slate-300 text-primary focus:ring-primary/20 bg-transparent" type="checkbox"/>
+<span class="text-slate-800 dark:text-slate-200 font-medium">Thông tắc bồn rửa</span>
+</label>
+<div class="mx-4 border-t border-slate-100 dark:border-slate-800"></div>
+<label class="flex items-center gap-4 p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input checked="" class="size-5 rounded border-slate-300 text-primary focus:ring-primary/20 bg-transparent" type="checkbox"/>
+<span class="text-slate-800 dark:text-slate-200 font-medium">Thay vòi nước mới (TOTO)</span>
+</label>
+<div class="mx-4 border-t border-slate-100 dark:border-slate-800"></div>
+<label class="flex items-center gap-4 p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<input class="size-5 rounded border-slate-300 text-primary focus:ring-primary/20 bg-transparent" type="checkbox"/>
+<span class="text-slate-800 dark:text-slate-200 font-medium">Vệ sinh đường ống âm tường</span>
+</label>
+</div>
+</section>
+<!-- Section: Evidence Photos -->
+<section class="mt-8 px-4">
+<div class="flex items-center justify-between mb-3">
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-wide flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+                    Chụp ảnh nghiệm thu
+                </h3>
+<span class="text-xs font-medium text-slate-400">Tối đa 4 ảnh</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<!-- Existing Photo -->
+<div class="relative aspect-square bg-slate-200 dark:bg-slate-800 rounded-xl overflow-hidden group">
+<div class="absolute top-2 right-2 bg-black/50 text-white rounded-full p-1 cursor-pointer">
+<span class="material-symbols-outlined text-sm block">close</span>
+</div>
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up of a repaired chrome kitchen faucet" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDc_UnLtumv_4ATgYOAVkFnjhuo24CLJqtboOOV-jwWVRg78D10PAKmUi1mLntBpxxBXU81Jnzt2mnlQ6SomBwwtWyv7XpT9-uh8iiZWhASbTevQVJSTgqLZdQ1wp_CofUcgPMXa0t0-e82gAi1-WJjEsQOHxeuh4V590WHst1HkILvZ1wDp2TF-L5U5FZMtV4HUNO3b4wVvessrw_JR9dSsltSDDtzz8PWseB6JSco7IXR8fTzLVbzF5cwXgZb5wYa49Kq7ysUGnk')"></div>
+</div>
+<!-- Photo Upload Placeholder -->
+<button class="aspect-square border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl flex flex-col items-center justify-center gap-2 text-slate-400 hover:border-primary hover:text-primary transition-all bg-white dark:bg-slate-900">
+<span class="material-symbols-outlined text-3xl">add_a_photo</span>
+<span class="text-xs font-medium">Thêm ảnh</span>
+</button>
+</div>
+</section>
+<!-- Section: Final Payment Amount -->
+<section class="mt-8 px-4">
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-wide mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">payments</span>
+                Chi phí thanh toán
+            </h3>
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800 ios-shadow">
+<div class="flex items-center justify-between mb-4">
+<span class="text-slate-600 dark:text-slate-400">Tiền công &amp; Vật tư</span>
+<span class="text-slate-800 dark:text-slate-200 font-medium">450.000đ</span>
+</div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-slate-600 dark:text-slate-400">Phụ phí phát sinh</span>
+<span class="text-slate-800 dark:text-slate-200 font-medium">50.000đ</span>
+</div>
+<div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<span class="text-base font-bold text-slate-900 dark:text-slate-100">Tổng cộng</span>
+<div class="relative">
+<input class="w-32 text-right text-lg font-bold text-primary border-none focus:ring-0 p-0 bg-transparent" readonly="" type="text" value="500.000"/>
+<span class="text-primary font-bold">đ</span>
+</div>
+</div>
+<p class="mt-3 text-[10px] text-slate-400 italic text-right">Giá đã bao gồm thuế VAT (nếu có)</p>
+</div>
+</section>
+<!-- Additional Notes -->
+<section class="mt-6 px-4">
+<h3 class="text-sm font-bold text-slate-500 uppercase tracking-wide mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">notes</span>
+                Ghi chú cho khách hàng
+            </h3>
+<textarea class="w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 focus:border-primary focus:ring-primary/20 text-sm min-h-[100px]" placeholder="Ví dụ: Bảo hành vòi nước 6 tháng..."></textarea>
+</section>
+</main>
+<!-- Bottom Action Button Area -->
+<div class="fixed bottom-0 inset-x-0 p-4 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 z-50">
+<div class="max-w-md mx-auto flex flex-col gap-2">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-primary/20 active:scale-[0.98]">
+<span class="material-symbols-outlined">send_and_archive</span>
+                Gửi yêu cầu thanh toán
+            </button>
+<p class="text-[11px] text-center text-slate-500 font-medium">
+                Khách hàng sẽ nhận được thông báo nghiệm thu ngay lập tức
+            </p>
+</div>
+</div>
+</body></html>

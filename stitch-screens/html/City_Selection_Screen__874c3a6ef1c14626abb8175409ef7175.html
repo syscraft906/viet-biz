@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f8f9fa",
+                        "background-dark": "#111921",
+                        "story-gradient-start": "#f9ce34",
+                        "story-gradient-mid": "#ee2a7b",
+                        "story-gradient-end": "#6228d7"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.25rem",
+                        "3xl": "1.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #197fe6;
+        }
+        .story-ring {
+            background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7);
+            padding: 2.5px;
+        }
+        .story-ring-inner {
+            background: white;
+            padding: 2px;
+        }
+        .glass-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, transparent 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-slate-950 min-h-screen shadow-xl pb-24">
+<header class="sticky top-0 z-30 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md px-4 py-4 flex items-center justify-between border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-2">
+<div class="bg-primary size-8 rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">map</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">Vị Ngon Việt</h1>
+</div>
+<div class="flex gap-3">
+<button class="size-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<button class="size-10 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined text-xl">search</span>
+</button>
+</div>
+</header>
+<section class="py-5">
+<div class="flex items-center justify-between px-4 mb-4">
+<h2 class="text-lg font-bold">Câu chuyện nổi bật</h2>
+<button class="text-primary text-sm font-semibold">Tất cả</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-4 hide-scrollbar">
+<div class="flex flex-col items-center gap-1.5 shrink-0">
+<div class="relative size-[72px] flex items-center justify-center">
+<img alt="Profile" class="size-full rounded-full object-cover border-2 border-slate-100 dark:border-slate-800" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8E-0WsjZOWxXGNg3PmfflPjATONQqtREO5H5a8sXw2H3bmd5WxEWSNuYAKPIpoYK9KSg0d2QjRVN7V18YDilLF__NPBbEdvjBPzNH6KHjuv36IerUMnaQptWTHz9GK3ee-d9qzogCB1yr5PfJRztoSBx_dNVQ2I18B18UkF98HCcQgW17YFqCAt1wLqP9QKlNbt77UkbCoo69-9ZbUYLXxzI_TbA2cOdO1ZTUfmTt-8lttchEra23tA7o7-fX9NZzv7VF85fuxJI"/>
+<div class="absolute bottom-0 right-0 size-6 bg-primary border-2 border-white dark:border-slate-950 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px] font-bold">add</span>
+</div>
+</div>
+<span class="text-[11px] font-medium text-slate-500">Tin của bạn</span>
+</div>
+<div class="flex flex-col items-center gap-1.5 shrink-0">
+<div class="story-ring size-[72px] rounded-full">
+<div class="story-ring-inner size-full rounded-full dark:bg-slate-950">
+<img alt="Pho Thin" class="size-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKT4RmEz9N5fEIx1G9nDy0RO0Ip0UBOTnDXQNScvSWlHvmPBggBKCF1gzGo_xU-d0Ehp8QFT1Cpy09tWOKVKpDeYR_CYZzXq-IvgOluBf8-Ql_ZQ5u8n7VFAnKy1L4zHBZUGtx1au7OfMOw6aTQU0NYdVMTTAeDX6DNspblxbptuLT0upwGi23uxpwO4tVYkuQ2SWmYF1xoYC9r7YXz6o7Dt9xDnAGu5wPXjv1Cte8mLww1aKxt-kt6ZpqGPNxOhYpsz2juqWTQ64"/>
+</div>
+</div>
+<span class="text-[11px] font-bold">Phở Thìn</span>
+</div>
+<div class="flex flex-col items-center gap-1.5 shrink-0">
+<div class="story-ring size-[72px] rounded-full">
+<div class="story-ring-inner size-full rounded-full dark:bg-slate-950">
+<img alt="Coffee House" class="size-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAaBuzomUvts2OeZIcvynGHfwqgw6tHVoraXVEzdp12z4O5cBpsZhZ8Fal2DdUheV30K0SZ1f3sTF38zUWA1yfZJv_47XQRmYtdaxHrEnM8_hw0eWA35-Oo4m3MM9ZI51zta5yD4gooRJzf_aOBvbZC4oynQQ7NC3BbafAM6M_pfb6HYRmuqxevR1xthvqvSzFgPnyR5Zakd3_-YvcaqpytevcbqS7KtN207kCA0s_TLMVSZMVbOIlAS8h3eH0h7z4e3fatvZC7Kw"/>
+</div>
+</div>
+<span class="text-[11px] font-bold">Cà Phê Trứng</span>
+</div>
+<div class="flex flex-col items-center gap-1.5 shrink-0">
+<div class="story-ring size-[72px] rounded-full">
+<div class="story-ring-inner size-full rounded-full dark:bg-slate-950">
+<img alt="Banh Mi" class="size-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgqVWfLx2zUnfj6CFul_Hx2Q9oqRiC0BM5uGGzQ5mE12jcF5l6v1FnNVd_tVd8_9OLyi7g9IeBa_pcprc0M8sQC7lqohc-MUBCGpDkk8Rz9W9Zx7GXwlDf4-oyMWUpo9yGxg52gbfNa5qhKocJgk-6fHDdCvqmWdNaT6wgjpjHHRytABBmBvVG1V3Vkv3yk_E4PsGX0bS9oZX6AorHaMGWeP_GhZBtRu5rideCAsfCD3zB6JkDDuEYC3sB34N5lp37XIAKEa0L1YU"/>
+</div>
+</div>
+<span class="text-[11px] font-bold">Bánh Mì Hội An</span>
+</div>
+<div class="flex flex-col items-center gap-1.5 shrink-0">
+<div class="story-ring size-[72px] rounded-full">
+<div class="story-ring-inner size-full rounded-full dark:bg-slate-950">
+<img alt="Local Shop" class="size-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj3CCes6hk-Gk0gFcR13LvZWS8gev6TslRYjzkH6G9kLoHHteqVfVLObndkZ3YmM2Kd7EGnZ5xHMdc3KqeOWaNz6hM5MJpWDqYZcuZ00yio-xRzeevAdVlzJpg9tsnT47bIvS_tPHn9dY6SsVuuTAkC6p16vSbrr_dZ6mVozzT_Zg0PTNMXTQ9UlQaEQcOXrZ7T9_Gi-t_RPzJ2yjzBh8hdlUoXI3ngLJ1Ys6neyX1aBLE0mXflXp7-tnNOa4wT5dzCdsxCjp1E7s"/>
+</div>
+</div>
+<span class="text-[11px] font-bold">Gốm Bát Tràng</span>
+</div>
+</div>
+</section>
+<section class="px-4 py-2">
+<div class="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl">
+<img alt="Owner Story" class="absolute inset-0 size-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEGy9csHeG6TkyTejOjJ8s4OJXsRT-pnwxHN1e_zizO3UDoR28uvpt5LmX1cCa9Dp6g5cqmfngLRmCM4oB41VRmvrY5ierECMMWOY_sebWacUd6WfN2Bqb-4ir-JBJkSS_w63fqcBh7VrT6QGfqEaiHDCgSLh7qpTx1NdPjv9jV96NLxYE5tiUPjZ_U4KjzjThL5q2NQqzwCiPKeIgNdvZgxHiEO3h2AGC_N3zX51SWmLUeStXXKHMSZBVZVB7MoRhDHB402ITB6I"/>
+<div class="absolute inset-0 glass-overlay flex flex-col justify-end p-6">
+<div class="mb-4">
+<span class="bg-white/20 backdrop-blur-md text-white text-[10px] uppercase font-bold tracking-[0.15em] px-3 py-1 rounded-full border border-white/30">
+                            Câu chuyện của ngày
+                        </span>
+</div>
+<h3 class="text-3xl font-extrabold text-white mb-3 leading-[1.15]">Hành trình 30 năm gìn giữ vị Phở Thìn</h3>
+<p class="text-slate-200 text-sm line-clamp-2 mb-6 opacity-90 leading-relaxed">
+                        Từ một gánh hàng nhỏ trên phố cổ, ông Thìn đã xây dựng nên một thương hiệu phở nức tiếng khắp thủ đô với hương vị đặc trưng không đổi...
+                    </p>
+<div class="flex items-center justify-between">
+<button class="bg-white text-slate-900 font-bold px-6 py-3 rounded-2xl flex items-center gap-2 active:scale-95 transition-transform shadow-lg">
+                            Đọc thêm
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<div class="flex items-center gap-4 text-white">
+<button class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0">favorite</span>
+<span class="text-[10px] font-bold">1.2k</span>
+</button>
+<button class="flex flex-col items-center gap-1">
+<span class="material-symbols-outlined">share</span>
+<span class="text-[10px] font-bold">Chia sẻ</span>
+</button>
+</div>
+</div>
+</div>
+<div class="absolute top-6 left-6 flex items-center gap-2 bg-black/30 backdrop-blur-lg px-3 py-2 rounded-xl border border-white/10">
+<div class="size-8 rounded-full overflow-hidden border-2 border-white/50">
+<img alt="Logo" class="size-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoV2ykjD8pAN4rTTy330SFIcMeOL4WyKrgYQTZNgXWTGRcy7bGApqydmuZ9ZJERZ44dEVa76_Ufrhp5kyWP5nF_l8iFbO6ccSprQhlas9QPX9e_omZQTR4qKZlqHjyjX4n3a8DIQbq5Fe5Nh-k_RXXFay7RpVxG5KwyxaVDGmKZZgH_vL-aXhDpJcBfVurrmVNL1aDu6N8Dm5CwwGNO_KRqDYeOjH8iaZ0hBx_1VDt0xNOksVEEIO275ppLs2Z3PBmEic-zkd8hNA"/>
+</div>
+<div>
+<p class="text-[10px] font-bold text-white leading-none">Phở Thìn Lò Đúc</p>
+<p class="text-[9px] text-white/70 leading-none mt-1">Hà Nội • 4.9 ★</p>
+</div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-2 gap-4 px-4 py-8">
+<div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-2xl border border-slate-100 dark:border-slate-800">
+<div class="text-primary mb-2">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h4 class="text-sm font-bold mb-1">Cửa hàng xác thực</h4>
+<p class="text-xs text-slate-500 leading-tight">100% doanh nghiệp được xác minh trực tiếp.</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-2xl border border-slate-100 dark:border-slate-800">
+<div class="text-amber-500 mb-2">
+<span class="material-symbols-outlined">volunteer_activism</span>
+</div>
+<h4 class="text-sm font-bold mb-1">Gắn kết cộng đồng</h4>
+<p class="text-xs text-slate-500 leading-tight">Xây dựng niềm tin thông qua câu chuyện thật.</p>
+</div>
+</section>
+</div>
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 px-6 py-3 pb-8 flex justify-between items-center z-40">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Trang chủ</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Khám phá</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Đã lưu</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Cá nhân</span>
+</div>
+</nav>
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md pointer-events-none pb-2 z-50">
+<div class="mx-auto h-1 w-32 rounded-full bg-slate-300 dark:bg-slate-700 opacity-60"></div>
+</div>
+
+</body></html>

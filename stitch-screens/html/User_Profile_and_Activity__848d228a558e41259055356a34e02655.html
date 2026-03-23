@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>User Profile and Activity</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-[430px] mx-auto bg-white dark:bg-slate-900 shadow-xl">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 sticky top-0 z-10 border-b border-slate-100 dark:border-slate-800 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Trang cá nhân</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-transparent text-slate-900 dark:text-slate-100 p-0">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Profile Section -->
+<div class="flex p-6 @container">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32 border-4 border-white dark:border-slate-800 shadow-md" data-alt="Portrait of a young Vietnamese woman smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvSv6Zsql9Ns-SYLJnaAIrSaSEVDq3EL3jHsvGs-6ZS5GA25jdUp0CffDmkdcGH4rdirfgZJT5nT9DW2w9KwqzkoL1j9S7UGY19lCPlMReV0mgJL29BXe86wK5yrzZia4O9yPz1-2m4C2mDkL4o0nJz9hgm2Peg8v4TcXX60pdOGE0tszn72mE7EbUbu7RvbSg2Y_Rk--PUIlCYzfitp34P5h4gAOPLELUWN2D0aHua0ok-GUQMAf4CUGdaFCGb0rxC7rdOAGr7sU");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1.5 rounded-full border-2 border-white dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">edit</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight text-center">Linh Nguyễn</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-400 px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wider">Thành viên Đồng</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal text-center mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Hà Nội, Việt Nam
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="flex gap-3 px-4 py-3">
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center text-center shadow-sm">
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold">24</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Đánh giá</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center text-center shadow-sm">
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold">12</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Ảnh</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center text-center shadow-sm">
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold">45</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Đã lưu</p>
+</div>
+</div>
+<!-- Tabs Navigation -->
+<div class="mt-4">
+<div class="flex border-b border-slate-100 dark:border-slate-800 px-4 justify-between sticky top-[60px] bg-white dark:bg-slate-900 z-10">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-tight">Hoạt động</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-tight">Yêu thích</p>
+</a>
+</div>
+</div>
+<!-- Activity Feed -->
+<div class="flex flex-col gap-6 p-4 bg-background-light dark:bg-background-dark min-h-[400px]">
+<!-- Activity Item 1 -->
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-center bg-cover" data-alt="A bowl of delicious traditional pho" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsJqzQplf2dOZuaC3EHec6fyQ3JjKpJUpTPs1b0OKyV58fyUA2IeUmYHLvAdWqCZeKuxtlWYJMVbIAAr_W2XFY8ixyAqRkBK3Ux6t3thQP2CItikpW0E8vuFwo9KE8EL_KTrTp0UiUPnlOeqn6H7DPsbxf607FHloaiyD-gh_S7z77roytkLm2Y7gVckuQTK0INH_FxMvNC--Y8f7VrnSrmrEox9l7b36ioI7NJXcjKMksNhwDn_3qaqQwWVHacIVy2-4Ms6jLxtA')"></div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-sm">Phở Thìn Lò Đúc</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">2 giờ trước • Ẩm thực</p>
+</div>
+</div>
+<div class="flex items-center gap-0.5 text-yellow-400">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="text-slate-900 dark:text-slate-100 font-bold text-xs ml-0.5">5.0</span>
+</div>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed mb-3">
+                    Hương vị phở vẫn đỉnh cao như ngày nào. Nước dùng đậm đà, nhiều hành rất hợp khẩu vị. Sẽ quay lại nhiều lần!
+                </p>
+<div class="flex gap-2 overflow-x-auto pb-1">
+<div class="w-24 h-24 flex-shrink-0 rounded-lg bg-center bg-cover" data-alt="Close up of sliced beef in pho" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA9L6WTymfJvm7ox_-C9hUJxAQWq1edXSLysFOHOnxY76mpf5uQC_q3mJJ4_T6gSwu9ab2ux0wCLLGs7j5qn1OrpqWvGwawkOOc5SWbPK8XDkScOopMd85RETViACuixV8QljjfET2w4adnyE2Y-R94W4cSJTCd7VcWZdrk9gDm7DZwbA4aoxwntD0fFYY3WkuojqCuiyBg7DTnxZHgpy-dMgEH_jHH6cN2INelTYPCl4rfWOdQruTt2t8K1xlTMA5f_aWo32D_DtA')"></div>
+<div class="w-24 h-24 flex-shrink-0 rounded-lg bg-center bg-cover" data-alt="Table set with bowls of pho" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCO9aRySA2WppTyAcYDVXaC_P485cG5yaxs039CUA2szYAadOJCqoA52l-x__dVCnZUARSRwcazxWzwqBZBi_y2S3nzyh1mvPYHkMo_GKPwu3HZM-Hi8gbrbGoYnjPfLKWfv4vHXfhszK3a3iXoqFur0k0YL1OKTV7XbvKjkBB388sI_LVxgwpM8KHBzdMHpDBKW80UOz6ZEbrHddH7AnCkfWHPJEVYxS2v74dENV6I6ZaSr7jwXns6f0XFT5Fskt4vvsBvsaRte2E')"></div>
+</div>
+<div class="flex items-center gap-4 mt-4 pt-3 border-t border-slate-50 dark:border-slate-700">
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-xs font-medium">
+<span class="material-symbols-outlined text-lg">thumb_up</span> 12
+                    </button>
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-xs font-medium">
+<span class="material-symbols-outlined text-lg">chat_bubble</span> 3
+                    </button>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3 mb-3">
+<div class="w-10 h-10 rounded-lg bg-center bg-cover" data-alt="A modern cozy coffee shop interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5nFzPTRjVCkh4l-k4dB62llJtAVbEjxAl2giMwMsjfjORJkGZQr4wY4k-Gse3L3VRbXMaDsmqcCOe751VE_sXAPoFX97vgof2zvjF95uLqk8oYBEW7paD_D1Ej6bQXUlnOsTZQv-Dx3vumG7wPwB1rWr4Y80P6NoUOjMTKCM5028qbNn1qYRfXrU0Eq0D6go_0yqU9lUZ9BoYL1-0nG7FddpbOX78BV_Sk9P68MswejKhWnAuUQ5VPiyR6E11BLUzZ-fmNnL5VSU')"></div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-sm">Cộng Cà Phê - Trúc Bạch</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Hôm qua • Cà phê</p>
+</div>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed mb-3">
+                    View hồ Trúc Bạch rất đẹp, không gian yên tĩnh thích hợp để làm việc. Đồ uống dừa vẫn là chân ái.
+                </p>
+<div class="flex items-center gap-4 mt-2">
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-xs font-medium">
+<span class="material-symbols-outlined text-lg">thumb_up</span> 8
+                    </button>
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-xs font-medium">
+<span class="material-symbols-outlined text-lg">chat_bubble</span> 0
+                    </button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="sticky bottom-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 pb-safe px-4 py-2 flex items-center justify-between shadow-[0_-4px_10px_rgba(0,0,0,0.03)]">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-bold tracking-tight">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">search</span>
+<p class="text-[10px] font-bold tracking-tight">Tìm kiếm</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<p class="text-[10px] font-bold tracking-tight">Thông báo</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">account_circle</span>
+<p class="text-[10px] font-bold tracking-tight">Cá nhân</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">menu</span>
+<p class="text-[10px] font-bold tracking-tight">Thêm</p>
+</a>
+</div>
+</div>
+</body></html>

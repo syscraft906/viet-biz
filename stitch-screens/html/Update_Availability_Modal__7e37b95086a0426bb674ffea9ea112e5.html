@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-0 m-0">
+<div class="relative flex h-[844px] w-[390px] flex-col bg-background-light dark:bg-background-dark overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-800 rounded-[3rem]">
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-[120%] h-[120%] bg-gradient-to-br from-primary/30 to-transparent rounded-full blur-3xl"></div>
+</div>
+<div class="relative z-10 flex h-full w-full flex-col justify-end">
+<div class="flex-1 p-6 flex flex-col justify-center items-center opacity-40">
+<span class="material-symbols-outlined text-6xl text-slate-400 mb-4">calendar_today</span>
+<p class="text-center font-medium">Lịch làm việc</p>
+</div>
+<div class="flex flex-col items-stretch bg-white dark:bg-slate-900/90 ios-blur rounded-t-[2.5rem] shadow-2xl border-t border-slate-200/50 dark:border-slate-700/50">
+<div class="flex h-8 w-full items-center justify-center">
+<div class="h-1.5 w-12 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<div class="flex flex-col px-6 pb-8 pt-2">
+<div class="flex justify-between items-center mb-6">
+<h2 class="text-slate-900 dark:text-white text-2xl font-bold leading-tight tracking-tight">Cập nhật trạng thái</h2>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<div class="mb-6">
+<div class="flex h-12 w-full items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Sẵn sàng nhận khách</span>
+<input checked="" class="hidden" name="status" type="radio" value="available"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Bận việc riêng</span>
+<input class="hidden" name="status" type="radio" value="busy"/>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<label class="flex flex-col">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2 ml-1">Bắt đầu</p>
+<div class="relative">
+<input class="form-input w-full rounded-xl text-slate-900 dark:text-white border-none bg-slate-100 dark:bg-slate-800 focus:ring-2 focus:ring-primary h-14 pl-4 pr-10 text-base font-medium" readonly="" type="text" value="08:00 AM"/>
+<span class="material-symbols-outlined absolute right-3 top-4 text-slate-400">schedule</span>
+</div>
+</label>
+<label class="flex flex-col">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2 ml-1">Kết thúc</p>
+<div class="relative">
+<input class="form-input w-full rounded-xl text-slate-900 dark:text-white border-none bg-slate-100 dark:bg-slate-800 focus:ring-2 focus:ring-primary h-14 pl-4 pr-10 text-base font-medium" readonly="" type="text" value="10:00 AM"/>
+<span class="material-symbols-outlined absolute right-3 top-4 text-slate-400">schedule</span>
+</div>
+</label>
+</div>
+<div class="mb-6">
+<div class="flex items-center justify-between p-4 rounded-xl bg-slate-100 dark:bg-slate-800">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">repeat</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-sm font-bold">Lặp lại hàng tuần</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Thứ 2, Thứ 4, Thứ 6</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-300 dark:bg-slate-600 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<div class="mb-8">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider pb-2 ml-1">Ghi chú nội bộ</p>
+<textarea class="form-textarea w-full rounded-xl text-slate-900 dark:text-white border-none bg-slate-100 dark:bg-slate-800 focus:ring-2 focus:ring-primary min-h-[100px] p-4 text-base font-normal placeholder:text-slate-400" placeholder="Thêm ghi chú cho riêng bạn..."></textarea>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full h-14 bg-primary hover:bg-primary/90 text-white rounded-xl font-bold text-lg transition-colors shadow-lg shadow-primary/20">
+                            Lưu thay đổi
+                        </button>
+<button class="w-full h-14 bg-transparent text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 rounded-xl font-semibold text-base transition-colors">
+                            Hủy bỏ
+                        </button>
+</div>
+</div>
+<div class="h-8 bg-transparent"></div>
+</div>
+</div>
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-900/20 dark:bg-white/20 rounded-full z-20"></div>
+</div>
+</body></html>

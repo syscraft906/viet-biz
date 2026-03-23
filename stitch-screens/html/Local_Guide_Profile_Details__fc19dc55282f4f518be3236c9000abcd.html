@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Local Guide Profile</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative mx-auto max-w-md min-h-screen flex flex-col bg-white dark:bg-background-dark shadow-xl overflow-x-hidden pb-20">
+<header class="sticky top-0 z-50 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-3 justify-between border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-slate-100 flex items-center justify-center p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Hồ sơ hướng dẫn viên</h1>
+<button class="text-slate-900 dark:text-slate-100 flex items-center justify-center p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto">
+<section class="flex flex-col items-center px-4 py-6 gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 border-4 border-white dark:border-slate-800 shadow-lg" data-alt="Portrait of a friendly Vietnamese local guide" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFp8o6krm8uNnqqcks9bof3yCHhnREqUTynfAWJ5488DVwp2_y2njD2GHRcXDuwNRp49ylKnpgxwcqgkDMbRg5B88gqp0DRRGkFrtXoCpYoXsf8jfcwmkJbRNLyK_ox13KukJ9j68o2a6UtdPOKxYz86EhsSKI9vkMCnw33ajT5JwLPjgo7dlqYCLTmkfnyLN_a_-383Q_zeubXpE_bdIkkDcotvGmht0frLv72_mVL85-yrvsmUzNxTfYCqlcF9qZy3shCtylFoM");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1 rounded-full border-2 border-white dark:border-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined !text-[14px]">verified</span>
+</div>
+</div>
+<div class="text-center">
+<h2 class="text-2xl font-bold tracking-tight">Nguyễn Văn A</h2>
+<p class="text-primary font-medium flex items-center justify-center gap-1 mt-1">
+<span class="material-symbols-outlined !text-[18px]">verified_user</span>
+                        Verified Guide
+                    </p>
+<div class="flex items-center justify-center gap-1 mt-1 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-yellow-500 !text-[18px] fill-[1]">star</span>
+<span class="font-bold text-slate-900 dark:text-slate-100">4.9</span>
+<span>(120 đánh giá)</span>
+</div>
+</div>
+<div class="flex w-full gap-3 mt-2">
+<button class="flex-1 flex items-center justify-center gap-2 h-12 bg-primary text-white rounded-xl font-bold transition-transform active:scale-95 shadow-md shadow-primary/20">
+<span class="material-symbols-outlined !text-[20px]">calendar_today</span>
+                        Đặt lịch ngay
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 h-12 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-xl font-bold transition-transform active:scale-95">
+<span class="material-symbols-outlined !text-[20px]">chat_bubble</span>
+                        Nhắn tin
+                    </button>
+</div>
+</section>
+<div class="h-2 bg-slate-50 dark:bg-slate-900 border-y border-slate-100 dark:border-slate-800"></div>
+<section class="px-4 py-5">
+<h3 class="text-lg font-bold mb-2">Về tôi</h3>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                    Chào bạn! Tôi là một người yêu Hà Nội và có 5 năm kinh nghiệm dẫn tour địa phương. Tôi sẽ giúp bạn khám phá những ngõ ngách và ẩm thực độc đáo nhất của Việt Nam, đặc biệt là những quán ăn chỉ người bản địa mới biết.
+                </p>
+</section>
+<div class="h-2 bg-slate-50 dark:bg-slate-900 border-y border-slate-100 dark:border-slate-800"></div>
+<section class="px-4 py-5">
+<h3 class="text-lg font-bold mb-4">Lịch trình gợi ý</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl hover:shadow-md transition-shadow">
+<div class="bg-primary/10 dark:bg-primary/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<div class="flex-1">
+<p class="font-bold">Food tour ngõ ngách</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Khám phá 5 món ăn đặc sắc</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">500k</p>
+<p class="text-xs text-slate-500">/người</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl hover:shadow-md transition-shadow">
+<div class="bg-primary/10 dark:bg-primary/20 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">camera</span>
+</div>
+<div class="flex-1">
+<p class="font-bold">Hà Nội Xưa &amp; Nay</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Tour chụp ảnh phố cổ 4h</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">800k</p>
+<p class="text-xs text-slate-500">/người</p>
+</div>
+</div>
+</div>
+</section>
+<div class="h-2 bg-slate-50 dark:bg-slate-900 border-y border-slate-100 dark:border-slate-800"></div>
+<section class="py-5">
+<h3 class="text-lg font-bold px-4 mb-4">Ảnh trải nghiệm</h3>
+<div class="flex overflow-x-auto gap-3 px-4 no-scrollbar">
+<div class="flex-none w-48 aspect-video rounded-xl bg-cover bg-center overflow-hidden" data-alt="Group of tourists eating street food in Hanoi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCp6AHp-IrIlBtwz2ErHtWjIZFwYHYUXEzbgI0q3_NuZ3TvVTRqzfindXK2WHK31-oJ9c1Yfnah9G4ZZjqG8nC1Zn5Z1-q09v7Wj7G_ZtSD_FUKM-9Ppx1ZvmjTQ2WFYVNVsM__obcaoT7K1cIYN596Rt2-r_ES6QD4OxXgCzpnVAVfjPIgbosPNICU9JA-NCpYtoTGPAblE8H3NVnjYa4JAt5fr3kqZzpGQxpFQJqmqmSd371q1qdeSBmiX5U9IEZ5IduUufeALxg");'>
+</div>
+<div class="flex-none w-48 aspect-video rounded-xl bg-cover bg-center overflow-hidden" data-alt="Beautiful architecture of old town Vietnam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJ5nYiYx2gqggMvixo75aUx4x15Nc7vznsNW1GnX-wcQUEbeYFQTTXKd1xRs4hVxQp0TKWFXJAzwaRoEG192ERQEI38E22um0ZT4hyRJHbYsuSRpNHYKSgNfsG4dYDH1LBwsjzfgsMIbF2QRrRWDwL8qmZelTsmUxo2mr38fS-fcrMugBiFWcxW0kP_kTOTFZ7W59t2fJZ2phvouQHG80wQ0A7zcqcVUHd012FyohSrg-57uj8QnxZ09yDvUjSLnPkwlC18KfWpO4");'>
+</div>
+<div class="flex-none w-48 aspect-video rounded-xl bg-cover bg-center overflow-hidden" data-alt="Local coffee shop view in Vietnam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBizeiAmTtBR9kY1__vooivC7p3FVRFLTmT3k2Wlobr0FqtB0Bf0luiqq_vaYKqGzy0ThiZnKHSklvwSdmDYQkduMIJVHJBfnkmDRg8FQUvaf4I6rbUnXoU08PnYUp4saHHiY9V1B8s7lDFCc2bK9pSw0fbcgf2KP0S8ZW3zG_v3afLs-KWvnFnwUIS_R5ZNXPfIN1kk40PC8LluwNkDBW9tXCwragMti-KJuOaACdFuZPo-WszN4YohXyNozqS3pFckBcgshx3I18");'>
+</div>
+</div>
+</section>
+<div class="h-2 bg-slate-50 dark:bg-slate-900 border-y border-slate-100 dark:border-slate-800"></div>
+<section class="px-4 py-5 mb-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Đánh giá từ khách hàng</h3>
+<button class="text-primary text-sm font-bold">Xem tất cả</button>
+</div>
+<div class="space-y-4">
+<div class="p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary">JD</div>
+<div>
+<p class="font-bold text-sm">John Doe</p>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined !text-[12px] text-yellow-500 fill-[1]">star</span>
+<span class="material-symbols-outlined !text-[12px] text-yellow-500 fill-[1]">star</span>
+<span class="material-symbols-outlined !text-[12px] text-yellow-500 fill-[1]">star</span>
+<span class="material-symbols-outlined !text-[12px] text-yellow-500 fill-[1]">star</span>
+<span class="material-symbols-outlined !text-[12px] text-yellow-500 fill-[1]">star</span>
+</div>
+</div>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">Anh A cực kỳ nhiệt tình, biết rất nhiều quán bún chả ngon. Chuyến đi thật sự đáng nhớ!</p>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 mx-auto max-w-md bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 py-2 flex justify-between items-center z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">explore</span>
+<span class="text-[10px] font-medium">Khám phá</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-medium">Đã đặt</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-[10px] font-medium">Thông báo</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Hồ sơ</span>
+</a>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Yêu cầu báo giá - Bước 2</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Yêu cầu báo giá</h2>
+<div class="size-10 shrink-0"></div>
+</header>
+<!-- Progress Section -->
+<div class="flex flex-col gap-3 p-4 bg-background-light dark:bg-background-dark">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Thời gian &amp; Địa điểm</p>
+<p class="text-primary text-sm font-bold">2/3</p>
+</div>
+<div class="rounded-full bg-primary/20 h-2 w-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-300" style="width: 66%;"></div>
+</div>
+</div>
+<!-- Scrollable Content -->
+<main class="flex-1 overflow-y-auto pb-32">
+<!-- Address Section -->
+<section class="p-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold pb-3">Địa chỉ sửa chữa</h3>
+<div class="flex flex-col gap-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-3 text-primary/60">location_on</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white dark:bg-slate-800 border border-primary/20 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none text-sm" placeholder="Nhập địa chỉ của bạn" type="text"/>
+</div>
+<button class="flex items-center gap-2 text-primary text-sm font-medium hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-base">my_location</span>
+                        Sử dụng vị trí hiện tại
+                    </button>
+</div>
+</section>
+<div class="h-2 bg-primary/5"></div>
+<!-- Date Picker Section -->
+<section class="p-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold pb-2">Ngày mong muốn</h3>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-primary/5">
+<div class="flex items-center justify-between mb-4">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">chevron_left</span>
+</button>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Tháng 10 2023</p>
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-7 text-center mb-2">
+<div class="text-slate-400 text-xs font-bold uppercase">CN</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T2</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T3</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T4</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T5</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T6</div>
+<div class="text-slate-400 text-xs font-bold uppercase">T7</div>
+</div>
+<div class="grid grid-cols-7 gap-y-1">
+<!-- Simplified Calendar Grid -->
+<div class="h-10"></div><div class="h-10"></div><div class="h-10"></div>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">1</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">2</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">3</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">4</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full bg-primary text-white font-bold shadow-md shadow-primary/30">5</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">6</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">7</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10 text-slate-400">8</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10 text-slate-400">9</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">10</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">11</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">12</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">13</button>
+<button class="h-10 flex items-center justify-center text-sm rounded-full hover:bg-primary/10">14</button>
+</div>
+</div>
+</section>
+<div class="h-2 bg-primary/5"></div>
+<!-- Time Slots Section -->
+<section class="p-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold pb-4">Khung giờ</h3>
+<div class="grid grid-cols-1 gap-3">
+<label class="flex items-center p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-primary/10 cursor-pointer hover:border-primary transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input checked="" class="hidden peer" name="timeslot" type="radio"/>
+<span class="material-symbols-outlined text-primary mr-3">wb_sunny</span>
+<div class="flex-1">
+<p class="font-bold text-sm">Buổi sáng</p>
+<p class="text-xs text-slate-500">08:00 - 12:00</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-primary flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+</label>
+<label class="flex items-center p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-primary/10 cursor-pointer hover:border-primary transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="hidden peer" name="timeslot" type="radio"/>
+<span class="material-symbols-outlined text-primary mr-3">light_mode</span>
+<div class="flex-1">
+<p class="font-bold text-sm">Buổi chiều</p>
+<p class="text-xs text-slate-500">13:00 - 17:00</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 dark:border-slate-600"></div>
+</label>
+<label class="flex items-center p-4 bg-white dark:bg-slate-800 rounded-xl border-2 border-primary/10 cursor-pointer hover:border-primary transition-colors has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="hidden peer" name="timeslot" type="radio"/>
+<span class="material-symbols-outlined text-primary mr-3">dark_mode</span>
+<div class="flex-1">
+<p class="font-bold text-sm">Buổi tối</p>
+<p class="text-xs text-slate-500">18:00 - 21:00</p>
+</div>
+<div class="w-5 h-5 rounded-full border-2 border-slate-300 dark:border-slate-600"></div>
+</label>
+</div>
+</section>
+</main>
+<!-- Bottom Action Bar -->
+<footer class="absolute bottom-0 left-0 right-0 p-4 bg-white dark:bg-slate-900 border-t border-primary/10 pb-8">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/25 transition-transform active:scale-95">
+                Tiếp theo
+            </button>
+</footer>
+</div>
+</body></html>

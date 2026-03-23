@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quản lý lịch trình - Local Guide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#308ce8",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden border-x border-slate-200 dark:border-slate-800">
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 pb-2 justify-between border-b border-slate-100 dark:border-slate-800 shrink-0">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Quản lý lịch trình</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="text-primary">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<div class="bg-white dark:bg-slate-900 pt-4 pb-2 px-2 shrink-0">
+<div class="flex items-center justify-between mb-4 px-2">
+<h3 class="font-bold text-slate-900 dark:text-slate-100 text-base">Tháng 10, 2023</h3>
+<div class="flex gap-2">
+<button class="p-1 rounded-lg border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="p-1 rounded-lg border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex justify-between px-2 overflow-x-auto gap-2 no-scrollbar">
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl bg-primary text-white shadow-md shadow-primary/20">
+<span class="text-[10px] uppercase font-bold opacity-80">T2</span>
+<span class="text-lg font-bold">23</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800">
+<span class="text-[10px] uppercase font-bold text-slate-400">T3</span>
+<span class="text-lg font-bold">24</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800">
+<span class="text-[10px] uppercase font-bold text-slate-400">T4</span>
+<span class="text-lg font-bold">25</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800">
+<span class="text-[10px] uppercase font-bold text-slate-400">T5</span>
+<span class="text-lg font-bold">26</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800">
+<span class="text-[10px] uppercase font-bold text-slate-400">T6</span>
+<span class="text-lg font-bold">27</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800">
+<span class="text-[10px] uppercase font-bold text-slate-400">T7</span>
+<span class="text-lg font-bold">28</span>
+</div>
+<div class="flex flex-col items-center min-w-[45px] py-2 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50">
+<span class="text-[10px] uppercase font-bold text-slate-400">CN</span>
+<span class="text-lg font-bold">29</span>
+</div>
+</div>
+</div>
+<main class="flex-1 overflow-y-auto p-4 space-y-4 pb-24">
+<div class="flex items-center justify-between mb-2">
+<h4 class="text-sm font-bold text-slate-500 uppercase tracking-wider">Thứ hai, 23 Tháng 10</h4>
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-full">3 lịch trình</span>
+</div>
+<div class="relative pl-12 space-y-4">
+<div class="absolute left-4 top-0 bottom-0 w-0.5 bg-slate-200 dark:bg-slate-800"></div>
+<div class="relative">
+<div class="absolute -left-[37px] top-1 size-3 rounded-full border-2 border-primary bg-white dark:bg-slate-900 z-10"></div>
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold text-slate-400">08:00 - 12:00</span>
+<div class="bg-primary text-white p-4 rounded-xl shadow-lg shadow-primary/20">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold uppercase tracking-widest bg-white/20 px-2 py-0.5 rounded">Tour Đã Đặt</span>
+<span class="material-symbols-outlined text-sm">more_vert</span>
+</div>
+<h5 class="font-bold text-base leading-tight mb-1">Khám phá Ẩm thực Phố Cổ</h5>
+<p class="text-white/80 text-sm mb-3">Khách hàng: Minh Nguyễn (4 người)</p>
+<div class="flex items-center gap-2">
+<div class="size-6 rounded-full overflow-hidden bg-white/30">
+<img class="size-full object-cover" data-alt="Ảnh đại diện khách hàng nam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfTouksxA7MHS7BrcjrtrFcpUOpgxazO2i6NKJ_Mika5Qsgb8y6TxWUoufghn8iBnUgbn7-X7MeUR3C7XdzI5guL5BQhQZcVIdn0aPR_m3TDCh2xtHDc8cbL-ik-RBRiCL37PH1fDjDB80LExN14s4WQzJDoBEcRufrYNC1oo1EYhWHtoiXoYoEqKRqYCeXorjgcU1eibjXP859wcyKij-jbUJ_h9AL5v0OsF9piWr-iEiCeIHbtHPrkvP6de-N4TXZQk_GTSIlcM"/>
+</div>
+<span class="text-xs font-medium">Đã thanh toán cọc</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-[37px] top-1 size-3 rounded-full border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 z-10"></div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold text-slate-400">13:00 - 17:00</span>
+<div class="flex items-center gap-2">
+<span class="text-xs font-medium text-slate-500">Trạng thái: Sẵn sàng</span>
+<div class="w-8 h-4 bg-primary/20 rounded-full relative cursor-pointer">
+<div class="absolute right-0.5 top-0.5 size-3 bg-primary rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="border-2 border-dashed border-slate-200 dark:border-slate-800 p-4 rounded-xl flex flex-col items-center justify-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">event_available</span>
+<span class="text-sm font-medium">Chưa có tour được đặt</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -left-[37px] top-1 size-3 rounded-full border-2 border-orange-400 bg-white dark:bg-slate-900 z-10"></div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<span class="text-xs font-bold text-slate-400">18:00 - 22:00</span>
+<div class="flex items-center gap-2">
+<span class="text-xs font-medium text-orange-600">Trạng thái: Bận</span>
+<div class="w-8 h-4 bg-slate-200 dark:bg-slate-700 rounded-full relative cursor-pointer">
+<div class="absolute left-0.5 top-0.5 size-3 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-orange-50 dark:bg-orange-900/10 border border-orange-100 dark:border-orange-900/30 p-4 rounded-xl">
+<div class="flex items-center gap-2 text-orange-700 dark:text-orange-400 mb-1">
+<span class="material-symbols-outlined text-sm">person_off</span>
+<h5 class="font-bold text-sm leading-tight">Lịch cá nhân (Nghỉ ngơi)</h5>
+</div>
+<p class="text-orange-600/70 dark:text-orange-400/60 text-xs">Bạn sẽ không nhận được yêu cầu đặt tour trong khung giờ này.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mb-2 mt-8">
+<h4 class="text-sm font-bold text-slate-500 uppercase tracking-wider">Thứ ba, 24 Tháng 10</h4>
+</div>
+<div class="relative pl-12">
+<div class="absolute left-4 top-0 bottom-0 w-0.5 bg-slate-200 dark:bg-slate-800"></div>
+<div class="relative">
+<div class="absolute -left-[37px] top-1 size-3 rounded-full border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 z-10"></div>
+<div class="flex flex-col gap-2">
+<span class="text-xs font-bold text-slate-400">Cả ngày</span>
+<div class="border-2 border-dashed border-slate-200 dark:border-slate-800 p-8 rounded-xl flex flex-col items-center justify-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-3xl opacity-20">calendar_add_on</span>
+<button class="text-primary text-sm font-bold">Thiết lập khung giờ nhanh</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<button class="absolute bottom-24 right-6 size-14 bg-primary text-white rounded-full shadow-xl shadow-primary/40 flex items-center justify-center z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<nav class="absolute bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 px-6 py-2 pb-8 flex justify-between items-center shrink-0">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-medium">Khám phá</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">calendar_month</span>
+<span class="text-[10px] font-bold">Lịch trình</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-medium">Tin nhắn</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Cá nhân</span>
+</a>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Chọn thành phố</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl">
+<!-- Header Section -->
+<div class="flex items-center px-4 pt-6 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Chọn thành phố</h2>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="text-slate-500 dark:text-slate-400 flex bg-slate-50 dark:bg-slate-900 items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-slate-50 dark:bg-slate-900 h-full placeholder:text-slate-500 px-4 pl-2 text-base font-normal leading-normal" placeholder="Tìm kiếm thành phố" value=""/>
+</div>
+</label>
+</div>
+<!-- Current Location Button -->
+<div class="px-4 py-2">
+<div class="flex items-center gap-4 bg-primary/10 dark:bg-primary/20 p-4 rounded-xl justify-between cursor-pointer border border-primary/20">
+<div class="flex items-center gap-4">
+<div class="text-white flex items-center justify-center rounded-full bg-primary shrink-0 size-10">
+<span class="material-symbols-outlined text-[24px]">my_location</span>
+</div>
+<div>
+<p class="text-primary text-base font-semibold leading-tight">Sử dụng vị trí hiện tại</p>
+<p class="text-primary/70 text-xs font-normal">Quận 1, TP. Hồ Chí Minh</p>
+</div>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-primary">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto pb-8">
+<!-- Region: Miền Bắc -->
+<h3 class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2 pt-6">Miền Bắc</h3>
+<div class="space-y-1">
+<div class="flex items-center gap-4 hover:bg-slate-50 dark:hover:bg-slate-900 px-4 min-h-[64px] justify-between cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12" data-alt="Hanoi Old Quarter landmarks and architecture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBChIqOINi1ZaNLXcH0qHUOVkFMjvqbobyfmGkeGUGgJ0e0UvC93vNtqm8maio7F2NWxzWaLeo5in6kZjbdsv-e7ou0gCMTPDdfJ5KCbIzhL6AIchBjLh17zUzCWY4EBLe6wF25R10iIlu6iL71diBaEysDZD9l_4FpZOO0v2rFktkrA4fJBcTXzaxDdeWSpo9z6k0p9eXMWIvAno1fP4fgoDAb7HME9r7yTxUN5-JYIg4DBTCvjToIgWeDQuonl_ippcgPmCWFpqM");'></div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Hà Nội</p>
+</div>
+<div class="shrink-0">
+<!-- Checkmark placeholder -->
+</div>
+</div>
+<div class="flex items-center gap-4 hover:bg-slate-50 dark:hover:bg-slate-900 px-4 min-h-[64px] justify-between cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12" data-alt="Hai Phong city port and modern bridge" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAlb58ja6FNH4Ss2YuJAhH5b-WBpOntw7kvctOCNPBNqSTMbriuYNTwNhk25Zm3B4ZSCm0-pJtC72HfrBChHdv0nSqOk0eWy__Kmz3p1wHnVwkguglEKI_yfQhFD_uUNjO2pGm4uYBga0wO6P47NJVm_ZITOxyxwtp_7bwE9Bby5O7IyL-vOPDnucHYHozWGbyr7s190GI3LzgmjrP3BDCKBbqzpPxWDnZtlSA7oBvEdoniGfxUCy-o0dgw9HLQkiLkHOU2SvPd7fs");'></div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Hải Phòng</p>
+</div>
+</div>
+</div>
+<!-- Region: Miền Trung -->
+<h3 class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2 pt-6">Miền Trung</h3>
+<div class="space-y-1">
+<div class="flex items-center gap-4 hover:bg-slate-50 dark:hover:bg-slate-900 px-4 min-h-[64px] justify-between cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12" data-alt="Da Nang Dragon Bridge at night" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPR9JKqhLmJvvbyk-4fuifDsbFcC7sLDdlKngyojLwyR4czsCvJM3swH4-Io1BAuiinHi9hUJLfCdC4xp5hEPv-fFhPJQp9TZ1G-Y_-XoBcXzryOz-RXOfEyXGHIZR-k7mAaQzI8Aoch_yATzzmaS_p_x3dsk9PdjRw_5zwI--l9dBO8TKNdRMLOck2AbphKxNMLlxj5vZpVvUB65MVeOj_HoK7i74U0xgb7cGNtJVEkXW8PS9g4JOREaOe8nABFr2_n65jvN5lLM");'></div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Đà Nẵng</p>
+</div>
+</div>
+</div>
+<!-- Region: Miền Nam -->
+<h3 class="text-slate-500 dark:text-slate-400 text-sm font-bold uppercase tracking-wider px-4 pb-2 pt-6">Miền Nam</h3>
+<div class="space-y-1">
+<!-- Selected City -->
+<div class="flex items-center gap-4 bg-primary/5 dark:bg-primary/10 px-4 min-h-[64px] justify-between cursor-pointer border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12 ring-2 ring-primary ring-offset-2 dark:ring-offset-background-dark" data-alt="Ho Chi Minh City Bitexco tower skyline" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7Ujs_rpLW7WTmNuL7xkzOt5mGhGvhk4sdyRzFYjoLrfPiMojh2FVyWmWAgHTE6STBA7ytAGx-tuz1dTgsuZTk4TT_8S2psnu1fKhRjcWauq6lyvqcNornnIcQqjoEKTeyUl_DrT8FJskPnSTwVlaOCdjMrJ2C31KL_f1VlPwpF0nREHgB67coQlUmVZFv4jZU0GxFtc2jHi4bf9Z7mU51UzkPZNAATJREaiZFcXEecJ7EadGwk1439JIm-anQpU0Dh90UuDJyC58");'></div>
+<p class="text-primary text-base font-bold leading-normal">Hồ Chí Minh</p>
+</div>
+<div class="shrink-0">
+<div class="text-primary flex size-7 items-center justify-center">
+<span class="material-symbols-outlined font-bold">check_circle</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 hover:bg-slate-50 dark:hover:bg-slate-900 px-4 min-h-[64px] justify-between cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12" data-alt="Can Tho city river and floating market" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDseXDMDk0KOIRJ_v4XgtzNiyFUmA1juJ4syklwE8oNRIL8W1MobeQ87jQeO6Gjd9GwFQzaksZs_J6Bnuj_g3eEWMyp5dAdtQrMZOAO3jDTo_28Es8YPQ9X6jqAXHNRUVeht2RXPFzInpVw0m9hL4KxFImcaSOSoKG_j16f7gisWm3plZEcKFtiy46Wp085MXmUhULRRZHzDoTTuPaqpHu75dtNxa5MC041odbeikJgCpV2thxViLfrs4oA6UGsiIPRJ4w0G4wtfcA");'></div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Cần Thơ</p>
+</div>
+</div>
+<div class="flex items-center gap-4 hover:bg-slate-50 dark:hover:bg-slate-900 px-4 min-h-[64px] justify-between cursor-pointer transition-colors border-b border-slate-100 dark:border-slate-800/50">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-12 w-12" data-alt="Vung Tau beach and coastal landscape" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDinbL9iaiBzbYL-KSX-EoHkrTJAcI5KlUusk1_H5XzDCkPUeJfnAjoYW0lZRRQxd3iQ9Z0Y4o2ae6vedPNDxK_P4Cj4wVAaJv5HeMjwEBmovH03sE7I87ewQSMn3U5pqniU5AJic53rvZEdXP8tQyyat7uKgJNOGwnC3ruoBXvdn1xg3GrlGlMXrL9cbr-RkBBNJWF31O3b5AreYJ4fm09aFytE56bf2buCp-bjRmVaRnPNql1_eYYPxf9pyFkN8m_zKDk5VafdJI");'></div>
+<p class="text-slate-900 dark:text-slate-100 text-base font-medium leading-normal">Vũng Tàu</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Safe Area Indicator (iOS Style) -->
+<div class="h-8 w-full bg-white dark:bg-background-dark">
+<div class="mx-auto mt-4 h-1.5 w-32 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+</div>
+</body></html>

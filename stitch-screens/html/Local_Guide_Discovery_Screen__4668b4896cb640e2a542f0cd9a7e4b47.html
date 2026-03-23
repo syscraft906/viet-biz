@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden border-x border-slate-200 dark:border-slate-800">
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Người dẫn đường</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+</header>
+<div class="overflow-y-auto flex-1 no-scrollbar pb-24">
+<div class="px-4 py-3">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-primary/70 flex border-none bg-white dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-white dark:bg-slate-800 focus:border-none h-full placeholder:text-slate-400 px-4 rounded-l-none pl-2 text-base font-medium" placeholder="Tìm người dẫn đường tại Hà Nội" value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-5 shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-sm">restaurant</span>
+<p class="text-sm font-semibold">Ẩm thực</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5">
+<span class="material-symbols-outlined text-sm text-slate-500">history_edu</span>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium">Lịch sử</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5">
+<span class="material-symbols-outlined text-sm text-slate-500">shopping_bag</span>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium">Mua sắm</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5">
+<span class="material-symbols-outlined text-sm text-slate-500">photo_camera</span>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium">Chụp ảnh</p>
+</div>
+</div>
+<div class="flex items-center justify-between px-4 pb-2 pt-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Hướng dẫn viên hàng đầu</h3>
+<span class="text-primary text-sm font-semibold cursor-pointer">Xem tất cả</span>
+</div>
+<div class="space-y-4 px-4 pt-2">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex gap-4">
+<div class="relative">
+<img class="size-20 rounded-xl object-cover border-2 border-primary/10" data-alt="Portrait of a friendly Vietnamese local guide" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnOteQnAwgiaYVf8mh3oBgyaek0WoKeOegNh_rm2czpf-gEM4JD5hLSQeS18h3jmeKsN6lDZUkbHQHzGH2qwnLzRqYl9zFxV75oaSmD0LHkvcD8sxap_Wg0yYXs2TGl_vYBlOsmRahiCm5NKVi5GEC_U1GzRxT4O5SUXqHCR1j1HJMDqQT1brwPfKMLm2FMq0S1LNNFpoPK8AaFYUu-ZHXmeDUm54ECvJr0lKabiFQ9lPp4q98GFE0LU65uD6XUI5BghkLDONF4OY"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-lg">Nguyễn Minh Anh</h4>
+<p class="text-primary text-sm font-semibold">Chuyên gia Phở Hà Nội</p>
+</div>
+<div class="flex items-center gap-1 bg-yellow-50 dark:bg-yellow-900/20 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-500 text-xs filled-icon">star</span>
+<span class="text-yellow-700 dark:text-yellow-500 text-xs font-bold">4.9</span>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">VN</span>
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">EN</span>
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">FR</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-slate-50 dark:border-slate-700 pt-4">
+<div>
+<p class="text-slate-400 text-xs font-medium uppercase tracking-wider">Giá từ</p>
+<p class="text-slate-900 dark:text-slate-100 font-bold text-base">200k<span class="text-slate-400 font-normal text-sm">/giờ</span></p>
+</div>
+<button class="bg-primary text-white px-6 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-primary/20">
+                            Xem hồ sơ
+                        </button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex gap-4">
+<div class="relative">
+<img class="size-20 rounded-xl object-cover border-2 border-primary/10" data-alt="Smiling male guide with historical architecture background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_vLxuXb8IGFiYvCE1cRzWP4W7-GpMiI054rTcl_t9v7-ong0tTMpRL-PvBSQXbhu1Kr1MMXPYwxq6yTLihFdj9eAk0erViexjdIACtXlR9bUi-v4oFGWtlFD7WT-6JnfA_ZHe45JWF57m5G_5PQ1_OJ8eaDjnAmq817A1knfhxB1suf0DcNKUeIZeWsKxdM6CNctaeGDzdtQZwa7AQmhAuwdDhCPe142ImQ8ejqx9GYeh6Thg--tGOaydlSvDoqCB6iAzWiw50_Y"/>
+<div class="absolute -bottom-1 -right-1 bg-green-500 size-4 rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-lg">Trần Văn Hoàng</h4>
+<p class="text-primary text-sm font-semibold">Thổ địa Phố Cổ</p>
+</div>
+<div class="flex items-center gap-1 bg-yellow-50 dark:bg-yellow-900/20 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-500 text-xs filled-icon">star</span>
+<span class="text-yellow-700 dark:text-yellow-500 text-xs font-bold">5.0</span>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">VN</span>
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">EN</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-slate-50 dark:border-slate-700 pt-4">
+<div>
+<p class="text-slate-400 text-xs font-medium uppercase tracking-wider">Giá từ</p>
+<p class="text-slate-900 dark:text-slate-100 font-bold text-base">250k<span class="text-slate-400 font-normal text-sm">/giờ</span></p>
+</div>
+<button class="bg-primary text-white px-6 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-primary/20">
+                            Xem hồ sơ
+                        </button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex gap-4">
+<div class="relative">
+<img class="size-20 rounded-xl object-cover border-2 border-primary/10" data-alt="Female guide holding a camera in a city setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV_xuAs55swd6-FmhAujDMCeCEC0E_RVogGygo8cL5rS4cN-XzrkAfp14Z432f7czgIZB-gTEethsXg8CR4EJze6oA9cth0pcvwnWnFX-Y6h-WiPJ7SoMeeP8JltInW3qjaCfyPpGcVxxNwDaWNJBdBD273jGa7SyIlK1qUw4TcJqfRVv6Zu2KsZsSsVT2dZbp2rFQSfxytAEHtsnNoQZ2Z3B19Iagf08M8pMirEqUAHTI281AOKgSOZq9Vm2fRkktM-rH-GO_l8Y"/>
+<div class="absolute -bottom-1 -right-1 bg-slate-300 size-4 rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-lg">Lê Thị Thu</h4>
+<p class="text-primary text-sm font-semibold">Chuyên gia Sống ảo</p>
+</div>
+<div class="flex items-center gap-1 bg-yellow-50 dark:bg-yellow-900/20 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-yellow-500 text-xs filled-icon">star</span>
+<span class="text-yellow-700 dark:text-yellow-500 text-xs font-bold">4.8</span>
+</div>
+</div>
+<div class="mt-2 flex flex-wrap gap-2">
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">VN</span>
+<span class="px-2 py-0.5 bg-slate-100 dark:bg-slate-700 rounded text-[10px] font-bold text-slate-600 dark:text-slate-300">JP</span>
+</div>
+</div>
+</div>
+<div class="mt-4 flex items-center justify-between border-t border-slate-50 dark:border-slate-700 pt-4">
+<div>
+<p class="text-slate-400 text-xs font-medium uppercase tracking-wider">Giá từ</p>
+<p class="text-slate-900 dark:text-slate-100 font-bold text-base">300k<span class="text-slate-400 font-normal text-sm">/giờ</span></p>
+</div>
+<button class="bg-primary text-white px-6 py-2.5 rounded-lg font-bold text-sm shadow-lg shadow-primary/20">
+                            Xem hồ sơ
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<nav class="absolute bottom-0 w-full flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined filled-icon">map</span>
+<p class="text-[10px] font-bold leading-normal tracking-tight uppercase">Dẫn đường</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Lịch trình</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Cá nhân</p>
+</a>
+</nav>
+</div>
+</body></html>

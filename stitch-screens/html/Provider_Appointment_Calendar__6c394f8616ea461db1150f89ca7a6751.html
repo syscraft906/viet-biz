@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Provider Appointment Calendar</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation Header -->
+<div class="sticky top-0 z-50 bg-background-light dark:bg-background-dark border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between">
+<div class="flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Lịch hẹn</h2>
+<div class="flex size-10 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">search</span>
+</div>
+</div>
+<!-- View Toggle (Day/Month) -->
+<div class="px-4 pb-4">
+<div class="flex h-11 items-center justify-center rounded-xl bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 bg-white dark:bg-slate-700 shadow-sm text-primary text-sm font-semibold transition-all">
+<span class="truncate">Ngày</span>
+<input checked="" class="hidden" name="view_toggle" type="radio" value="day"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 text-slate-500 dark:text-slate-400 text-sm font-medium transition-all">
+<span class="truncate">Tháng</span>
+<input class="hidden" name="view_toggle" type="radio" value="month"/>
+</label>
+</div>
+</div>
+<!-- Horizontal Weekly Date Picker -->
+<div class="px-4 pb-4 overflow-x-auto no-scrollbar flex gap-3">
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-primary text-white shadow-md">
+<span class="text-[10px] font-bold uppercase tracking-wider opacity-80">Th 2</span>
+<span class="text-lg font-bold">14</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Th 3</span>
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">15</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Th 4</span>
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">16</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Th 5</span>
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">17</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Th 6</span>
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">18</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[54px] py-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Th 7</span>
+<span class="text-lg font-bold text-slate-700 dark:text-slate-300">19</span>
+</div>
+</div>
+</div>
+<!-- Timeline Content -->
+<main class="flex-1 px-4 py-6 space-y-6 pb-24">
+<!-- Slot: 08:00 AM - Booked -->
+<div class="flex gap-4">
+<div class="w-12 pt-1">
+<span class="text-sm font-bold text-slate-400">08:00</span>
+</div>
+<div class="flex-1 bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border-l-4 border-primary">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase mb-1">Đã đặt</span>
+<h4 class="font-bold text-base">Nguyễn Văn An</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Sửa máy lạnh - Inverter</p>
+</div>
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young Vietnamese male customer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2g7mnFLeohL1Hi-Jlrns83ttzd3TMlBc7OGLcW7QzBt_XtFqeoBTXF9N24_7xp0si_89w_2ZvidIHDWd-y3OwGx4E01U0zFBDIN8JLF5U0aNTadZVH7m5roeDHPQdozFVbPV2HSJVMOuhsvIDV1z9cwkLUBZx80dM-q-utLYF_0Bs8e5GioiELhFZ5I0d3dcQNtxk93fflEkLiZgaEkB8JcbnYYdUgNTKh9g54DkrsM9zJqX4vMp8zoxwoRxldAxIXAUfPYVs-gI"/>
+</div>
+</div>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 mb-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs truncate">123 Đường Lê Lợi, Quận 1, TP.HCM</span>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold">
+<span class="material-symbols-outlined text-lg">directions</span>
+                        Chỉ đường
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold">
+<span class="material-symbols-outlined text-lg">chat</span>
+                        Nhắn tin
+                    </button>
+</div>
+</div>
+</div>
+<!-- Slot: 10:00 AM - Available -->
+<div class="flex gap-4">
+<div class="w-12 pt-1">
+<span class="text-sm font-bold text-slate-400">10:00</span>
+</div>
+<div class="flex-1 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-xl p-4 flex items-center justify-between group hover:border-primary/50 transition-colors">
+<span class="text-sm font-medium text-slate-400">Trống (Sẵn sàng)</span>
+<button class="size-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+<!-- Slot: 01:30 PM - Booked -->
+<div class="flex gap-4">
+<div class="w-12 pt-1">
+<span class="text-sm font-bold text-slate-400">13:30</span>
+</div>
+<div class="flex-1 bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border-l-4 border-primary">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase mb-1">Đã đặt</span>
+<h4 class="font-bold text-base">Trần Thị Hoa</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Bảo trì hệ thống điện</p>
+</div>
+<div class="size-10 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a Vietnamese female customer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA4ywbjHoe6mgThBuX_5srBumPZs540wUqplqB9Mh0_x-kKYu8jlgmj8va9-ox-FyuMWGJM_-wxreFmq4gJ4SUmks4QcJUCKGRrD93u0uggGoDo6kbtooxYfTcYKqBkL0_8ZKi_iOVayD76zi83YfSa_RaQb-LtMglbGR_ZK6N9BFq5O7t68pknv9tKUWBsp5npzrxkTdZn5v7bTfZw5Jm0g3IUda092iFVTQSNXghIUWXLBMCsc9Y3_p5hAubFRFT78IUg7m8pf8"/>
+</div>
+</div>
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 mb-4">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs truncate">45 Nguyễn Huệ, Quận 1, TP.HCM</span>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold">
+<span class="material-symbols-outlined text-lg">directions</span>
+                        Chỉ đường
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold">
+<span class="material-symbols-outlined text-lg">chat</span>
+                        Nhắn tin
+                    </button>
+</div>
+</div>
+</div>
+<!-- Slot: 03:00 PM - Available -->
+<div class="flex gap-4">
+<div class="w-12 pt-1">
+<span class="text-sm font-bold text-slate-400">15:00</span>
+</div>
+<div class="flex-1 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-xl p-4 flex items-center justify-between">
+<span class="text-sm font-medium text-slate-400">Trống (Sẵn sàng)</span>
+<button class="size-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2">
+<div class="flex gap-2 justify-around max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal">Trang chủ</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">calendar_today</span>
+<p class="text-[10px] font-bold leading-normal">Lịch hẹn</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-[10px] font-medium leading-normal">Tin nhắn</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal">Cá nhân</p>
+</a>
+</div>
+</div>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</body></html>

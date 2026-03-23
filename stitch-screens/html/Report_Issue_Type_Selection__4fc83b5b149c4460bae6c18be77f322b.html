@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .checkbox-custom:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27white%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen w-full flex-col max-w-[430px] mx-auto overflow-hidden shadow-2xl">
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Báo cáo thông tin sai</h2>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pt-8">
+<div class="mb-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight mb-3">Thông tin nào không chính xác?</h3>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed">
+                    Vui lòng chọn các mục bạn muốn báo cáo để chúng tôi có thể cập nhật thông tin chính xác nhất cho cộng đồng.
+                </p>
+</div>
+<div class="space-y-1">
+<label class="flex items-center justify-between py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer group">
+<span class="text-slate-900 dark:text-slate-100 text-lg font-medium">Địa chỉ sai</span>
+<input class="checkbox-custom h-6 w-6 rounded-lg border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer group">
+<span class="text-slate-900 dark:text-slate-100 text-lg font-medium">Số điện thoại sai</span>
+<input class="checkbox-custom h-6 w-6 rounded-lg border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer group">
+<span class="text-slate-900 dark:text-slate-100 text-lg font-medium">Giờ mở cửa sai</span>
+<input class="checkbox-custom h-6 w-6 rounded-lg border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer group">
+<span class="text-slate-900 dark:text-slate-100 text-lg font-medium">Đóng cửa vĩnh viễn</span>
+<input class="checkbox-custom h-6 w-6 rounded-lg border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</label>
+<label class="flex items-center justify-between py-4 border-b border-slate-100 dark:border-slate-800 cursor-pointer group">
+<span class="text-slate-900 dark:text-slate-100 text-lg font-medium">Khác</span>
+<input class="checkbox-custom h-6 w-6 rounded-lg border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</label>
+</div>
+</main>
+<footer class="p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800">
+<button class="w-full h-14 bg-primary hover:bg-primary/90 text-white rounded-xl text-lg font-bold shadow-lg transition-colors flex items-center justify-center">
+<span>Tiếp tục</span>
+</button>
+<div class="h-6 w-full flex items-center justify-center mt-2">
+<div class="w-32 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+</div>
+</footer>
+</div>
+</body></html>

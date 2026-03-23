@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container -->
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto bg-background-light dark:bg-background-dark shadow-xl">
+<!-- Top App Bar -->
+<header class="flex items-center px-4 pt-6 pb-2 justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-10">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Yêu cầu báo giá</h1>
+</header>
+<!-- Progress Section -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex justify-between items-end">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Chi tiết vấn đề</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Bước 1/3</p>
+</div>
+<div class="h-2 w-full rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 33.33%;"></div>
+</div>
+</div>
+<!-- Service Tags Section -->
+<div class="px-4 py-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight mb-4">Loại dịch vụ cần thiết</h3>
+<div class="flex flex-wrap gap-2">
+<!-- Selected State -->
+<button class="flex h-10 items-center justify-center px-4 rounded-xl bg-primary text-white border border-primary font-medium text-sm">
+                    Thông tắc bồn cầu
+                </button>
+<button class="flex h-10 items-center justify-center px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-medium text-sm hover:border-primary/50">
+                    Sửa rò rỉ nước
+                </button>
+<button class="flex h-10 items-center justify-center px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-medium text-sm hover:border-primary/50">
+                    Thay vòi nước
+                </button>
+<button class="flex h-10 items-center justify-center px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-medium text-sm hover:border-primary/50">
+                    Sửa máy bơm
+                </button>
+<button class="flex h-10 items-center justify-center px-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 font-medium text-sm hover:border-primary/50">
+                    Lắp đặt thiết bị vệ sinh
+                </button>
+</div>
+</div>
+<!-- Description Section -->
+<div class="px-4 py-4 flex flex-col gap-3">
+<label class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight" for="description">Mô tả vấn đề</label>
+<textarea class="w-full rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-none" id="description" placeholder="Vui lòng mô tả chi tiết tình trạng hiện tại để thợ chuẩn bị dụng cụ phù hợp..." rows="5"></textarea>
+</div>
+<!-- Media Attachment Section -->
+<div class="px-4 py-4 mb-20">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight mb-4">Đính kèm ảnh / video</h3>
+<div class="grid grid-cols-3 gap-3">
+<!-- Add Button -->
+<button class="aspect-square flex flex-col items-center justify-center gap-1 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl">add_a_photo</span>
+<span class="text-[10px] font-medium text-slate-500 uppercase">Thêm mới</span>
+</button>
+<!-- Preview Placeholder 1 -->
+<div class="relative aspect-square rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover" data-alt="Close up of a leaking bathroom faucet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsNk8iG3vDIt-Ih5_LiVLwzF53zSuz0wUicDoxZz0L1apry-lj7SQpBLW-kFYnbIZ1z7Io1bga0NddjTNF8q1nd-ZLMUQ3782kvyj_DqvJYe7hGqLWizbR_SHFH3dHhS9eMHUTlYJJ5OKDEXI-EgoZJ_Z0hMKXRoIBugPlT9LtZ3Vtreyo8i5EYP90Emaree1sTRolp6w2URiw8aZtCt0sH3Wkq4uakLijBHHSbaDVEEWJjro3OYkwnADoUeK0k6cjphCdo0jsvR4"/>
+<button class="absolute top-1 right-1 size-6 bg-black/50 text-white rounded-full flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<!-- Preview Placeholder 2 -->
+<div class="relative aspect-square rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover" data-alt="Plumber tools and broken pipes on floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnOZbJlaLr3La4kdwGMPCkXWop0pP4WY5lBguJTjyqAUL897uxZWZaxXXP6SP5z-gFnLKeOgVUlZSfKh0-jgcVXj4G4rmg00TPbgQJIFYpriKJuqtKChfy3or5pTOaP1Rqq3xHP2Cbh7anmcVHkUAI8_2JmdO5A1hRH1ar96Y5GYz8oX-hP0MFEmk63cr0QRy5A0ufUO9qZejEsLdqFtknfI8-MY8MeA4peJYVlSQ-nmUGgLy_XCUQ_K8iOvsS_yZTwPIi0J_KRzk"/>
+<button class="absolute top-1 right-1 size-6 bg-black/50 text-white rounded-full flex items-center justify-center backdrop-blur-sm">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</div>
+<p class="mt-3 text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">info</span>
+                Nên đính kèm ít nhất 2 ảnh để nhận báo giá chính xác hơn.
+            </p>
+</div>
+<!-- Fixed Footer Action -->
+<div class="mt-auto p-4 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 sticky bottom-0">
+<button class="w-full h-14 bg-primary text-white rounded-xl font-bold text-lg flex items-center justify-center gap-2 shadow-lg shadow-primary/20 hover:bg-primary/90 active:scale-[0.98] transition-all">
+                Tiếp tục
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

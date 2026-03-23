@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Leaderboard Category Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-white dark:bg-background-dark overflow-hidden shadow-2xl">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-100 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Chọn hạng mục</h2>
+</div>
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Search Bar -->
+<div class="px-4 py-4">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 bg-slate-100 dark:bg-slate-800">
+<div class="text-slate-500 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full border-none bg-transparent focus:ring-0 px-3 text-base font-normal placeholder:text-slate-500" placeholder="Tìm kiếm (vd: Sửa xe)" value=""/>
+</div>
+</label>
+</div>
+<!-- Promotion Banner (Optional but adds to the look) -->
+<div class="px-4 mb-6">
+<div class="relative h-32 w-full rounded-xl bg-gradient-to-r from-primary to-blue-400 overflow-hidden flex items-center p-6">
+<div class="z-10">
+<p class="text-white/80 text-xs font-medium uppercase tracking-wider">Top Rated 2024</p>
+<h4 class="text-white text-xl font-bold">Khám phá dịch vụ<br/>được yêu thích nhất</h4>
+</div>
+<div class="absolute right-[-20px] top-[-20px] opacity-20">
+<span class="material-symbols-outlined !text-[120px] text-white">trophy</span>
+</div>
+</div>
+</div>
+<!-- Section Title -->
+<div class="px-4 flex items-center justify-between pb-4">
+<h3 class="text-lg font-bold leading-tight tracking-tight">Hạng mục phổ biến</h3>
+<span class="text-primary text-sm font-semibold">Xem tất cả</span>
+</div>
+<!-- Categories Grid -->
+<div class="grid grid-cols-2 gap-3 px-4 pb-8">
+<!-- Category Item: Phở -->
+<div class="relative flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="absolute top-2 right-2 flex items-center gap-1 bg-red-100 text-red-600 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined !text-[12px] fill-icon">local_fire_department</span>
+<span class="text-[10px] font-bold uppercase">Hot</span>
+</div>
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">soup_kitchen</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Phở</h2>
+</div>
+<!-- Category Item: Bún Chả -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">restaurant</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Bún Chả</h2>
+</div>
+<!-- Category Item: Cà Phê -->
+<div class="relative flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="absolute top-2 right-2 flex items-center gap-1 bg-orange-100 text-orange-600 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined !text-[12px]">trending_up</span>
+<span class="text-[10px] font-bold uppercase">Trending</span>
+</div>
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">coffee</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Cà Phê</h2>
+</div>
+<!-- Category Item: Spa & Beauty -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">spa</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold text-center">Spa &amp; Beauty</h2>
+</div>
+<!-- Category Item: Điện Máy -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">devices</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Điện Máy</h2>
+</div>
+<!-- Category Item: Thời Trang -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">checkroom</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Thời Trang</h2>
+</div>
+<!-- Category Item: Sửa Xe -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">handyman</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Sửa Xe</h2>
+</div>
+<!-- Category Item: Du Lịch -->
+<div class="flex flex-col gap-3 rounded-xl border border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 items-center justify-center shadow-sm">
+<div class="bg-primary/10 p-3 rounded-full text-primary">
+<span class="material-symbols-outlined !text-3xl">travel_explore</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-base font-bold">Du Lịch</h2>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="absolute bottom-0 left-0 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-6 pb-8 pt-3 flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal">Trang chủ</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">trophy</span>
+<p class="text-[10px] font-medium leading-normal">Xếp hạng</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-normal">Yêu thích</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal">Cá nhân</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: max(884px, 100dvh);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden border-x border-slate-200 dark:border-slate-800">
+<header class="bg-white dark:bg-slate-900 pt-10 pb-2 px-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between mb-4">
+<h1 class="text-xl font-bold tracking-tight">Yêu cầu dẫn đường</h1>
+<div class="flex size-10 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">notifications</span>
+</div>
+</div>
+<div class="flex border-b border-slate-100 dark:border-slate-800">
+<button class="flex-1 pb-3 text-sm font-bold text-primary border-b-2 border-primary">Mới (3)</button>
+<button class="flex-1 pb-3 text-sm font-semibold text-slate-400 dark:text-slate-500">Sắp tới</button>
+<button class="flex-1 pb-3 text-sm font-semibold text-slate-400 dark:text-slate-500">Lịch sử</button>
+</div>
+</header>
+<div class="overflow-y-auto flex-1 no-scrollbar pb-24 px-4 pt-4 space-y-4">
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-red-500 text-white px-3 py-1 rounded-bl-xl text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] filled-icon">error</span>
+                    Khẩn cấp
+                </div>
+<div class="flex items-start gap-3 mb-4">
+<img alt="Customer avatar" class="size-12 rounded-full object-cover border-2 border-slate-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnOteQnAwgiaYVf8mh3oBgyaek0WoKeOegNh_rm2czpf-gEM4JD5hLSQeS18h3jmeKsN6lDZUkbHQHzGH2qwnLzRqYl9zFxV75oaSmD0LHkvcD8sxap_Wg0yYXs2TGl_vYBlOsmRahiCm5NKVi5GEC_U1GzRxT4O5SUXqHCR1j1HJMDqQT1brwPfKMLm2FMq0S1LNNFpoPK8AaFYUu-ZHXmeDUm54ECvJr0lKabiFQ9lPp4q98GFE0LU65uD6XUI5BghkLDONF4OY"/>
+<div class="flex-1">
+<h3 class="font-bold text-slate-900 dark:text-white">Lê Minh Tuấn</h3>
+<p class="text-slate-500 text-xs">Khách hàng mới • 5 chuyến trước</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-4">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+<span class="text-[10px] font-bold uppercase">Ngày đi</span>
+</div>
+<p class="text-sm font-bold">Hôm nay, 18:30</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-[10px] font-bold uppercase">Thời lượng</span>
+</div>
+<p class="text-sm font-bold">3 giờ</p>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex items-center gap-1.5 text-slate-400 mb-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-[10px] font-bold uppercase">Điểm hẹn</span>
+</div>
+<p class="text-sm font-medium">Nhà hát Lớn Hà Nội, Hoàn Kiếm</p>
+</div>
+<div class="bg-blue-50 dark:bg-blue-900/20 p-3 rounded-lg mb-5 border-l-4 border-primary">
+<p class="text-sm text-slate-700 dark:text-slate-300 italic">"Tôi muốn khám phá cà phê đường tàu và những ngõ nhỏ ở Phố Cổ."</p>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800">
+                        Từ chối
+                    </button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20">
+                        Chấp nhận
+                    </button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex items-start gap-3 mb-4">
+<img alt="Customer avatar" class="size-12 rounded-full object-cover border-2 border-slate-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV_xuAs55swd6-FmhAujDMCeCEC0E_RVogGygo8cL5rS4cN-XzrkAfp14Z432f7czgIZB-gTEethsXg8CR4EJze6oA9cth0pcvwnWnFX-Y6h-WiPJ7SoMeeP8JltInW3qjaCfyPpGcVxxNwDaWNJBdBD273jGa7SyIlK1qUw4TcJqfRVv6Zu2KsZsSsVT2dZbp2rFQSfxytAEHtsnNoQZ2Z3B19Iagf08M8pMirEqUAHTI281AOKgSOZq9Vm2fRkktM-rH-GO_l8Y"/>
+<div class="flex-1">
+<h3 class="font-bold text-slate-900 dark:text-white">Sarah Jenkins</h3>
+<p class="text-slate-500 text-xs">Khách quốc tế • EN, FR</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-4">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+<span class="text-[10px] font-bold uppercase">Ngày đi</span>
+</div>
+<p class="text-sm font-bold">25 Th05, 09:00</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-[10px] font-bold uppercase">Thời lượng</span>
+</div>
+<p class="text-sm font-bold">5 giờ</p>
+</div>
+</div>
+<div class="mb-4">
+<div class="flex items-center gap-1.5 text-slate-400 mb-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-[10px] font-bold uppercase">Điểm hẹn</span>
+</div>
+<p class="text-sm font-medium">Khách sạn Metropole, Ngô Quyền</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/30 p-3 rounded-lg mb-5 border-l-4 border-slate-300 dark:border-slate-600">
+<p class="text-sm text-slate-700 dark:text-slate-300 italic">"I'm interested in the history of the Old Quarter and traditional food."</p>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800">
+                        Từ chối
+                    </button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20">
+                        Chấp nhận
+                    </button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-700 opacity-90">
+<div class="flex items-start gap-3 mb-4">
+<img alt="Customer avatar" class="size-12 rounded-full object-cover border-2 border-slate-50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_vLxuXb8IGFiYvCE1cRzWP4W7-GpMiI054rTcl_t9v7-ong0tTMpRL-PvBSQXbhu1Kr1MMXPYwxq6yTLihFdj9eAk0erViexjdIACtXlR9bUi-v4oFGWtlFD7WT-6JnfA_ZHe45JWF57m5G_5PQ1_OJ8eaDjnAmq817A1knfhxB1suf0DcNKUeIZeWsKxdM6CNctaeGDzdtQZwa7AQmhAuwdDhCPe142ImQ8ejqx9GYeh6Thg--tGOaydlSvDoqCB6iAzWiw50_Y"/>
+<div class="flex-1">
+<h3 class="font-bold text-slate-900 dark:text-white">Nguyễn Hoàng Nam</h3>
+<p class="text-slate-500 text-xs">Khách hàng cũ • 2 chuyến</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mb-4">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+<span class="text-[10px] font-bold uppercase">Ngày đi</span>
+</div>
+<p class="text-sm font-bold">28 Th05, 14:00</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded-lg">
+<div class="flex items-center gap-1.5 text-slate-400 mb-0.5">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span class="text-[10px] font-bold uppercase">Thời lượng</span>
+</div>
+<p class="text-sm font-bold">4 giờ</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-3 px-4 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-bold text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800">
+                        Từ chối
+                    </button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20">
+                        Chấp nhận
+                    </button>
+</div>
+</div>
+</div>
+<nav class="absolute bottom-0 w-full flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined filled-icon">inbox</span>
+<p class="text-[10px] font-bold leading-normal tracking-tight uppercase">Yêu cầu</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Lịch trình</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">payments</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Thu nhập</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-semibold leading-normal tracking-tight uppercase">Cá nhân</p>
+</a>
+</nav>
+</div>
+
+</body></html>

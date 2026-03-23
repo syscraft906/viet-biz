@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: "Work Sans", sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-[430px] mx-auto bg-white dark:bg-slate-900 min-h-screen flex flex-col shadow-xl">
+<header class="sticky top-0 z-10 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-4 py-4 flex items-center border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-slate-100 p-1">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</button>
+<h1 class="flex-1 text-center font-bold text-lg pr-8">Thanh toán &amp; Hoàn tất</h1>
+</header>
+<main class="flex-1 overflow-y-auto">
+<section class="p-4 border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-base font-bold mb-4 uppercase tracking-wider text-slate-500 dark:text-slate-400 text-xs">Tóm tắt dịch vụ</h2>
+<div class="flex items-center gap-4 bg-primary/5 dark:bg-primary/10 p-4 rounded-xl">
+<div class="h-14 w-14 rounded-full bg-slate-200 flex-shrink-0 bg-cover bg-center" data-alt="Portrait of a professional plumber smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvt1LTlK8C6DQRysuaU58luM_NlZEpDlMawlrb82tQsUYp6sBLemph90ecobtKuRg3JCCeWjlqv1zVeP7kjQpHFQmh9UM6LXLrUh8baHG5ijAYyI1rgo9YgwCZ-6Px3n4EYPxpWWFrHkDH-RkgzSnLqCJeSTGAAg5akmJby0q1y41iZpR6sxT5bSwrL3OOZFxLklJG214lUgsfovnfvi77ciPpmB1SsANkLCmsQEZQJwfZAyMo-tY5lDVpJasPzN5NUCoN4Dacwf0")'></div>
+<div class="flex flex-col">
+<p class="font-bold text-slate-900 dark:text-slate-100">Sửa chữa đường ống nước</p>
+<p class="text-sm text-slate-600 dark:text-slate-400">Thợ: Nguyễn Văn A • <span class="text-primary">Đã hoàn thành</span></p>
+</div>
+</div>
+</section>
+<section class="p-4">
+<h2 class="text-base font-bold mb-3">Hình ảnh nghiệm thu</h2>
+<div class="grid grid-cols-2 gap-3">
+<div class="aspect-square rounded-xl bg-slate-100 bg-cover bg-center overflow-hidden border border-slate-200 dark:border-slate-800" data-alt="New plumbing pipes installed under a sink" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBxIK0p6MfZfeUFJjTO8B2Il9oPucn_bQ0wg8oHH2NcL0KlnUbjb0jmtkNLzE72kUVksAw1RM0tOTk0dhNtY3EZ-oHrTBGpb688jA4BAnnIkapvfLC-iEY8naVa7-k1WGUWQkErJWeAKPToblRVOdc0NvgUkHCvKwXY4wvGNnxb30l3R5dstYVoD-naYbzeAJJUvnRQhcpRGheHB8OSXT0kz__CnDUwFh2TexUI1UYka-o61AqeOK0vYN5mtKw4dzNa9GLo7JgIhls")'></div>
+<div class="aspect-square rounded-xl bg-slate-100 bg-cover bg-center overflow-hidden border border-slate-200 dark:border-slate-800" data-alt="Close up of fixed water faucet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnaKj5JqR0ZyNpyWp92EPaEgxr_pgFioOcuTONQuldai1hOvguUaPvS2quTfgTtP-GdDbhUyayAGOzbgQRfBVOenV_vaquCooMBSrjNYwtdDkftcpvy81IPRSDcRHCOSkCTT1q1x5LPRR4Xx2mpycK4BQdT8k7r9pbuJPhIY1i5j6T0TBOY8lieLcvRUGxr33zD8HR2OPGOzylvUDsAwl6NFDYxVgnxUT72qWv7B4_KvuKocXe-a8KKeV4ANqlaamo8HpfFr-1Hbc")'></div>
+</div>
+</section>
+<section class="p-4 bg-slate-50 dark:bg-slate-800/50">
+<div class="flex justify-between items-center mb-2">
+<span class="text-slate-600 dark:text-slate-400">Phí dịch vụ cơ bản</span>
+<span class="font-medium">150.000đ</span>
+</div>
+<div class="flex justify-between items-center mb-2">
+<span class="text-slate-600 dark:text-slate-400">Vật tư phát sinh</span>
+<span class="font-medium">50.000đ</span>
+</div>
+<div class="flex justify-between items-center pt-3 mt-1 border-t border-slate-200 dark:border-slate-700">
+<span class="font-bold text-lg">Số tiền cần thanh toán</span>
+<span class="font-bold text-xl text-primary">200.000đ</span>
+</div>
+</section>
+<section class="p-4">
+<h2 class="text-base font-bold mb-4">Phương thức thanh toán</h2>
+<div class="space-y-3">
+<label class="flex items-center gap-4 p-4 rounded-xl border-2 border-primary bg-primary/5 cursor-pointer">
+<input checked="" class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-primary">payments</span>
+<div class="flex-1">
+<p class="font-bold">Tiền mặt</p>
+<p class="text-xs text-slate-500">Trả trực tiếp cho thợ</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-800 cursor-pointer">
+<input class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-blue-600">account_balance</span>
+<div class="flex-1">
+<p class="font-bold">Chuyển khoản</p>
+<p class="text-xs text-slate-500">Quét mã QR ngân hàng</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-4 rounded-xl border border-slate-200 dark:border-slate-800 cursor-pointer">
+<input class="text-primary focus:ring-primary h-5 w-5" name="payment" type="radio"/>
+<span class="material-symbols-outlined text-pink-600">account_balance_wallet</span>
+<div class="flex-1">
+<p class="font-bold">Ví điện tử</p>
+<p class="text-xs text-slate-500">MoMo, ZaloPay, ShopeePay</p>
+</div>
+</label>
+</div>
+</section>
+<section class="p-4 mb-24">
+<h2 class="text-base font-bold mb-4">Đánh giá thợ</h2>
+<div class="flex flex-col items-center gap-4 bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<p class="text-sm text-slate-600 dark:text-slate-400">Bạn thấy chất lượng dịch vụ như thế nào?</p>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-4xl text-amber-400 fill-[1]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-4xl text-amber-400 fill-[1]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-4xl text-amber-400 fill-[1]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-4xl text-amber-400 fill-[1]" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-4xl text-slate-200 dark:text-slate-700">star</span>
+</div>
+<textarea class="w-full rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-900 text-sm focus:ring-primary focus:border-primary" placeholder="Chia sẻ thêm về trải nghiệm của bạn (không bắt buộc)..." rows="2"></textarea>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] p-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-colors shadow-lg shadow-primary/20">
+                Thanh toán &amp; Hoàn tất
+            </button>
+</footer>
+</div>
+</body></html>

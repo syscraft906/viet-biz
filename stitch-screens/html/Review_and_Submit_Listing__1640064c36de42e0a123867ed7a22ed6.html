@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Xác nhận thông tin doanh nghiệp</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header Section -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Thêm doanh nghiệp</h2>
+</div>
+<!-- Progress Indicator -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-5">
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-2 rounded-full bg-primary/30"></div>
+<div class="h-2 w-8 rounded-full bg-primary"></div>
+</div>
+<!-- Hero Section -->
+<div class="px-4 text-center">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl font-bold leading-tight pb-2 pt-2">Kiểm tra &amp; Hoàn tất</h3>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pb-6">
+                Vui lòng kiểm tra kỹ các thông tin bên dưới trước khi gửi yêu cầu niêm yết chính thức.
+            </p>
+</div>
+<!-- Content Area -->
+<div class="px-4 space-y-4 flex-1">
+<!-- Summary Card -->
+<div class="bg-white dark:bg-slate-800 rounded-xl p-5 shadow-sm border border-slate-200 dark:border-slate-700">
+<div class="flex justify-between items-center mb-4">
+<h4 class="text-primary font-bold text-sm uppercase tracking-wider">Thông tin tóm tắt</h4>
+<span class="material-symbols-outlined text-slate-400 text-xl cursor-pointer">edit</span>
+</div>
+<div class="space-y-4">
+<!-- Business Name -->
+<div class="flex gap-3">
+<div class="bg-primary/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-primary">storefront</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-semibold">Tên doanh nghiệp</p>
+<p class="text-lg font-bold text-slate-900 dark:text-slate-100">Phở Chào Hà Nội - Chi nhánh Q1</p>
+</div>
+</div>
+<!-- Address -->
+<div class="flex gap-3">
+<div class="bg-primary/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-semibold">Địa chỉ</p>
+<p class="text-base text-slate-700 dark:text-slate-300 leading-snug">123 Lê Lợi, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh</p>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex gap-3">
+<div class="bg-primary/10 p-2 rounded-lg h-fit">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-semibold">Giờ hoạt động</p>
+<p class="text-base text-slate-700 dark:text-slate-300">07:00 - 22:00 (Hàng ngày)</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Verification Illustration Placeholder -->
+<div class="bg-primary/5 rounded-xl p-6 border border-dashed border-primary/30 text-center">
+<div class="flex justify-center mb-3">
+<div class="w-16 h-16 bg-primary/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">verified_user</span>
+</div>
+</div>
+<p class="text-sm font-medium text-slate-700 dark:text-slate-300">Yêu cầu của bạn sẽ được đội ngũ hỗ trợ kiểm duyệt trong vòng 24h.</p>
+</div>
+<!-- Agreement Checkbox -->
+<label class="flex items-start gap-3 p-2 cursor-pointer group">
+<div class="pt-1">
+<input class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary bg-white dark:bg-slate-800 dark:border-slate-600" type="checkbox"/>
+</div>
+<span class="text-sm text-slate-600 dark:text-slate-400 leading-tight">
+                    Tôi xác nhận mình là chủ sở hữu hoặc người đại diện được ủy quyền của doanh nghiệp này và các thông tin cung cấp là chính xác.
+                </span>
+</label>
+</div>
+<!-- Bottom Action Bar -->
+<div class="p-4 bg-background-light dark:bg-background-dark sticky bottom-0 border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg transition-colors flex items-center justify-center gap-2">
+<span>Gửi yêu cầu</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+<p class="text-center text-xs text-slate-400 dark:text-slate-500 mt-3">
+                Bằng cách gửi, bạn đồng ý với Điều khoản &amp; Chính sách của chúng tôi.
+            </p>
+</div>
+</div>
+<!-- Hidden Content for Images/Visuals -->
+<div class="hidden">
+<img alt="Business Preview" data-alt="Traditional Vietnamese restaurant interior with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtGvLljQ-cdjsMec4ZNrGM4n6XMG_-677zL7_IKgkDckDHW2H5IunmQUDew90jALepR103hUSK42gEDnoZ-FATWfSAlVO9UTLbbucq0gEuw8wW6UbUNxTmg3k6vtwBTpDg4x3GcjVWcBGB0sGX1Jnx_TAc-8HcSfKTgTuAqzDF5EeYxc67jqPc0GcTc9uH0mAF35O39zkFRnXICJ7-P4PzasIrRuYiYeOpwGoNE6s1tEa8h2gFLLps5t28GN2TbjqMNGWtqHAUpuQ"/>
+<div class="map-placeholder" data-location="Ho Chi Minh City" style=""></div>
+</div>
+</body></html>

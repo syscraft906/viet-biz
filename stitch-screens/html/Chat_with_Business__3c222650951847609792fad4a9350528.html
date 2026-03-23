@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Be Vietnam Pro', sans-serif; }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden border-x border-slate-200 dark:border-slate-800">
+<!-- Header -->
+<header class="flex items-center bg-white dark:bg-slate-900 px-4 py-3 border-b border-slate-200 dark:border-slate-800 shrink-0">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back_ios</span>
+</button>
+<div class="flex-1 flex flex-col items-center">
+<h2 class="text-lg font-bold leading-tight tracking-tight text-slate-900 dark:text-slate-100">Phở Thìn</h2>
+<div class="flex items-center gap-1.5">
+<span class="size-2 rounded-full bg-green-500"></span>
+<p class="text-xs font-medium text-slate-500 dark:text-slate-400">Đang hoạt động</p>
+</div>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">info</span>
+</button>
+</header>
+<!-- Chat Area -->
+<main class="flex-1 overflow-y-auto p-4 space-y-4">
+<!-- Date Separator -->
+<div class="flex justify-center my-4">
+<span class="text-[10px] uppercase tracking-widest font-bold text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-slate-800/50 px-3 py-1 rounded-full">Hôm nay</span>
+</div>
+<!-- Business Message -->
+<div class="flex items-end gap-2 max-w-[85%]">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-700 flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Pho Thin restaurant logo profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUXo9oL4opFn_t_d7gplmt2T-wZmZfvUaPE1oCcl2TXQMCiSVd3Yhc1ErsqUusy0AzV4DW_cEYgAf_Lf6jZv7KEmOP1Zw1T2ExmD8yVI_ba6ngBwLF648vu7axuMsFnMZSstkZkDy7ini8ngn-K1oJlQCe_SgkbiECYu3oELnaI1gzQis64JrkixVfgVBsp2_fVm0TwSCYitbeYs88lgsPo7e7puy--bSpX839yyDXuG7y3na7qhdeotC4VLxHfmHW3OVT7uWKEcw"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-[11px] text-slate-500 dark:text-slate-400 ml-1">Phở Thìn</p>
+<div class="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-2xl rounded-bl-none px-4 py-2.5 shadow-sm border border-slate-100 dark:border-slate-700">
+<p class="text-sm leading-relaxed">Xin chào! Chúng tôi có thể giúp gì cho bạn? Hôm nay cửa hàng có món phở tái lăn đặc biệt ạ.</p>
+</div>
+<p class="text-[10px] text-slate-400 ml-1 mt-0.5">10:45 AM</p>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-col items-end gap-1 ml-auto max-w-[85%]">
+<div class="bg-primary text-white rounded-2xl rounded-br-none px-4 py-2.5 shadow-md shadow-primary/10">
+<p class="text-sm leading-relaxed">Chào bạn, mình muốn hỏi về thực đơn hôm nay và chỗ đỗ xe máy.</p>
+</div>
+<div class="flex items-center gap-1 mt-0.5">
+<p class="text-[10px] text-slate-400">10:46 AM</p>
+<span class="material-symbols-outlined text-[12px] text-primary">done_all</span>
+</div>
+</div>
+<!-- Business Message -->
+<div class="flex items-end gap-2 max-w-[85%]">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-700 flex-shrink-0 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Pho Thin restaurant logo profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyj5yIVbe8jkeFPXr2GIz_G6YArEqXGevYi2vhF5WTjqm04EMbpL1juKHneAXYIw8z8ZkL1NafSeCrI_e10VxUupkjYBgFBzR92cutFgkWIzkniaySgBjbGPF4sp6Pv-3H3inzECjwQbFMbXF2JCosVmqN7XL019P4QuMyLToNwpC8A6bgJD2ArBXvhc9fRLGbTBz7n394VG7vh32w7ENGeuzjjHM_k84QNTn8rtjXmuq--_daZSHBi6qNptaRCnFsus0FOnc9Ez8"/>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-[11px] text-slate-500 dark:text-slate-400 ml-1">Phở Thìn</p>
+<div class="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-2xl rounded-bl-none px-4 py-2.5 shadow-sm border border-slate-100 dark:border-slate-700">
+<p class="text-sm leading-relaxed">Dạ, cửa hàng có chỗ để xe máy miễn phí ngay phía trước ạ. Có nhân viên bảo vệ trông giữ nên bạn yên tâm nhé!</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Interaction Footer -->
+<section class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 pb-safe">
+<!-- Quick Replies -->
+<div class="flex gap-2 overflow-x-auto px-4 py-3 no-scrollbar">
+<button class="whitespace-nowrap px-4 py-2 rounded-full border border-primary text-primary text-xs font-medium bg-primary/5 hover:bg-primary/10 transition-colors shrink-0">
+                    Cửa hàng còn mở cửa không?
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full border border-primary text-primary text-xs font-medium bg-primary/5 hover:bg-primary/10 transition-colors shrink-0">
+                    Có chỗ đậu xe không?
+                </button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full border border-primary text-primary text-xs font-medium bg-primary/5 hover:bg-primary/10 transition-colors shrink-0">
+                    Cho mình xem thực đơn
+                </button>
+</div>
+<!-- Input Bar -->
+<div class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-900">
+<div class="flex gap-1">
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">photo_camera</span>
+</button>
+<button class="p-2 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">image</span>
+</button>
+</div>
+<div class="flex-1 relative flex items-center">
+<input class="w-full bg-slate-100 dark:bg-slate-800 border-none focus:ring-2 focus:ring-primary/50 rounded-full py-2.5 px-4 text-sm text-slate-900 dark:text-slate-100 placeholder-slate-500 dark:placeholder-slate-400" placeholder="Nhập tin nhắn..." type="text"/>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/20 hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<!-- Bottom Nav Placeholder -->
+<div class="flex gap-2 border-t border-slate-100 dark:border-slate-800 px-4 pb-4 pt-2 bg-white dark:bg-slate-900">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">search</span>
+<p class="text-[10px] font-medium">Tìm kiếm</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<p class="text-[10px] font-medium">Tin nhắn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium">Cá nhân</p>
+</a>
+</div>
+</section>
+</div>
+</body></html>

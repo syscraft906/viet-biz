@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Onboarding - Thông tin nhanh chóng</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Header / Skip Button -->
+<div class="flex items-center justify-end p-6">
+<button class="text-primary/80 font-bold leading-normal tracking-wide text-sm uppercase">
+                Bỏ qua
+            </button>
+</div>
+<!-- Illustration Content -->
+<div class="flex w-full grow flex-col items-center justify-center p-6 @container">
+<div class="w-full max-w-sm aspect-square relative flex items-center justify-center">
+<!-- Decorative background for illustration -->
+<div class="absolute inset-0 bg-primary/10 dark:bg-primary/5 rounded-full scale-90"></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-contain relative z-10" data-alt="Minh họa người dùng gọi điện thoại cho doanh nghiệp" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3hVlIfDtpufCLgx_RzxQbFMSJ0nYQCA3aIywFx6SuAi-yeeYoZMAv7igaK21MUwxc4KguQggVKBl8roOC326fseClI7lh4r1FXMAgOm8YAkL5u9gKqa2IG0rcO3F-w49_E5Xm0rJSWGih6CnPUWuEEk8rOp7TVSJTRO95e5pqPtTxEt1iueofCbzDPFwDokL--tdg0WGup4egbaPpIhfJPU-wnrl8Gt1viYRWPUaEPwOSYHPQ0hxSW9wnIl5HsWKgjESmIjWfeL8");'>
+</div>
+</div>
+</div>
+<!-- Text Content Area -->
+<div class="flex flex-col items-center px-8 text-center pb-8">
+<h2 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl font-bold leading-tight mb-4">
+                Xác nhận thông tin nhanh chóng
+            </h2>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed">
+                Gọi điện trực tiếp để kiểm tra tình trạng hàng hóa hoặc chỗ trống
+            </p>
+</div>
+<!-- Footer Navigation -->
+<div class="flex flex-col items-center gap-8 pb-12 pt-4 px-6">
+<!-- Progress Dots -->
+<div class="flex flex-row items-center justify-center gap-2">
+<div class="h-1.5 w-1.5 rounded-full bg-primary/20"></div>
+<div class="h-1.5 w-6 rounded-full bg-primary"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-primary/20"></div>
+</div>
+<!-- Action Button -->
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                Tiếp theo
+                <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

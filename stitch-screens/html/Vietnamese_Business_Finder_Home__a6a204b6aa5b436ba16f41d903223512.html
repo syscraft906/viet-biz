@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vietnamese Business Finder Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto bg-background-light dark:bg-background-dark shadow-xl overflow-x-hidden">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 pt-6 pb-2">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+<div>
+<p class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Vị trí hiện tại</p>
+<h2 class="text-lg font-bold leading-tight flex items-center gap-1">
+                            Ho Chi Minh City
+                            <span class="material-symbols-outlined text-sm">expand_more</span>
+</h2>
+</div>
+</div>
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</div>
+</div>
+<div class="relative">
+<label class="flex items-center h-12 w-full bg-white dark:bg-slate-800 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 px-4">
+<span class="material-symbols-outlined text-slate-400 mr-2">search</span>
+<input class="w-full bg-transparent border-none focus:ring-0 text-base placeholder:text-slate-400" placeholder="Tìm kiếm cửa hàng, món ăn..." type="text"/>
+<span class="material-symbols-outlined text-primary">tune</span>
+</label>
+</div>
+</header>
+<main class="flex-1 pb-24">
+<section class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Danh mục phổ biến</h3>
+<a class="text-primary text-sm font-semibold" href="#">Xem tất cả</a>
+</div>
+<div class="grid grid-cols-4 gap-3">
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-2xl bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<p class="text-xs font-medium text-center">Nhà hàng</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-2xl bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-pink-600">
+<span class="material-symbols-outlined text-3xl">face_3</span>
+</div>
+<p class="text-xs font-medium text-center">Làm đẹp</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-2xl bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl">shopping_bag</span>
+</div>
+<p class="text-xs font-medium text-center">Cửa hàng</p>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-2xl bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined text-3xl">handyman</span>
+</div>
+<p class="text-xs font-medium text-center">Dịch vụ</p>
+</div>
+</div>
+</section>
+<section class="py-4">
+<div class="px-4 mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold">Gợi ý cho bạn</h3>
+<a class="text-primary text-sm font-semibold" href="#">Xem tất cả</a>
+</div>
+<div class="flex gap-4 overflow-x-auto px-4 no-scrollbar">
+<div class="min-w-[200px] w-[200px] bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden flex flex-col">
+<div class="relative h-28 w-full">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYEzdZiKRvfGOrEBzndwMDP7ihupYFAMe0jroKLtPYA4RuL3tHy66W5N-8hBtMckRW8lAiYq40hQdjQYvZDfKvrVprT6uqUE3UUJknzwkuhceNmu5S_THcEHAN0lLPHdJxoihR2g4SxRUJnSKzq2EfNMX_iKBmUSLGEDtDaHutEXPmi-4UY7WpYosKKewN0XnfY86M3Kbg_WnJVmsBEKCO4Hd5XAlrU0zSc1oh9ik-lp3k1m8648nCoZn-N1Vvf3qsObReRK4I0is')"></div>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-lg shadow-sm">Top Rated</span>
+</div>
+<div class="p-3 flex flex-col flex-1">
+<p class="text-[10px] text-slate-500 font-medium mb-1">Dựa trên sở thích Phở</p>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white line-clamp-1">Phở Hùng</h4>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-0.5">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-[1]">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+<div class="flex items-center gap-0.5 text-slate-500 text-[11px]">
+<span class="material-symbols-outlined text-[12px]">near_me</span>
+                                    0.8 km
+                                </div>
+</div>
+</div>
+</div>
+<div class="min-w-[200px] w-[200px] bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden flex flex-col">
+<div class="relative h-28 w-full">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1UHiuf14YVarkBK1LWJw6hzwZ3s6Mky5-lrtVRVknaaJGADRCjp5TmSm7_w0DRpiyYoPcv-bSO7goiQZy1CIKfteetCHTVeIiU9DM01uYz3IPbBpo3unEX4eIoA4HeHFYnjKGIPVENcTtjfKQH8RnVWnd8laD1kOkumAV3GcZCRVnT5SA23c9KQrPNPiXI4oFXLqhOx97NpXClYCHDGdu1fVS8hVtNyHxLr2xMoWMr0IW2mTTp2hkWZF7Is7cdZ-67tCMHz9u9o8')"></div>
+<span class="absolute top-2 left-2 bg-green-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-lg shadow-sm">Mới</span>
+</div>
+<div class="p-3 flex flex-col flex-1">
+<p class="text-[10px] text-slate-500 font-medium mb-1">Xu hướng tại Quận 1</p>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white line-clamp-1">The Barber Shop</h4>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-0.5">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-[1]">star</span>
+<span class="text-xs font-bold">4.7</span>
+</div>
+<div class="flex items-center gap-0.5 text-slate-500 text-[11px]">
+<span class="material-symbols-outlined text-[12px]">near_me</span>
+                                    1.5 km
+                                </div>
+</div>
+</div>
+</div>
+<div class="min-w-[200px] w-[200px] bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 overflow-hidden flex flex-col">
+<div class="relative h-28 w-full">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYEzdZiKRvfGOrEBzndwMDP7ihupYFAMe0jroKLtPYA4RuL3tHy66W5N-8hBtMckRW8lAiYq40hQdjQYvZDfKvrVprT6uqUE3UUJknzwkuhceNmu5S_THcEHAN0lLPHdJxoihR2g4SxRUJnSKzq2EfNMX_iKBmUSLGEDtDaHutEXPmi-4UY7WpYosKKewN0XnfY86M3Kbg_WnJVmsBEKCO4Hd5XAlrU0zSc1oh9ik-lp3k1m8648nCoZn-N1Vvf3qsObReRK4I0is')"></div>
+<span class="absolute top-2 left-2 bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-lg shadow-sm">Top Rated</span>
+</div>
+<div class="p-3 flex flex-col flex-1">
+<p class="text-[10px] text-slate-500 font-medium mb-1">Dành cho bạn</p>
+<h4 class="font-bold text-sm text-slate-900 dark:text-white line-clamp-1">Bún Bò Huế O Xuân</h4>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-0.5">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-[1]">star</span>
+<span class="text-xs font-bold">4.6</span>
+</div>
+<div class="flex items-center gap-0.5 text-slate-500 text-[11px]">
+<span class="material-symbols-outlined text-[12px]">near_me</span>
+                                    2.1 km
+                                </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-4 py-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Địa điểm gần đây</h3>
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-sm">map</span>
+                        Bản đồ
+                    </div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="flex gap-4 bg-white dark:bg-slate-800 p-3 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="size-24 rounded-lg bg-cover bg-center shrink-0" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDYEzdZiKRvfGOrEBzndwMDP7ihupYFAMe0jroKLtPYA4RuL3tHy66W5N-8hBtMckRW8lAiYq40hQdjQYvZDfKvrVprT6uqUE3UUJknzwkuhceNmu5S_THcEHAN0lLPHdJxoihR2g4SxRUJnSKzq2EfNMX_iKBmUSLGEDtDaHutEXPmi-4UY7WpYosKKewN0XnfY86M3Kbg_WnJVmsBEKCO4Hd5XAlrU0zSc1oh9ik-lp3k1m8648nCoZn-N1Vvf3qsObReRK4I0is')"></div>
+<div class="flex flex-col justify-between py-0.5 flex-1">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-900 dark:text-white leading-tight">Phở Gia Truyền Bát Đàn</h4>
+<span class="material-symbols-outlined text-slate-300">bookmark</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-[1]">star</span>
+<span class="text-xs font-bold">4.8</span>
+<span class="text-xs text-slate-500">(1.2k đánh giá)</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-3 text-xs text-slate-500">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[14px]">near_me</span> 1.2 km</span>
+<span class="text-green-500 font-bold">Đang mở</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-4 bg-white dark:bg-slate-800 p-3 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="size-24 rounded-lg bg-cover bg-center shrink-0" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1UHiuf14YVarkBK1LWJw6hzwZ3s6Mky5-lrtVRVknaaJGADRCjp5TmSm7_w0DRpiyYoPcv-bSO7goiQZy1CIKfteetCHTVeIiU9DM01uYz3IPbBpo3unEX4eIoA4HeHFYnjKGIPVENcTtjfKQH8RnVWnd8laD1kOkumAV3GcZCRVnT5SA23c9KQrPNPiXI4oFXLqhOx97NpXClYCHDGdu1fVS8hVtNyHxLr2xMoWMr0IW2mTTp2hkWZF7Is7cdZ-67tCMHz9u9o8')"></div>
+<div class="flex flex-col justify-between py-0.5 flex-1">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-900 dark:text-white leading-tight">30Shine - Cắt Tóc Nam</h4>
+<span class="material-symbols-outlined text-slate-300">bookmark</span>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm fill-[1]">star</span>
+<span class="text-xs font-bold">4.5</span>
+<span class="text-xs text-slate-500">(850 đánh giá)</span>
+</div>
+</div>
+<div class="flex items-center justify-between mt-2">
+<div class="flex items-center gap-3 text-xs text-slate-500">
+<span class="flex items-center gap-0.5"><span class="material-symbols-outlined text-[14px]">near_me</span> 0.5 km</span>
+<span class="text-green-500 font-bold">Đang mở</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-6">
+<div class="px-4 mb-4 flex items-center justify-between">
+<h3 class="text-lg font-bold">Nổi bật &amp; Khuyến mãi</h3>
+</div>
+<div class="flex gap-4 overflow-x-auto px-4 no-scrollbar">
+<div class="min-w-[280px] h-40 rounded-2xl bg-gradient-to-br from-primary to-blue-400 p-5 relative overflow-hidden flex flex-col justify-between">
+<div class="z-10">
+<span class="bg-white/20 backdrop-blur-md text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Đề xuất</span>
+<h4 class="text-white text-xl font-bold mt-2 leading-tight">Giảm 20% tại<br/>Cộng Cà Phê</h4>
+</div>
+<button class="z-10 bg-white text-primary text-xs font-bold px-4 py-2 rounded-lg self-start mt-2">Xem ngay</button>
+<div class="absolute -right-4 -bottom-4 opacity-20">
+<span class="material-symbols-outlined text-[120px] text-white">local_cafe</span>
+</div>
+</div>
+<div class="min-w-[280px] h-40 rounded-2xl bg-gradient-to-br from-orange-500 to-yellow-400 p-5 relative overflow-hidden flex flex-col justify-between">
+<div class="z-10">
+<span class="bg-white/20 backdrop-blur-md text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Mới nhất</span>
+<h4 class="text-white text-xl font-bold mt-2 leading-tight">Khai trương<br/>Cơm Tấm Bụi</h4>
+</div>
+<button class="z-10 bg-white text-orange-600 text-xs font-bold px-4 py-2 rounded-lg self-start mt-2">Khám phá</button>
+<div class="absolute -right-4 -bottom-4 opacity-20">
+<span class="material-symbols-outlined text-[120px] text-white">restaurant</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-2 pb-6 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Khám phá</span>
+</a>
+<div class="relative -top-6">
+<div class="size-14 bg-primary rounded-full shadow-lg shadow-primary/40 flex items-center justify-center border-4 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-white text-3xl">add</span>
+</div>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Đã lưu</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Cá nhân</span>
+</a>
+</nav>
+</div>
+
+</body></html>

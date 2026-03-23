@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Work Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>Chi tiết lịch hẹn</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-[430px] mx-auto bg-background-light dark:bg-background-dark shadow-xl overflow-x-hidden">
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Chi tiết lịch hẹn</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-10 bg-transparent text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-6 p-4">
+<div class="flex items-center justify-between bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-primary/20" data-alt="Customer profile picture of a smiling man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuACiHZxpf6b3326VSdPTnY8xuGitTyHLffE7FPZ6ql-zu8aH-LDRud7cQBycH6vItG1ThXvaX9YzPGTo8oOPWBTghYWxPR_c6fbZTF21Il5PzFVl5AMfDVqw6VJtkwjMi3oDM91mP7XIUVx4ZrBNB5sC21FjLd6uwhW5u21Bnw9v95lR7sWlec-XSKgPIbQw-0KooA965CsUJOS1-10m9S6sA30mPr5cYXuO6XbebO94WkSxphquhE8YbSlqhNWWkV75OQgeydgVYA");'></div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Nguyễn Văn An</p>
+<p class="text-primary text-sm font-medium">Khách hàng thân thiết</p>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 text-primary">
+<span class="material-symbols-outlined">chat</span>
+</button>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-semibold uppercase tracking-wider">Trạng thái</h3>
+<div class="flex">
+<div class="flex h-8 items-center justify-center gap-x-2 rounded-full bg-primary/10 px-4">
+<span class="size-2 rounded-full bg-primary"></span>
+<p class="text-primary text-sm font-semibold">Sắp tới</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">home_repair_service</span>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Dịch vụ</p>
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Sửa chữa máy điều hòa</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">calendar_today</span>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Thời gian</p>
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Thứ 3, 24 Tháng 10 • 14:00 - 15:30</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">location_on</span>
+<div class="flex-1">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Địa chỉ</p>
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">123 Đường Lê Lợi, Phường Bến Thành, Quận 1, TP. HCM</p>
+</div>
+</div>
+<div class="w-full h-32 rounded-lg overflow-hidden mt-2 relative border border-slate-200 dark:border-slate-700">
+<div class="absolute inset-0 bg-slate-200 dark:bg-slate-700 animate-pulse flex items-center justify-center" data-alt="Map view showing location in Ho Chi Minh City" data-location="Ho Chi Minh City" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuATwPWUmCzmLD8Hl_l3XQKOexTd0PHSP8oKuh-BRKEX7segZdFGZBtzh9GIdMS6j5IanrmOrGhoSgkzfmeZWKvqhfz4JkzGvuImVNZWpcjBCRTvc8A0ZpQcmp5_qVqujrUpsBepDqqJNaVuzZhlzbhJExxLLTotI0d1XapJ7P2uPisaNV7RbrNhL5XNJnYlrnPjTM-TTggJ8gNXWHIYDciO955ES1qBlxDM0fZxztdid-1vrg00wipVlKmkW6gFNIhxhOcMBA887Ng'); background-size: cover;">
+<div class="bg-primary text-white p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-semibold uppercase tracking-wider">Ghi chú công việc</h3>
+<div class="relative">
+<textarea class="w-full rounded-xl border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50 p-4 text-sm text-slate-900 dark:text-slate-100 focus:ring-primary focus:border-primary" placeholder="Thêm ghi chú nội bộ về khách hàng hoặc công việc..." rows="3"></textarea>
+</div>
+</div>
+<div class="flex flex-col gap-3 mt-4 mb-24">
+<button class="w-full flex items-center justify-center gap-2 bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">play_arrow</span>
+<span>Bắt đầu công việc</span>
+</button>
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-bold py-3 rounded-xl active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-primary">call</span>
+<span>Liên hệ</span>
+</button>
+<button class="flex items-center justify-center gap-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-bold py-3 rounded-xl active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-primary">directions</span>
+<span>Chỉ đường</span>
+</button>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 max-w-[430px] mx-auto z-20 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-2">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">calendar_today</span>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Lịch hẹn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Tin nhắn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-[0.015em]">Cá nhân</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ưu đãi &amp; Khuyến mãi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-[430px] mx-auto bg-background-light dark:bg-background-dark pb-24">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center font-display">Ưu đãi &amp; Khuyến mãi</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">notifications</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 pb-3">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 bg-primary/10 dark:bg-primary/5 border border-primary/20">
+<div class="text-primary flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 text-slate-900 dark:text-slate-100 placeholder:text-slate-500 dark:placeholder:text-slate-400 text-base font-normal" placeholder="Tìm kiếm ưu đãi hấp dẫn..." value=""/>
+</div>
+</label>
+</div>
+<!-- Filters -->
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-5 shadow-sm shadow-primary/30">
+<span class="text-sm font-semibold">Tất cả</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 border border-primary/20 px-5 text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-[20px]">restaurant</span>
+<span class="text-sm font-medium">Ẩm thực</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 border border-primary/20 px-5 text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-[20px]">face_6</span>
+<span class="text-sm font-medium">Làm đẹp</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/10 dark:bg-primary/20 border border-primary/20 px-5 text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-[20px]">home_repair_service</span>
+<span class="text-sm font-medium">Dịch vụ</span>
+</button>
+</div>
+</header>
+<!-- Main Content (Deal Cards) -->
+<main class="p-4 flex flex-col gap-6">
+<!-- Featured Deal -->
+<div class="flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-lg shadow-primary/5 border border-slate-100 dark:border-slate-800">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" data-alt="Bàn tiệc nướng BBQ hấp dẫn tại nhà hàng" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBaw13YJZDFEPD4ZY-BguRXyH4jF8jkWistc0y38XnTT1tMlGkhwXCjQHRD0G8RGASq7TJijEaWy7mjL2pfp2ypNU-laUFitdC-s3LqZ6tPasK0_XG8vEPN6LsPnc7UwWuw9rISm6AVUb1gmIEfqUrpNZDRRzkdyLYnUCr_vwJB7DPmk1syMrmkNB-rInkCnQGfp4Nj7Wkm8HaBlo3EEDmMDRW9G7_GNbkvYbcEQW65l-53zcmkzQfHnPqbgBnG-TNOOOEx4iBUCXw');">
+<div class="absolute top-4 left-4 bg-red-600 text-white font-bold px-3 py-1.5 rounded-lg text-sm shadow-md uppercase tracking-wider">
+                        -50%
+                    </div>
+<div class="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-white text-xs font-medium px-3 py-1.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                        Còn 2 ngày
+                    </div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight font-display">Giảm 50% thực đơn nướng thượng hạng</h3>
+<p class="text-primary text-sm font-semibold">Nhà hàng BBQ Gogi</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2">Ưu đãi cực khủng cho nhóm từ 4 người. Áp dụng cho toàn bộ menu buffet nướng và lẩu.</p>
+<div class="mt-2 flex items-center justify-between gap-4">
+<div class="flex flex-col">
+<span class="text-slate-400 dark:text-slate-500 text-xs line-through">599.000đ</span>
+<span class="text-red-600 font-bold text-lg">299.000đ</span>
+</div>
+<button class="flex-1 bg-primary text-white h-11 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">confirmation_number</span>
+                            Nhận mã
+                        </button>
+</div>
+</div>
+</div>
+<!-- Deal 2 -->
+<div class="flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-lg shadow-primary/5 border border-slate-100 dark:border-slate-800">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" data-alt="Liệu trình chăm sóc da mặt chuyên sâu tại Spa" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB54AMdPeogWz7NODu_yFcz943ZMWZITFJe1nMvAo3a4OsGjFARSj4sKLn-gc6Vn9b84j1p9YvgAVDdllekzE3O_diSa3cJD6ehQOKXWYXzMsmHBbB6dr1EeQgz82Eu7ICMluo0cwtI8JMXB5gcp8wEUhrpNmL2XuBiObZdY0ursEbjah53QHOKoygGKDHZw58C54_0WnMxhQpZPWs0ltiExF6vwh-TLOMv2GSiJWZltlrNygVc5qjVD3IP1fI55xNPE4d0-q_Gh1A');">
+<div class="absolute top-4 left-4 bg-primary text-white font-bold px-3 py-1.5 rounded-lg text-sm shadow-md uppercase tracking-wider">
+                        Mua 1 Tặng 1
+                    </div>
+<div class="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-white text-xs font-medium px-3 py-1.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                        Còn 5 ngày
+                    </div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight font-display">Gói chăm sóc da mặt chuyên sâu</h3>
+<p class="text-primary text-sm font-semibold">Sen Wellness Spa</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2">Lấy lại vẻ rạng rỡ cho làn da với liệu trình 60 phút. Tặng kèm voucher trị giá 200k.</p>
+<div class="mt-2 flex items-center justify-between gap-4">
+<button class="w-12 h-11 border border-primary/30 rounded-xl flex items-center justify-center text-primary bg-primary/5">
+<span class="material-symbols-outlined">call</span>
+</button>
+<button class="flex-1 bg-primary text-white h-11 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[20px]">local_activity</span>
+                            Nhận ưu đãi
+                        </button>
+</div>
+</div>
+</div>
+<!-- Deal 3 -->
+<div class="flex flex-col overflow-hidden rounded-xl bg-white dark:bg-slate-900 shadow-lg shadow-primary/5 border border-slate-100 dark:border-slate-800">
+<div class="relative w-full aspect-[16/9] bg-center bg-no-repeat bg-cover" data-alt="Phòng khách sạn sang trọng hướng biển" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2rlqKhGgnWLNcNYJywv9FjHe4RlECDAi489DBfKi4JTInxdMy0iTW8UQt1WgpDQeuYoSOfJftnDLztARmqq4Q--b6ipfLO5sU4tBNKYuBbLLdErEq3Q7acuUvDPqwwe-qZxos9a7QkpuXeAOQX2pImrKWYWszR1vaWX1JJ80ii5P7-W8V-GStQvBFW6vVvU7-6k9UgPoXD5FT492DpnFeSzepzzTtmw5HD2EYpRSPEjdLwH3iHP7xn3ySXEXQqrnGmiu4X1Zt7YE');">
+<div class="absolute top-4 left-4 bg-orange-500 text-white font-bold px-3 py-1.5 rounded-lg text-sm shadow-md uppercase tracking-wider">
+                        Giảm 30%
+                    </div>
+<div class="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-white text-xs font-medium px-3 py-1.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                        Còn 24 giờ
+                    </div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight font-display">Nghỉ dưỡng 5 sao - Giá cực hời</h3>
+<p class="text-primary text-sm font-semibold">Grand Hotel &amp; Resort</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2">Trải nghiệm kỳ nghỉ trong mơ với mức giá không tưởng. Bao gồm bữa sáng buffet.</p>
+<div class="mt-2 flex items-center justify-between gap-4">
+<button class="flex-1 bg-primary text-white h-11 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+                            Đặt ngay
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] z-30 flex gap-2 border-t border-primary/10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-xl px-4 pb-6 pt-3 shadow-2xl">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Khám phá</p>
+</a>
+<a class="active-tab flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">local_offer</span>
+<p class="text-[10px] font-bold leading-normal tracking-tight">Ưu đãi</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">map</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Bản đồ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-tight">Cá nhân</p>
+</a>
+</nav>
+</div>
+</body></html>

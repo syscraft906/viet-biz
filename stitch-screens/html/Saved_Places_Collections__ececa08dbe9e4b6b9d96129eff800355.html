@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Địa điểm đã lưu</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto bg-white dark:bg-background-dark shadow-2xl">
+<header class="flex items-center justify-between px-4 pt-12 pb-4 sticky top-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md z-10">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100 cursor-pointer">arrow_back_ios</span>
+<h1 class="text-xl font-bold tracking-tight">Địa điểm đã lưu</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto px-4 pb-24">
+<div class="mt-2 mb-6">
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-slate-400">search</span>
+<input class="w-full h-12 pl-12 pr-4 bg-slate-100 dark:bg-slate-800 border-none rounded-xl focus:ring-2 focus:ring-primary text-sm transition-all outline-none" placeholder="Tìm kiếm trong mục đã lưu" type="text"/>
+</div>
+</div>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Bộ sưu tập</h2>
+<button class="text-primary text-sm font-semibold">Xem tất cả</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="grid grid-cols-2 grid-rows-2 gap-0.5 aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700">
+<div class="bg-cover bg-center" data-alt="Traditional pho bowl with fresh herbs" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIKS209Aqnfzzc_OCM4nxumub0BvIewhps8nRFkfPo_zHFAwVfIwMv0U0TG2dadjLFKeayLbbRoEdADzNxO_5VhbL1FPMZMAa81JkZHuLG2FysilnnflAPr2NGOhHUZDplq1tIhUOKC5Wl-KWb9we4yOOest0z3VwYjC2l_H6tiXB8107-vcqgjvIzn0p4CGmx4_Sr60qXxUoIR6dwD_HYbR2l_Gx-zEZdH5oJMS_Rk7WJdQWjV-g9m85RbYAUfKhKU7eWZ1CWcuY')"></div>
+<div class="bg-cover bg-center" data-alt="Vietnamese street food stall interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPopZEmiSw8_VGfDyNC4yLPyya7xiLuJ7xj927BFxcKXqoKevZN5wLQRsl91XsTx42xpEJqjGdjkYzjda4WE3wpBDdfxUCz-mJUS81YQ4JbrttX4yxgtMNH_0tAUgjlGVLvkZZ7SA-4_EzypqlzLcreI4aVHciUuwx7nDN4MLgdGY9UJZX7P3hc1nuDGhhkxLDJ_dsCRcI-grC5Somk2d2XUjSEyS2cXpKve7q8E2A7GCUTEzdPnz0fPpncY1CttLfwlPoSjVvDMk')"></div>
+<div class="bg-cover bg-center" data-alt="Bowl of spicy beef noodles" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuDypg_qsZQFmAU3xlUsdZdj7Pka7lbhmcmFXDe0bymHkMeQU4plydD8AmIaApBDhjgWETm4tzJvGg9wEXE2rXxfSA1q2L_k6Ge63UIHRA-aDybla5_XoYyE8_kufQyg-xM_KT-2l1w2RxwhPwRlphCAgf1dtBOgNHEfxg8fTouaKEil8_M3VX4HqLITIrZe3GDx5zM_IUGNIc9pDLcquXPcz-ZdYNyHUq3rOQ5CZSU3bWPWfAwZmpNikZapHL5gFec7NIQrE1_qg')"></div>
+<div class="bg-cover bg-center" data-alt="Close up of fresh spring rolls" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrsShTTuTmf4WxXF4nxYEPcPqONwUUMlWtLQ5eTkNE9N1VDscDZi60hGfsz_WtV-uQ53_kk43vHguVrfp2NZ91ebTeiLLgJg90uVJbv-e1N0cOXfUn9PyFoCcZ5jYHznZB9yoUZGS3mXKM2VBOsTwy5yPxAQNCBlM-61z8VFlykZ6buZhQuGQNkGuZwlZEkr2OvF-j1Xmy3TreMkxWy73uloDLlMCBiV5UX4lPtjgDYlZUQ58wD_edJLNJcq6p61C0fGcwep0EVXc')"></div>
+</div>
+<div>
+<h3 class="font-semibold text-sm">Quán Phở yêu thích</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">12 địa điểm</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="grid grid-cols-2 grid-rows-2 gap-0.5 aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700">
+<div class="bg-cover bg-center" data-alt="Luxury spa treatment room setup" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBIC-AVBG9ctSHt2AXg_DdkQk-nqR9g-KhCnEa9yUGeuJyB-wNmDvStbNbMDbgzbtBoRW3j6f7T1DuNd3L_dBFoT8NjBR0Bu-jTu7PzfnLFTlZhwstVWP9rOvdxfjNROiXAa-oJ03lnNb14440Roek5GpFGXwZtjaewnAb-qJ7LM9pr5Nsmss7VFa2MnD2HimW54mXJl2pJc7mEgPBSjEV63mx6PUhfnIdgFIJpHVepFXRb5aq0Z5WLuNHKSLxK0elIBR1wibMhw-g')"></div>
+<div class="bg-cover bg-center" data-alt="Beauty products on a wooden shelf" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtEt5S5qS1Zu0hMIL8Zc_S3vLPxAbs5QrHUHy3SyujHrj15aURtLlBJf5hwWA048WQtcM16OTmEBZrA5eVRlbzFQlcFd1MnMTpEhKYXiRDM-Mk6x8L7ArXPS_xaTsEQkVjYjv6on_i-uHR2trzpGmUciu86tz7slY5TERj93aNC0K2GG6yf0K9F-JNCIb1_7hHPcJMDMYon2NRKXSIBTyvwHUWJOkXwxgqYnDhyQC2WU-meCr87yD0k73R5TTq4xqx2H_S6CGVo5I')"></div>
+<div class="bg-cover bg-center" data-alt="Woman receiving facial massage treatment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7XRF0KKX_BI8DOy2LOZwgYhbqB-Bm5qMfQTKHoP3sRhk7GFPLdxw0ihsVahKqMszG5q6DK7T-ZRWNWD1kwf7-tXzIWOanS4_u1xUDxJEIP2WGHP4U6QZo09oErroD8YWCNNXUF_r-8j4_ML-c_FljK-qt0Sh0bkwubzUn5l3wlQ0UFtE_mTYrKDPthdAROMUHFpurVK6w8rbwTIRG8z4jeJ_Cu_FfA0jmhnmUeF5OB-bqJUw1SZWi5P4RMRx47-4X6MI6Nj2Xqp8')"></div>
+<div class="bg-cover bg-center" data-alt="Natural skin care oil bottles" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCmzWZLkA0SYnvaocRh35gjvzj6CgM1HOmRQ6lPQ2okUIsOjFcjBZM_bGmGQ85Q2xTekAxjD7H0gB_Qsqsgb0qKCo8gsZb0YIEDsOy1Jg16ycMri1qvy9grBToxszRAalU0atzIyJTR95qABy3-cjU4TmT4kqew6k0ayRPrguick3b0OoxIC1F5IvOk7dehQGMAiBd1m2zLuVx-IF2w9mvoIIMjkYI6wWgMCwgx2hXitvEG8aRZKRbtVLTVV8qwtte9mCXykS7Noy8')"></div>
+</div>
+<div>
+<h3 class="font-semibold text-sm">Làm đẹp &amp; Spa</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">8 địa điểm</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="grid grid-cols-2 grid-rows-2 gap-0.5 aspect-square rounded-xl overflow-hidden bg-slate-200 dark:bg-slate-700">
+<div class="bg-cover bg-center" data-alt="Modern cafe interior with plants" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCAr15ZQYMvltLAP7FEObgrwDy88qmuE0deTtH-7hvF-CfUz5LYZRs1b7dW-TYQL3yHaS2Fw6rAbiHFLB45hdV8B1aRGHKrCYbYdENptRRHDFWsAqazxOaCiE_Zh5DBuuEErV-clYLnSE_BVm3MTJ2oiyJHuShxky8gwTgtHblfTFH0jqNeWMGAjHzYCgB1x5im0uvgL0npCUqGB5x62pD2JK7JuIU0nUoybkLNaep0Oyg3Nq1Gs9TCAt5l5-zZzvi-MIIIg1yJpy0')"></div>
+<div class="bg-cover bg-center" data-alt="Cozy boutique shop front window" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDh_YuDCw7htz1VCzEnALu1iGNT69uVROgMWbFRgMEwTNtLB5WKumpJUHm19k4aS5qiakSIvSc0OJPzHdhKvDB2O9lKVmKaoT3Vgk_Da3pAtci-8LlD2dgIPWZaFRqL5MbRlUo79Pq1d0YBiCi0xWZO-St-UN_MNxApqbYc3hRF0sUWGcIyEGyJ5qjZCk60btLWvEakttOkN_yOktW_1QJR9ClQ89zZJ9q84J-TzMRx3In51icjLP-8akaDgXOIW7LUwD3wxVAgV8')"></div>
+<div class="bg-cover bg-center" data-alt="Local bookstore reading corner" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9jDWiBvf-ZB9MzHQnFY1gj-F9E_HmCwiTqMuN7tBlhvUNmaYntmbrdEht6ntNfi42jMfx6brGmTa8KGMaiGtiKJc9i7lq-PUOPEQ-1RntDcUqxfd-btE0H-962T3hsRSc09iVgMsgPJYeucbmyxVWh__6vlP_nKu2oJRv77HPqkQP9kaAt5KLkrO5OFHly1OB_XcO_EABHONd8Cw-B9ONWhjZeLawajC5z2mJg5pOgoaBwOXD0W8H3BFjy1wzcV0PrYDgaiwkBc0')"></div>
+<div class="bg-cover bg-center" data-alt="Urban clothing store display" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVaMZ11p_D0kzrc-4zC3Gnid3vmSndnaQIFPhxqDWhufp45u2zEMQDoWo_lO7cH8Du9S2JPYP-0dWlKVeWIGNepQcYUrYqP6Jvec5_uQNpIOG6az159Ub6vQN0cL4XZbav2aGmPk1zFFU666WV6t6aYHXlfBMfQPeRnIB2YFe7t7spqd9NtsnN2OTcUqoznKrpjncpIReqWisYLq6AxBxH1pQzCywEnx1UiBDH9dxxoEcVx5dShp2au_BMIPdVqZ2tBc0ADYdUvL8')"></div>
+</div>
+<div>
+<h3 class="font-semibold text-sm">Cần ghé thăm</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">24 địa điểm</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 group cursor-pointer">
+<div class="flex items-center justify-center aspect-square rounded-xl border-2 border-dashed border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 hover:border-primary transition-colors">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-3xl text-primary">add_circle</span>
+<span class="text-xs font-medium text-slate-500">Tạo mới</span>
+</div>
+</div>
+<div>
+<h3 class="font-semibold text-sm opacity-0">Hidden label</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 opacity-0">0 địa điểm</p>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-24 right-6 z-20">
+<button class="flex items-center gap-2 bg-primary text-white px-5 py-3 rounded-full shadow-lg hover:brightness-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined">add</span>
+<span class="font-semibold text-sm">Tạo bộ sưu tập mới</span>
+</button>
+</div>
+<nav class="absolute bottom-0 left-0 right-0 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 pb-8 pt-2">
+<div class="flex items-center justify-around px-2">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">search</span>
+<span class="text-[10px] font-medium">Tìm kiếm</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[26px] fill-[1]">favorite</span>
+<span class="text-[10px] font-medium">Đã lưu</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">notifications</span>
+<span class="text-[10px] font-medium">Thông báo</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium">Cá nhân</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

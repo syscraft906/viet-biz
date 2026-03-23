@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-[430px] mx-auto bg-background-light dark:bg-background-dark">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Tìm kiếm</h2>
+<div class="flex w-10 items-center justify-end">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">more_horiz</span>
+</div>
+</div>
+<!-- Search Bar Area -->
+<div class="px-4 py-3 bg-background-light dark:bg-background-dark">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-slate-200/50 dark:bg-slate-800/50 overflow-hidden">
+<div class="text-slate-500 dark:text-slate-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:outline-0 focus:ring-0 text-slate-900 dark:text-slate-100 placeholder:text-slate-500 px-3 text-base font-normal" value="Quán ăn gần đây"/>
+<div class="flex items-center justify-center pr-4">
+<button class="flex items-center justify-center text-slate-500 hover:text-primary">
+<span class="material-symbols-outlined">cancel</span>
+</button>
+</div>
+</div>
+</label>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 px-4 pb-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-1 rounded-full bg-primary text-white px-4 text-sm font-medium">
+<span>Khu vực</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-1 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 px-4 text-sm font-medium">
+<span>Giá cả</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-1 rounded-full bg-slate-200/50 dark:bg-slate-800/50 text-slate-700 dark:text-slate-300 px-4 text-sm font-medium">
+<span>Đánh giá</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</button>
+</div>
+<!-- Main Content (Scrollable) -->
+<div class="flex-1 overflow-y-auto">
+<!-- Empty State Illustration & Text -->
+<div class="flex flex-col items-center px-8 py-12 text-center">
+<div class="relative w-64 h-64 mb-8 flex items-center justify-center rounded-full bg-primary/5 dark:bg-primary/10">
+<div class="w-48 h-48 bg-contain bg-center bg-no-repeat opacity-80 dark:opacity-100" data-alt="Minh họa người cầm kính lúp tìm kiếm trên bản đồ trống" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbJ3U68BfA-2_Bly1-Qw6X9WaRNpGdf_9OiljIQSHI-VtltFOxymnn7qCl7_mRS0izz61Jl-tNKKB6M0ZwZbDr1Go6hoVdmljcqmfqGV-RQiYiYSpTDAosEIvqrYETnbXvNqIelvoYQi40mO52-JTxkuZXb1aLYqR9rNmLACnZcuFwE83qnifiw9p6ARarhYGBz4iYclxzlZJUbM8dQQxKpdcN0Z5hQQUsc9NHzo4UpGCKRtOEp-AmyXNsj9Nede6CRCM9gJRK4FQ");'>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary/20" style="font-size: 120px;">map</span>
+</div>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-2">Không tìm thấy kết quả</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-8 max-w-[280px]">
+                    Hãy thử tìm kiếm với từ khóa khác hoặc thay đổi bộ lọc để thấy các địa điểm thú vị.
+                </p>
+<button class="flex h-12 w-full max-w-[240px] items-center justify-center rounded-xl bg-primary text-white text-sm font-semibold shadow-lg shadow-primary/20">
+                    Xóa tất cả bộ lọc
+                </button>
+</div>
+<!-- Suggestions Section -->
+<div class="px-4 py-6 border-t border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between mb-4">
+<h4 class="text-slate-900 dark:text-slate-100 text-base font-bold">Gợi ý cho bạn</h4>
+<span class="text-primary text-xs font-semibold">Xem tất cả</span>
+</div>
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined">ramen_dining</span>
+</div>
+<span class="text-slate-900 dark:text-slate-100 text-xs font-bold">Phở</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-brown-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-800 dark:text-amber-500">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<span class="text-slate-900 dark:text-slate-100 text-xs font-bold">Cà phê</span>
+</div>
+<div class="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-pink-600">
+<span class="material-symbols-outlined">spa</span>
+</div>
+<span class="text-slate-900 dark:text-slate-100 text-xs font-bold">Spa</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 pb-8 pt-3">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<p class="text-[10px] font-medium">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium">Cá nhân</p>
+</a>
+</div>
+</div>
+</body></html>

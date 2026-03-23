@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Language Selection Modal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .radio-custom:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+            background-color: #197fe6;
+            border-color: #197fe6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<!-- Mobile Screen Wrapper (Simulating an iPhone-like frame) -->
+<div class="relative mx-auto h-[844px] w-[390px] overflow-hidden bg-slate-200 shadow-2xl rounded-[3rem] border-[8px] border-slate-800">
+<!-- Mock App Background Content (Dimmed) -->
+<div class="absolute inset-0 bg-white p-6 opacity-40">
+<div class="flex items-center justify-between mb-8">
+<span class="material-symbols-outlined text-slate-900">arrow_back_ios</span>
+<h1 class="text-lg font-bold">Cài đặt</h1>
+<div class="w-6"></div>
+</div>
+<div class="space-y-4">
+<div class="h-12 w-full bg-slate-100 rounded-lg"></div>
+<div class="h-12 w-full bg-slate-100 rounded-lg"></div>
+<div class="h-12 w-full bg-slate-100 rounded-lg"></div>
+<div class="h-12 w-full bg-slate-100 rounded-lg"></div>
+</div>
+</div>
+<!-- Dimmed Overlay -->
+<div class="absolute inset-0 bg-slate-900/60 z-10"></div>
+<!-- Bottom Sheet Modal -->
+<div class="absolute bottom-0 left-0 right-0 z-20 flex flex-col items-stretch bg-white dark:bg-slate-900 rounded-t-[2rem] shadow-2xl">
+<!-- BottomSheetHandle -->
+<button class="flex h-6 w-full items-center justify-center pt-2">
+<div class="h-1.5 w-12 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</button>
+<!-- Modal Header -->
+<div class="flex items-center bg-white dark:bg-slate-900 px-6 py-4 justify-between border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight flex-1">Chọn ngôn ngữ</h2>
+<div class="flex items-center justify-end">
+<p class="text-primary text-base font-semibold leading-normal cursor-pointer active:opacity-70">Xong</p>
+</div>
+</div>
+<!-- Language List -->
+<div class="flex flex-col gap-4 p-6">
+<!-- Vietnamese Option -->
+<label class="flex items-center gap-4 rounded-xl border-2 border-primary bg-primary/5 p-4 cursor-pointer">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-100">
+<img alt="Vietnam Flag" class="h-full w-full object-cover" data-alt="The national flag of Vietnam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFSDWpmeK0y2jSSWz2g19_v78EUIDzPXTkn3YJvvt-v6nUGPcS9_YVymyKopatpuPEn9xv66wQlQTEodBF-Lz6Otd02X-jQ8L5lTWrIhDhpzIt7JRCjhaFwia841DN-0mpqADUmk-5Lec6VPhVldokdY_ySnpGjneg1ungd6XckNhL6c4OFFhmmRO7qzr2F9GjLZcXhyU4FP91e2XSik_UOS_zXtO-X1nsKKBs7T9eaBU6j5d53dmEIyVrO0H93UyYo2-Y_0yO-xc"/>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-white text-base font-semibold">Tiếng Việt</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Vietnamese</p>
+</div>
+<input checked="" class="radio-custom h-6 w-6 border-2 border-slate-300 text-primary focus:ring-primary focus:ring-offset-0 rounded-full cursor-pointer" name="language" type="radio"/>
+</label>
+<!-- English Option -->
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-100">
+<img alt="US Flag" class="h-full w-full object-cover" data-alt="The national flag of United States" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjMWlWu7B4L4ZXvULS5gkB_DVV5H3I6PvC_t08WBSEUpElww4GsTcuG-eLzwGw5I5dxVsGHfNPypgg18zVhppvEt6m9X4ukbmHzQVXb2wsU2C5_ZuCknx5jiP-P-9u2WkbTDhq3rrlzKR3Y-YX3S3y6MHZi6IqcveDA71WMyBGiDxO3zxuTF2ivIvZeTmYkVZlgvdsYJNr_4CV4sAIvGluBk93xKafBZt0y1muDi8UT9WqykShnHkb7Mxyyhu3rx5BQvS3ddAFgNA"/>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-white text-base font-semibold">English</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Tiếng Anh</p>
+</div>
+<input class="radio-custom h-6 w-6 border-2 border-slate-300 text-primary focus:ring-primary focus:ring-offset-0 rounded-full cursor-pointer" name="language" type="radio"/>
+</label>
+<!-- Additional Language (Example: Chinese) -->
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full border border-slate-100">
+<img alt="China Flag" class="h-full w-full object-cover" data-alt="The national flag of China" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwB8JB-h7267_M9zzEZIzr0E8WvDJvFz62Tps4D4k5Z-ksFqRE5nC9oZtDirUSo-msmU7uDTJePeT1VBeWGeFanwVGYnu8Tdp9NtZseoLMgPG4RHNY3zEfZoRjXxCqqXFmY9GuwxKKCxQlCtIepcyGkZHVoZwrYnxwenYr8GytpVuhqwUue8D09NRAskxfvTK5NforyfpkOWo9vPr27UZ-3C8b5jEkpbl6_IPMsActbtajeK-l3FqljtrhwqCiXWZFtgtl72IVSnM"/>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-white text-base font-semibold">中文</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Tiếng Trung</p>
+</div>
+<input class="radio-custom h-6 w-6 border-2 border-slate-300 text-primary focus:ring-primary focus:ring-offset-0 rounded-full cursor-pointer" name="language" type="radio"/>
+</label>
+</div>
+<!-- Apply Button -->
+<div class="px-6 pb-10 pt-2">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 bg-primary text-white text-lg font-bold shadow-lg shadow-primary/30 active:scale-[0.98] transition-transform">
+<span>Áp dụng</span>
+</button>
+</div>
+<!-- Safe Area Bottom Bar (iOS style) -->
+<div class="h-8 flex justify-center items-end pb-2">
+<div class="w-32 h-1 bg-slate-900 dark:bg-white/20 rounded-full"></div>
+</div>
+</div>
+</div>
+</body></html>

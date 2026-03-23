@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Chi tiết yêu cầu báo giá</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-32">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-10 flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Chi tiết yêu cầu</h2>
+</div>
+<!-- Customer Profile Header -->
+<div class="p-4 bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider mb-3">Khách hàng</h3>
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14" data-alt="Customer profile picture avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuwYvHG2YPuuTq4eM21QJuaTRFUbp2UBUMKLKxXGR-6v1L7SM7-LtwQ9JN4DoApPrEgoXcljGUQBL_u-NtRe3A3LlXr-KpvUDXkXez6a1cEzX8jdDqD2S4OsMNHqPe_29aj0WTNsTgJi-BHsTvRpZEq0-fzuasVdqVLFNR8yy_WqQOiIXtgSr-EB6iiPeCFIfKUtaOM1cct5F7oLN7U34-2YYsgPy2fmIm7_wXJhrMbVCk0giAs8HO7bCbGhQX93MzJ6dw1g85zOA");'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Lê Minh Tuấn</p>
+<p class="text-primary text-sm font-medium leading-normal">Sửa chữa máy giặt</p>
+</div>
+<div class="shrink-0 text-right">
+<p class="text-slate-500 dark:text-slate-400 text-xs">Yêu cầu lúc</p>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-medium">09:45, 24/05</p>
+</div>
+</div>
+</div>
+<!-- Problem Description -->
+<div class="p-4 bg-white dark:bg-slate-900 mt-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight mb-2">Mô tả vấn đề</h3>
+<p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-relaxed">
+                Máy giặt Electrolux đời 2021 của tôi không xả được nước sau khi giặt xong. Màn hình báo lỗi E20. Cần thợ kiểm tra và thay thế linh kiện nếu cần. Cần sửa gấp trong chiều nay.
+            </p>
+</div>
+<!-- Photo Gallery -->
+<div class="p-4 bg-white dark:bg-slate-900 mt-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight mb-3">Hình ảnh hiện trạng</h3>
+<div class="grid grid-cols-3 gap-2">
+<div class="aspect-square rounded-lg bg-cover bg-center bg-slate-200 dark:bg-slate-800" data-alt="Close up of washing machine display error" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4OgiIG0jAwWIVvnR2itgenOjBTblzK0InitLrGgLwhhZ16tdn9lRmgI9oMQPUYeFQtvMc6YTwzaC49v6sWEeSyrsK3RTfXWU7pdzN9ZCjDbDxVfKDr7I6-zOIfsSq9BU_MybIAeAay5PZQGktweydAnw2ERksoQ2Smm317rt5desIK06zDsBF_BNYrh9KxFNeCDeTLj5sFjrhRD9Ipy7UI7tA4b3KDgqP4JQTkaZ8KvtWRtqHcIQt8rpqzASv00uLDvHmgwIJF4s");'></div>
+<div class="aspect-square rounded-lg bg-cover bg-center bg-slate-200 dark:bg-slate-800" data-alt="Washing machine in a laundry room" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDgBx-rwaAvxp2kDkQntMsuGoI8h9T5Z0QFx19EoAXimHlVsG-KdI0FmEiIaomOsrpliC_A8aUMdCbJojDpDGBiNgbjXFMAsYWQu0_MT_6J0Gv6wIL-w-6Q9MfsyyL3Yr9kwRe8JfH0Cdpoyvb1zhXV_7R5X1Kki2p4Gs1pZBFXHpbXPyMdqk4-_fkSkUisYUIseUCMTPC_Lkykb9C6HiNU6JgBC6Jk9tft3RWAdKl0fR26UVCodyS3BvV1Wd8Ro605M_Oj3whspM");'></div>
+<div class="relative aspect-square rounded-lg bg-cover bg-center bg-slate-200 dark:bg-slate-800" data-alt="Back of washing machine tubes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDOb6Hvu54ySJ-cOQLOcV-W3iI34ACf2l0QH_8tnjfVkOE0PvuBjFUvIlNojVnGBBbII0QR43UjyMxipmBmpL16JgTorTjFKDI2LURWB8pwcNPvotDnoCmq6LpC6bi-ONkyZUe_Qy6GiAEFjcOPIxhYhPQIgG4YshXjMz6kJOgdudrWArFOKU76zYtjGvEwfl4OTxXPWj0KQ3R8tjJQlAab5X3QH6ZvWhpCtzExmx3_F3HZqCNexfnnAZMvMXAuKZKbBMgs0jrlWo");'>
+<div class="absolute inset-0 bg-black/40 rounded-lg flex items-center justify-center">
+<span class="text-white font-bold text-lg">+2</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Preferred Time & Location -->
+<div class="p-4 bg-white dark:bg-slate-900 mt-2">
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="p-2 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">Thời gian mong muốn</h4>
+<p class="text-slate-600 dark:text-slate-400">Hôm nay, 14:00 - 17:00</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="p-2 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold">Địa chỉ khách hàng</h4>
+<p class="text-slate-600 dark:text-slate-400">123 Đường Nguyễn Huệ, Quận 1, TP. HCM</p>
+</div>
+</div>
+</div>
+<!-- Map Snippet -->
+<div class="mt-4 rounded-xl overflow-hidden h-32 w-full bg-slate-200 dark:bg-slate-800 relative">
+<div class="w-full h-full bg-cover bg-center" data-alt="Map showing customer location in Ho Chi Minh City" data-location="Ho Chi Minh City" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBjfGCewnOqKHgmTSOZ5Ef9H_X-sW5sjOhq3KJcC8aetRYTZLmWPUeZf9h2a6FHHleszI-PuMvsekW-Pqk61Cf7pT434AmCuUebpwsPJ9nURYwivonMeOwdiYyqcpoLQC5zhZZO6QxZ1zuwxqGHvdYv475i3O-rV14Emp3xgR_-x8joB4OfOzkQ4fEyiPfo9zbOueXfC9t7EO46mJXIlVOo9TFyM6JFJ_p7SXcWQ7ErDXUdQisUyh4Ty4D9yQqF2ohPQ7bjs0a2-TM");'></div>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1">location_on</span>
+</div>
+</div>
+</div>
+<!-- Send Quote Form -->
+<div class="p-4 bg-white dark:bg-slate-900 mt-2 mb-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight mb-4">Gửi báo giá của bạn</h3>
+<div class="flex flex-col gap-4">
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Giá dự kiến (VNĐ)</label>
+<div class="relative">
+<input class="w-full rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white focus:ring-primary focus:border-primary pl-4 pr-12 py-3" placeholder="Ví dụ: 200,000" type="text"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 font-medium">VNĐ</span>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1">Lời nhắn (Tùy chọn)</label>
+<textarea class="w-full rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-white focus:ring-primary focus:border-primary px-4 py-3" placeholder="Chào anh, em có thể qua lúc 15h. Giá dự kiến bao gồm công khám..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Fixed Bottom Actions -->
+<div class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 p-4 flex gap-3">
+<button class="flex-1 py-4 px-6 bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold rounded-xl transition-colors">
+                Từ chối
+            </button>
+<button class="flex-[2] py-4 px-6 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/30 transition-transform active:scale-95">
+                Gửi báo giá ngay
+            </button>
+</div>
+</div>
+</body></html>

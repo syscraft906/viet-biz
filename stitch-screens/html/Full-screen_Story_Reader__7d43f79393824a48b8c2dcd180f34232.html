@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2460d",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#221410",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Phở Thìn Story</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display antialiased overflow-hidden">
+<!-- Main Immersive Container -->
+<div class="relative flex h-screen w-full flex-col bg-background-dark overflow-hidden">
+<!-- Background Image (Immersive Vertical) -->
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="Traditional Vietnamese shop owner preparing hot pho broth" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBglWoNMzKPGCFHmWunu9rrORQdcFlmpDUFkpSjeS9nZDKcGgBj0MAngPaZ6mNBkm7V_pPuigjZZudwSl434xqs24KvE8mWS1v7Z9YirKcfgUwsPpi6UMwlK4r3pAMpeAI7aF7sZ-tn911TZgUXJ_o40SbbxPdIDiAY6FkioFY9kBWYecV16rOZi1XBBBrv3ZKiDIwi0ABe0RvAa0VR4GO5ZCD1UqQenbD0QZtS9L3kGXcyOMPcZEZJCnxcl8nRyfh7M3Q8hVR6o4");'>
+<!-- Dark overlay for legibility -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/80"></div>
+</div>
+<!-- Top Navigation & Progress -->
+<div class="relative z-10 p-4 pt-12">
+<!-- Progress Bar Segments -->
+<div class="flex gap-1 mb-4">
+<div class="h-1 flex-1 rounded-full bg-white/30 overflow-hidden">
+<div class="h-full bg-white w-full"></div>
+</div>
+<div class="h-1 flex-1 rounded-full bg-white/30 overflow-hidden">
+<div class="h-full bg-white w-2/3"></div>
+</div>
+<div class="h-1 flex-1 rounded-full bg-white/30"></div>
+</div>
+<!-- Business Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full border-2 border-primary p-0.5">
+<div class="size-full rounded-full bg-cover bg-center" data-alt="Phở Thìn restaurant logo profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBziaoccXFgSFr70eAJrJN06xQAiT26fun9YYU2MuONLAp9k9VWTGZSlBi-BDxIyCYXw_gCreDdxqpdk16uzY40AfSanM38d-4lD3BjmgG6FxpA0GhZ_Y9jgRDdWDtjy1kLUCDeUv_53xn5xxdbNVrZSFwdPNM1O9KCEWIOgUr0j9BMCbDTSNF0jx__5fcImqRUzzepu0H-GVAh_7ZuvVRKQfMKe6S31ZPopy5P49qLjdZka4xNN1y_UKXgUyGOV51VFYOElsMM7KM");'></div>
+</div>
+<div>
+<h2 class="text-slate-100 text-base font-bold leading-none">Phở Thìn</h2>
+<span class="text-slate-300 text-xs">Lò Đúc, Hà Nội</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white text-sm font-bold px-4 py-1.5 rounded-full">
+                        Theo dõi
+                    </button>
+<button class="text-white">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Spacer to push content down -->
+<div class="flex-grow"></div>
+<!-- Right Side Interaction Icons -->
+<div class="relative z-10 flex flex-col items-end gap-6 px-4 mb-8">
+<div class="flex flex-col items-center gap-1">
+<button class="size-12 rounded-full bg-black/20 backdrop-blur-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</button>
+<p class="text-white text-xs font-bold">1.2k</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<button class="size-12 rounded-full bg-black/20 backdrop-blur-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-3xl">chat_bubble</span>
+</button>
+<p class="text-white text-xs font-bold">85</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<button class="size-12 rounded-full bg-black/20 backdrop-blur-md flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-3xl">share</span>
+</button>
+<p class="text-white text-xs font-bold">Chia sẻ</p>
+</div>
+</div>
+<!-- Bottom Story Content -->
+<div class="relative z-10 px-4 pb-8">
+<h3 class="text-white text-2xl font-bold leading-tight mb-6 max-w-[85%]">
+                Hành trình 30 năm gìn giữ hương vị Hà Thành...
+            </h3>
+<!-- Swipe Up / View Business Button -->
+<button class="w-full bg-white/10 backdrop-blur-xl border border-white/20 rounded-xl py-4 flex flex-col items-center justify-center gap-1 group">
+<span class="material-symbols-outlined text-white animate-bounce">keyboard_double_arrow_up</span>
+<span class="text-white font-bold text-sm tracking-wide uppercase">Xem cửa hàng</span>
+</button>
+</div>
+<!-- Safe Area Inset Bottom -->
+<div class="h-8 bg-black/20"></div>
+</div>
+</body></html>

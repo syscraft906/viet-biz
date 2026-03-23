@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Chi tiết bộ sưu tập</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Header Navigation -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between px-4 h-14">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold truncate px-2">Quán Phở yêu thích</h1>
+<button class="text-primary font-bold text-sm px-2 py-1 hover:bg-primary/10 rounded-lg transition-colors">
+                Sửa
+            </button>
+</div>
+</div>
+<main class="max-w-md mx-auto pb-24">
+<!-- Collection Info Section -->
+<div class="p-4 @container">
+<div class="flex flex-col gap-4">
+<div class="flex gap-4 items-center">
+<div class="bg-primary/10 rounded-xl overflow-hidden size-24 shrink-0 flex items-center justify-center">
+<img alt="Traditional Vietnamese noodle soup bowl" class="size-full object-cover" data-alt="Close up of a hot bowl of traditional beef pho" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuFmB7JiUX-u2UzWvDrpkQfHkI-w-ygRaZ4LGidaTHXAD6uSb2XQGIiftwI1O8iFkVkDcssAtsDhx7iH3DSDvSwM8dI8CDPYrYAv-qkzWnN-nuiiY2ApV0d-XUWP0jIA8ToQBo5TQ8yQBS1XjYrlLqcwlShVySVSyqCU4YxI-BWX4OfjDOD_Ve3d9gl93Xpa9aeahsFZGj7PvjgJTi2I6aG8Y5XwDbzvHIYp9OzxBaNpIRWd5D3HMO-Ce4nwDvHN9-MMQVSdmwJ9s"/>
+</div>
+<div class="flex flex-col">
+<h2 class="text-2xl font-bold leading-tight">Quán Phở yêu thích</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm">12 địa điểm đã lưu • Cập nhật hôm nay</p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary text-white rounded-lg h-11 font-bold text-sm">
+<span class="material-symbols-outlined text-xl">share</span>
+                        Chia sẻ bộ sưu tập
+                    </button>
+</div>
+</div>
+</div>
+<div class="h-2 bg-slate-200/50 dark:bg-slate-800/50"></div>
+<!-- Saved Business List -->
+<div class="flex flex-col divide-y divide-slate-200 dark:divide-slate-800">
+<!-- Item 1 -->
+<div class="p-4 flex flex-col gap-3">
+<div class="flex gap-4">
+<div class="size-20 rounded-lg overflow-hidden shrink-0 bg-slate-200">
+<img alt="Restaurant interior" class="size-full object-cover" data-alt="Cozy interior of a local Vietnamese restaurant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-GYxzNpcmaeHL1TsDzEFW2fLZGKMYv9_DGXJw--EYOPM9_T75WulvVC5D-csAHoK-6PluNvd_tD-4owd3HDK_-cUd8NpFhmb7Ba3ritfTVPOjuqqlEiYwhoNkFNcWm4VD1BFbka98TbOnNQRDZO8Xn5owaKS4fx777yhTz2UGVXk8LBx315Z3pa9VE5EASgOj9ic2o4y4TWFoirdcUcw-fL8imv89d4Bhd6QiWKt2p9h3TZmERBz7vhw7x3txW-bzHg4X_RnJkKI"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h3 class="font-bold text-base truncate">Phở Thìn Bờ Hồ</h3>
+<span class="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Đang mở</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 truncate">61 Đinh Tiên Hoàng, Hoàn Kiếm, Hà Nội</p>
+<div class="flex items-center gap-1 mt-1 text-sm">
+<span class="text-orange-500 font-bold">4.8</span>
+<span class="material-symbols-outlined text-orange-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="text-slate-400 text-xs">• 1.2km</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs">
+<span class="material-symbols-outlined text-lg">call</span>
+                        Gọi điện
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs">
+<span class="material-symbols-outlined text-lg">near_me</span>
+                        Chỉ đường
+                    </button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="p-4 flex flex-col gap-3">
+<div class="flex gap-4">
+<div class="size-20 rounded-lg overflow-hidden shrink-0 bg-slate-200">
+<img alt="Street food stall" class="size-full object-cover" data-alt="Traditional street food stall in Hanoi at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBAGTYJtBrWMRPxVZaCcyaB4GDz8iIF7eBRaDJooH2Q7dAuvC6A7gY-ujHsX2zenFkPWQAEfydTWsI7Y58ETM1C3LQnGZY_LFb7ynQTbN4oYdLvnRHUwcYBoyqLfRW72jGgCHh8tXpV5fSh3Oj0OVBJDPyQIzljulAbSZOv8l1fil7fZlSkubN916x7btdoWfppaBk8ea8ipNNSrFx7vO6C8JZHlETNw0oi5yAv96B_vyCL86ywmc28CP7PnCgKkqJSFsNRwEg2_o"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h3 class="font-bold text-base truncate">Phở 10 Lý Quốc Sư</h3>
+<span class="bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Đóng cửa</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 truncate">10 Lý Quốc Sư, Hoàn Kiếm, Hà Nội</p>
+<div class="flex items-center gap-1 mt-1 text-sm">
+<span class="text-orange-500 font-bold">4.6</span>
+<span class="material-symbols-outlined text-orange-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="text-slate-400 text-xs">• 0.8km</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs opacity-50">
+<span class="material-symbols-outlined text-lg">call</span>
+                        Gọi điện
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs">
+<span class="material-symbols-outlined text-lg">near_me</span>
+                        Chỉ đường
+                    </button>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="p-4 flex flex-col gap-3">
+<div class="flex gap-4">
+<div class="size-20 rounded-lg overflow-hidden shrink-0 bg-slate-200">
+<img alt="Bowl of noodles" class="size-full object-cover" data-alt="Close up of sliced rare beef on top of pho noodles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFdjAJawboGhOlMiv_7kdOdK09oiF2xRTFYg0bwiT2OgHbWXx-DQe4CFAHx2TTVX08E3ciaORVO3iNAlRdDTw9pDC6x-BjPFVLuASogL-6cNGTD1YTynxstw9RyrVtYib-EHEdCAsE6Ua22w3brE28t4GqtPFRM2BqtSWTIw8plcsGINxeF9MyMJyaB6vBlA7qyVlRP0yX3ZLcXCRHecBTIckmkflRyC_q3OiIMZ3f-vi-i-MLAv1m_x9a68xkbXCKy2O-8eFx5bs"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<h3 class="font-bold text-base truncate">Phở Bát Đàn</h3>
+<span class="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Đang mở</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 truncate">49 Bát Đàn, Cửa Đông, Hoàn Kiếm, Hà Nội</p>
+<div class="flex items-center gap-1 mt-1 text-sm">
+<span class="text-orange-500 font-bold">4.7</span>
+<span class="material-symbols-outlined text-orange-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="text-slate-400 text-xs">• 1.5km</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs">
+<span class="material-symbols-outlined text-lg">call</span>
+                        Gọi điện
+                    </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary/10 text-primary rounded-lg h-9 font-bold text-xs">
+<span class="material-symbols-outlined text-lg">near_me</span>
+                        Chỉ đường
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 pb-safe">
+<div class="flex h-16">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-medium leading-none">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">favorite</span>
+<p class="text-[10px] font-medium leading-none">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400 relative" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-6 size-2 bg-red-500 rounded-full border-2 border-background-light dark:border-background-dark"></span>
+<p class="text-[10px] font-medium leading-none">Thông báo</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500 dark:text-slate-400" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<p class="text-[10px] font-medium leading-none">Cá nhân</p>
+</a>
+</div>
+</div>
+</body></html>

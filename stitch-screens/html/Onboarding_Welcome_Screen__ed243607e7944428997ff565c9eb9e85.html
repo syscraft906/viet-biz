@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<title>VietBiz Onboarding</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Top App Bar Area -->
+<div class="flex items-center p-4 justify-between bg-transparent z-10">
+<div class="w-10"></div> <!-- Spacer for symmetry -->
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">VietBiz</h2>
+<button class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors">Bỏ qua</button>
+</div>
+<!-- Hero Section -->
+<div class="flex-1 flex flex-col items-center justify-center @container">
+<div class="w-full max-w-md px-6">
+<div class="aspect-square w-full rounded-xl overflow-hidden shadow-xl bg-slate-200 dark:bg-slate-800 relative group">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Vibrant Vietnamese street with small local shops and signs" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKkH9OERITXBXmuH4sHUaeF2mVrdgkYXQyj3MBY4pin65pBgoYkqBlSYLVCzJROmufySoduTKmL1F0byGgeoSCC1kiFtFRq2U20lQ8kVwYGYaKNfCtYtNxootRzTcydS03Pw4julpz8JLFisqptuOzFfVUm9xH1WXXEEqBzdDdBzTUMEKq3dbsILV6VxZ_-lEudcI7u2fIkEi55gBzASfYKHRFQ5ZwKzxFpc0-iQ-3pGPM74WddxNSHU0rOIKkVJqgXiecsED0dso");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="mt-10 px-8 text-center">
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-bold leading-tight pb-3">
+                    Chào mừng đến với VietBiz
+                </h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed">
+                    Tìm kiếm mọi cửa hàng địa phương xung quanh bạn chỉ với vài thao tác đơn giản.
+                </p>
+</div>
+</div>
+<!-- Footer / Navigation -->
+<div class="px-6 pb-12 pt-6">
+<!-- Progress Indicator -->
+<div class="flex w-full flex-row items-center justify-center gap-2 mb-8">
+<div class="h-2 w-6 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+<div class="h-2 w-2 rounded-full bg-primary/20"></div>
+</div>
+<!-- Action Button -->
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all">
+                    Tiếp theo
+                    <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- iOS Indicator Style -->
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1 bg-slate-300 dark:bg-slate-700 rounded-full"></div>
+</div>
+</div>
+</body></html>

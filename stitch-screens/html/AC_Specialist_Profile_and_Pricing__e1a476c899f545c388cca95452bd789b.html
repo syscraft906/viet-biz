@@ -1,0 +1,195 @@
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col max-w-[480px] mx-auto bg-white dark:bg-slate-900 shadow-xl overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="sticky top-0 z-10 flex items-center bg-white/80 dark:bg-slate-900/80 backdrop-blur-md p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Chi tiết thợ</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-transparent text-slate-900 dark:text-slate-100 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<!-- Hero Profile Section -->
+<div class="flex flex-col p-4 gap-6">
+<div class="flex flex-col @container items-center text-center sm:text-left sm:items-start sm:flex-row gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24 border-4 border-primary/10" data-alt="Professional portrait of a male AC technician smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiqDrnASZEQv4CXrzLNpFHEoEw7B1wSNkSJnE69R1pbJToBMtO5eE6Ln7HAntlHm8t7LBIMv8giVyvZ1m1XLxVNJn_D7vckN4SlqCpZucjM1O4Sl1Lt3BaXJP-8EiC9pjpHvy2TLoQOl_TjadaKxkdLYi8GMZdeqs9NaOc7GWYz7lc4s6Jq_rMOUIrWR49sNhhbjJSQwHMDsV8K85zdB0F074_a9fZGMSN6XLAePvK4KUrnALFZ0GIVrRdE95CCdXW0XWNf-pztKA");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-green-500 border-2 border-white dark:border-slate-900 h-4 w-4 rounded-full"></div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-2 justify-center sm:justify-start">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight">Nguyễn Văn Nam</p>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Thợ Elite</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-base font-medium mt-1">Chuyên gia điện lạnh • 8 năm kinh nghiệm</p>
+<div class="flex items-center gap-1 mt-2 justify-center sm:justify-start text-amber-500">
+<span class="material-symbols-outlined !text-lg">star</span>
+<span class="text-slate-900 dark:text-slate-100 font-bold text-sm">4.9</span>
+<span class="text-slate-400 dark:text-slate-500 font-normal text-sm">(128 đánh giá)</span>
+</div>
+</div>
+</div>
+<div class="flex gap-2 w-full">
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-12 px-4 bg-primary text-white text-sm font-bold leading-normal transition-all active:scale-95 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined mr-2">chat_bubble</span>
+<span class="truncate">Nhắn tin</span>
+</button>
+<button class="flex-1 flex cursor-pointer items-center justify-center rounded-xl h-12 px-4 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined mr-2">call</span>
+<span class="truncate">Gọi ngay</span>
+</button>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="flex flex-wrap gap-3 p-4 pt-0">
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Hoàn thành</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">1,200+</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Tỉ lệ hủy</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">0.5%</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-1 rounded-xl p-4 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Phản hồi</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold">~5 phút</p>
+</div>
+</div>
+<!-- Pricing Section -->
+<div class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Bảng giá dịch vụ</h2>
+<span class="text-primary text-sm font-semibold">Xem tất cả</span>
+</div>
+<div class="space-y-3">
+<!-- Service Item 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">ac_unit</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Vệ sinh máy lạnh</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Máy treo tường 1HP - 2.5HP</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">150k</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-wide">Mỗi bộ</p>
+</div>
+</div>
+<!-- Service Item 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">gas_meter</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Nạp gas R32/R410A</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Bổ sung gas định kỳ</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">từ 200k</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-wide">Ưu đãi</p>
+</div>
+</div>
+<!-- Service Item 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">build</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Sửa máy không lạnh</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Kiểm tra &amp; báo giá tại chỗ</p>
+</div>
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Kiểm tra</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-wide">Tận nơi</p>
+</div>
+</div>
+<!-- Service Item 4 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-12">
+<span class="material-symbols-outlined">grid_view</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold">Máy âm trần/Áp trần</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Vệ sinh &amp; bảo trì chuyên sâu</p>
+</div>
+<div class="text-right">
+<p class="text-primary text-base font-bold">từ 450k</p>
+<p class="text-[10px] text-slate-400 uppercase font-bold tracking-wide">Mỗi bộ</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Service Area -->
+<div class="px-4 py-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight mb-4">Khu vực phục vụ</h2>
+<div class="relative overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800 h-48 w-full group">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Map of Ho Chi Minh City districts for service coverage" data-location="Ho Chi Minh City" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCxYa_9ulbMh8JCRNSZUkcWih5blZOQnnNwYjnwdveLzvkUHbSYLdQXHKXYTyAK3KvxnOO7W4qV0ml6crtONpKnB11IZZWYHEGuQeFwEwzvmRz4tmxEaBWUa5S92ExYdpUOIk1lbtjszuXrL1kT35KsCGooTpGTPWcj0Zi4Mc1hc45uMKeam02cSWJfNNjaPGY6fMSJ9Q8xH8xjBxoegT8yxAEp5JnkCUJ-lzAATsLGF_yJk0FsPa0BGy1_Z24Xoa_zy6aLSDpbDQw");'>
+</div>
+<div class="absolute inset-0 bg-slate-900/10 group-hover:bg-slate-900/0 transition-all"></div>
+<div class="absolute bottom-3 left-3 bg-white/95 dark:bg-slate-900/95 backdrop-blur-sm p-3 rounded-xl shadow-lg border border-slate-100 dark:border-slate-700">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Đang phủ sóng</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">Quận 1, Quận 3, Quận 7, TP. Thủ Đức</p>
+</div>
+</div>
+</div>
+<!-- Spacer for FAB -->
+<div class="h-32"></div>
+<!-- Bottom Action Button -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 max-w-[480px] mx-auto z-20">
+<button class="w-full flex cursor-pointer items-center justify-center rounded-2xl h-14 bg-primary text-white text-base font-bold leading-normal transition-all active:scale-95 shadow-xl shadow-primary/30">
+<span class="material-symbols-outlined mr-2">event_available</span>
+                Lên lịch hẹn ngay
+            </button>
+</div>
+</div>
+
+```</body></html>

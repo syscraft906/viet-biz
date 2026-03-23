@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Top Decorative Section -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-center items-center overflow-hidden bg-primary/10 @[480px]:rounded-lg min-h-[260px] relative" data-alt="Abstract vibrant gradient representing Vietnamese tech growth" style="background-image: linear-gradient(135deg, #137fec 0%, #3b82f6 100%);">
+<!-- Logo / Icon Placeholder -->
+<div class="bg-white p-4 rounded-2xl shadow-xl mb-4">
+<span class="material-symbols-outlined text-primary text-6xl">storefront</span>
+</div>
+<div class="absolute bottom-0 w-full h-16 bg-gradient-to-t from-background-light to-transparent"></div>
+</div>
+</div>
+</div>
+<!-- Content Section -->
+<div class="flex-1 flex flex-col px-6 -mt-8 relative z-10">
+<div class="text-center mb-8">
+<h1 class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight mb-2">VietBiz</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal">Kết nối với hàng nghìn doanh nghiệp địa phương tại Việt Nam</p>
+</div>
+<!-- Login Buttons Container -->
+<div class="flex flex-col gap-3 w-full max-w-md mx-auto">
+<!-- Primary Option: Zalo -->
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-3 rounded-xl h-14 px-5 bg-primary text-white text-lg font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="truncate">Tiếp tục với Zalo</span>
+</button>
+<!-- Secondary Option: Google -->
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-3 rounded-xl h-14 px-5 bg-white border border-slate-200 text-slate-700 text-base font-semibold hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined">google</span>
+<span class="truncate">Tiếp tục với Google</span>
+</button>
+<!-- Tertiary Option: Phone -->
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-3 rounded-xl h-14 px-5 bg-slate-200/50 text-slate-700 text-base font-semibold hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined">phone_iphone</span>
+<span class="truncate">Sử dụng Số điện thoại</span>
+</button>
+</div>
+<!-- Signup Link -->
+<div class="mt-8 text-center">
+<p class="text-slate-600 dark:text-slate-400 text-sm">
+                Chưa có tài khoản? 
+                <a class="text-primary font-bold hover:underline ml-1" href="#">Đăng ký ngay</a>
+</p>
+</div>
+</div>
+<!-- Bottom Illustration Decoration -->
+<div class="relative w-full h-32 opacity-20 pointer-events-none">
+<div class="absolute bottom-0 w-full flex justify-around items-end px-4">
+<!-- Simplified Silhouettes of Vietnamese Shop Fronts -->
+<div class="w-16 h-20 bg-primary rounded-t-lg"></div>
+<div class="w-20 h-24 bg-primary rounded-t-lg"></div>
+<div class="w-14 h-16 bg-primary rounded-t-lg"></div>
+<div class="w-24 h-28 bg-primary rounded-t-lg"></div>
+<div class="w-18 h-22 bg-primary rounded-t-lg"></div>
+</div>
+<div class="absolute inset-0" data-alt="Stylized silhouette of a Vietnamese street market" style="background: linear-gradient(transparent, rgba(19, 127, 236, 0.05));"></div>
+</div>
+</div>
+</body></html>

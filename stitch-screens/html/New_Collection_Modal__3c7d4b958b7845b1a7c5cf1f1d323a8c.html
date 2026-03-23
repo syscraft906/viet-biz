@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Tạo bộ sưu tập mới</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark antialiased">
+<!-- Background Screen Simulation (Dimmed context) -->
+<div class="relative min-h-screen w-full overflow-hidden bg-slate-200 dark:bg-slate-900">
+<!-- Content behind the modal -->
+<div class="p-4 space-y-6 blur-[2px] opacity-60">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+<h1 class="text-lg font-bold text-slate-900 dark:text-slate-100">Danh sách của tôi</h1>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">more_vert</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-white dark:bg-slate-800 rounded-xl shadow-sm"></div>
+<div class="aspect-square bg-white dark:bg-slate-800 rounded-xl shadow-sm"></div>
+<div class="aspect-square bg-white dark:bg-slate-800 rounded-xl shadow-sm"></div>
+<div class="aspect-square bg-white dark:bg-slate-800 rounded-xl shadow-sm"></div>
+</div>
+</div>
+<!-- Dimmed Overlay -->
+<div class="absolute inset-0 bg-slate-900/40 backdrop-blur-[1px] transition-opacity"></div>
+<!-- Bottom Sheet Modal -->
+<div class="absolute inset-x-0 bottom-0 flex flex-col justify-end">
+<div class="relative w-full max-w-md mx-auto bg-background-light dark:bg-background-dark rounded-t-xl shadow-2xl">
+<!-- BottomSheetHandle -->
+<div class="flex h-1.5 w-full items-center justify-center pt-3 pb-2">
+<div class="h-1.5 w-10 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<!-- Modal Content -->
+<div class="px-5 pt-4 pb-8">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl font-bold leading-tight text-center pb-6">
+                        Tạo bộ sưu tập mới
+                    </h3>
+<div class="space-y-6">
+<!-- Input Field -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-normal">
+                                Tên bộ sưu tập
+                            </label>
+<input class="w-full rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-2 focus:ring-primary/20 h-14 px-4 text-base placeholder:text-slate-400 dark:placeholder:text-slate-500" placeholder="Ví dụ: Quán cà phê chill" type="text"/>
+</div>
+<!-- Toggle Component -->
+<div class="flex items-center justify-between rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4">
+<div class="flex flex-col gap-0.5">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Chế độ riêng tư</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Chỉ mình bạn thấy bộ sưu tập này</p>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3 pt-2">
+<button class="flex w-full h-14 cursor-pointer items-center justify-center rounded-xl bg-primary text-white text-base font-bold leading-normal transition-opacity hover:opacity-90">
+<span>Lưu</span>
+</button>
+<button class="flex w-full h-14 cursor-pointer items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-base font-bold leading-normal transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<span>Hủy</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Safe Area Spacer for iOS -->
+<div class="h-6 bg-transparent"></div>
+</div>
+</div>
+</div>
+</body></html>

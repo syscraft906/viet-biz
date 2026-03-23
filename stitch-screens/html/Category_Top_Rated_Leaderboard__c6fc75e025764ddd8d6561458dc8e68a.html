@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                        "gold": "#FFD700",
+                        "silver": "#C0C0C0",
+                        "bronze": "#CD7F32",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Bảng xếp hạng Đánh giá cao nhất</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Header Navigation -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center p-4 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Đánh giá cao nhất</h2>
+<div class="flex size-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full p-2 text-primary">
+<span class="material-symbols-outlined fill-1">emoji_events</span>
+</button>
+</div>
+</div>
+</div>
+<main class="max-w-md mx-auto pb-24">
+<!-- Category & Toggle Section -->
+<div class="px-4 pt-6 pb-4">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+<h1 class="text-2xl font-bold tracking-tight">Hạng mục: <span class="text-primary">Phở</span></h1>
+</div>
+<div class="flex h-12 w-full items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-4 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm transition-all text-sm font-semibold">
+<span>Tháng này</span>
+<input checked="" class="hidden" name="filter" type="radio" value="month"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-full px-4 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm transition-all text-sm font-semibold">
+<span>Mọi thời đại</span>
+<input class="hidden" name="filter" type="radio" value="alltime"/>
+</label>
+</div>
+</div>
+<!-- Leaderboard List -->
+<div class="flex flex-col gap-3 px-4">
+<!-- Rank 1 - Gold Accent -->
+<div class="relative flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-gold/30 shadow-sm overflow-hidden">
+<div class="absolute -right-2 -top-2 opacity-10">
+<span class="material-symbols-outlined text-8xl text-gold">workspace_premium</span>
+</div>
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-2xl font-black text-gold">1</span>
+<span class="material-symbols-outlined text-gold fill-1">military_tech</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shadow-inner" data-alt="Bát phở bò truyền thống thơm ngon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-Y45XgZ-vb6mJOaC-2mYpMk8OzXYbxdjBWLplP2GC4MpMOhKO8mk8Rg2USHpuOnEly2uelVC8EVdPONT7bkZbabhvTc1V5J9SpP86sy5X090Rw_vg85eSL_E1YQPdWqLziJu4fVP_UrAIMQbjLdOgXJ7CdO-b8XjytBP9_EIiOCgTKoSwtzUT-AvmVZd4A_WDwfB_5-qUauNaP1-ZQvEgvfU1Q8ZiLAG0h8D2neoxSTENE5ZYWQCB7U5qOcRzQ8fgFOI-9Mco45E");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-base font-bold text-slate-900 dark:text-white">Phở Thìn Lò Đúc</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Top 1% Elite</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1 font-medium">⭐ 4.9 (2,840+ đánh giá)</p>
+</div>
+<button class="bg-primary text-white px-4 py-2 rounded-full text-xs font-bold hover:bg-primary/90 transition-colors">Ghé thăm</button>
+</div>
+<!-- Rank 2 - Silver Accent -->
+<div class="relative flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-silver/30 shadow-sm overflow-hidden">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-2xl font-black text-silver">2</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shadow-inner" data-alt="Tô phở gà lá chanh trang trí đẹp" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCfSNV2rBPDIymOmUhid3XuOjwWIOcgbGPN1QOA6q8JFCoOygSl24aS4GjZXFHPyMYus9kLPmfqR5NCrJJFfd6IMUygXtAWZnOcOgDJuZQ1GB-NR3o_QOKuMoOT_HEMcz0UaPF0PAp2fHiWPTeYRFF3qUF4eX_DBHvBywSA8LhxOClFsLEy3tJrz1TpDiAuSPpqTGJEZb0sWNpvq7JRUcR8QgZkuinhKmBHRLf-CpC1SBbTMHAIO_Im1Xtx5ma309KlbnOY1jQuBSg");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-base font-bold text-slate-900 dark:text-white">Phở Bát Đàn</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Top 5% Elite</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1 font-medium">⭐ 4.8 (1,920+ đánh giá)</p>
+</div>
+<button class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white px-4 py-2 rounded-full text-xs font-bold transition-colors">Ghé thăm</button>
+</div>
+<!-- Rank 3 - Bronze Accent -->
+<div class="relative flex items-center gap-4 bg-white dark:bg-slate-900 p-4 rounded-xl border-2 border-bronze/30 shadow-sm overflow-hidden">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-2xl font-black text-bronze">3</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-20 shadow-inner" data-alt="Phở cuốn và nước chấm đặc trưng" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZg6TGqxWCRQhJQtzjrLAtQhrP-K-RKWfCbo7SRvrtxPVwEphtUNp2TQihAw1fPdOMICj8qeDRRImELq5sj9JEfkoyk4G-Dj7viFlj76udhGxQ1Smc1oTLay0Q38dqKgSeRHafX4MCP1ZxA_j0r0H6m922VeIbGUd-DQ993UN_R5poulTTUA9Nh4OnsL9XRaec9-IC17VokchxCS5IdMUA5KklKtxzffXmf6wZvnP9d3BrmmH6mu4-Xw5f09iFL0ZCgKmpnxlCQMo");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-base font-bold text-slate-900 dark:text-white">Phở Lý Quốc Sư</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="bg-slate-100 dark:bg-slate-800 text-slate-500 text-[10px] px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Top 10%</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1 font-medium">⭐ 4.7 (3,100+ đánh giá)</p>
+</div>
+<button class="bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white px-4 py-2 rounded-full text-xs font-bold transition-colors">Ghé thăm</button>
+</div>
+<!-- Rank 4 to 10 - Standard -->
+<div class="flex items-center gap-4 bg-white/50 dark:bg-slate-900/50 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-xl font-bold text-slate-400">4</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="Phở bò sốt vang đặc sắc" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAObS6rgOpZLFm8PCqUmrpBOgNCooNpJf-44OGGL8R_kiijI9y8dbjukaTe62Y93BeoRaBFsvKSlyZspqd63D0elCetjOYaTApF4Jg1U_mVN1zlx1GX6beVq5BpfWIxTgxpy6BZE95G_PVtuTosK7TdOvM52FkNt9V2AJQW19m0PNgX4v6ajxxbN-syx4Lg2suXOEoZ4ZWaIMHvzLgLnWEhrWP8zRl8RdwNecS_ildDRIg1RFmDLYANDw_CMnioOQoTigvIMKZ_1bI");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-sm font-bold">Phở Sướng Cô Mười</p>
+<p class="text-slate-500 text-[10px] mt-1">⭐ 4.6 (850+ đánh giá)</p>
+</div>
+<button class="text-primary text-xs font-bold px-3 py-1.5 border border-primary/20 rounded-full">Ghé thăm</button>
+</div>
+<div class="flex items-center gap-4 bg-white/50 dark:bg-slate-900/50 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-xl font-bold text-slate-400">5</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="Tô phở nóng hổi nghi ngút khói" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABPZFGNnff1mZvGsCAN5pfWhAUcXqbsm8SrI6KqfMsZmwESw7NNI-z9teOPbYLaoa78NgLEje8Q-0b_8ZUz0ff03mLdjddhF7s6SAtqD7pHY85gtmnNdSzzKHkVgwDTPXKMdIGRqthjqwuuZflkB-UHAfp98DwBmZCKm9FCZY73vtz6BhwyDDRPypfyIRIe4e6X4mNOhpCURu3lKOdLFyJV0XFkXMPjUAQEkFJYijDtROYlLbVAFI0_Bu7myQ71wU_AKyWY73gVRU");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-sm font-bold">Phở Vui Hàng Giầy</p>
+<p class="text-slate-500 text-[10px] mt-1">⭐ 4.5 (1,200+ đánh giá)</p>
+</div>
+<button class="text-primary text-xs font-bold px-3 py-1.5 border border-primary/20 rounded-full">Ghé thăm</button>
+</div>
+<div class="flex items-center gap-4 bg-white/50 dark:bg-slate-900/50 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-xl font-bold text-slate-400">6</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="Món ăn Việt Nam đặc trưng" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBoSdGYr7HKtX0aCx6Ggsxn2mQN55BbaJrXHifQxqB5quj-pNtWpp8BAIcpgx35n6yE7M5XzTmHuuwM6dDpckS5-ZWa7WGtSMNu0AArU3spSJmjfxEVMyBNkMBGPxAVlmbFNywDq8cBbKjsTI0hsEMIHPOBAQE44aausNR0nXWdt4Njxe5li9F6Y9cc_2hqpbFRhUDgdoiF0ivmwCpZ3iSRSz1KsW9J_aivnZAfFioehdA44wF3XsdJP6YcJGRD9OSAeo3BFGO9Bbk");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-sm font-bold">Phở Khôi Hói</p>
+<p class="text-slate-500 text-[10px] mt-1">⭐ 4.5 (640+ đánh giá)</p>
+</div>
+<button class="text-primary text-xs font-bold px-3 py-1.5 border border-primary/20 rounded-full">Ghé thăm</button>
+</div>
+<div class="flex items-center gap-4 bg-white/50 dark:bg-slate-900/50 p-4 rounded-xl shadow-sm">
+<div class="flex flex-col items-center justify-center min-w-[40px]">
+<span class="text-xl font-bold text-slate-400">7</span>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-16" data-alt="Gia vị và phở Việt Nam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASxboNs87ixtuqDTRtcTX-IUSb6W0CLczpeNYBDFTG9xRnCCpNyhuQaSrBp4KwoFJ8_ZzO22Qcg6c2D_luWlux5H_bFrEtav4N2oTxNcN9JqHNStcOLd8mUdP62Y20oc3FZtIlR5hxDQyHRWH67GkRhDpUmqCccgkGpcDDGEwTyDPI2NVBcZKxgrftqcCKxKoYOer27kwX2hQMfen8ZN5gFBXTKG8qgdaCw_-Sski6Qubgno4__EdcOfah3ycftuyBfqSehRtVy4c");'></div>
+<div class="flex flex-1 flex-col">
+<p class="text-sm font-bold">Phở Biên Nguyễn Khuyến</p>
+<p class="text-slate-500 text-[10px] mt-1">⭐ 4.4 (980+ đánh giá)</p>
+</div>
+<button class="text-primary text-xs font-bold px-3 py-1.5 border border-primary/20 rounded-full">Ghé thăm</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-background-dark/90 backdrop-blur-lg px-4 pb-6 pt-2">
+<div class="flex gap-2 max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-medium leading-normal">Khám phá</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-normal">Yêu thích</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">military_tech</span>
+<p class="text-[10px] font-bold leading-normal">Bảng xếp hạng</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal">Cá nhân</p>
+</a>
+</div>
+</div>
+</body></html>

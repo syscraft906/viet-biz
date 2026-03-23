@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#198de6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111a21",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>Thêm doanh nghiệp - Bước 2</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col max-w-[430px] mx-auto bg-background-light dark:bg-background-dark shadow-2xl overflow-x-hidden">
+<!-- Header -->
+<div class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Thêm doanh nghiệp</h2>
+</div>
+<!-- Progress Bar -->
+<div class="flex flex-col gap-2 p-4 pt-0">
+<div class="flex justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Thông tin liên hệ &amp; Giờ mở cửa</p>
+<p class="text-primary text-xs font-bold bg-primary/10 px-2 py-0.5 rounded-full">Bước 2/3</p>
+</div>
+<div class="h-1.5 w-full rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 66%;"></div>
+</div>
+</div>
+</div>
+<main class="flex-1">
+<!-- Contact Section -->
+<section class="p-4 space-y-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">contact_phone</span>
+                    Thông tin liên hệ
+                </h3>
+<div class="space-y-4">
+<div class="flex flex-col gap-1.5">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-medium">Số điện thoại <span class="text-red-500">*</span></label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 material-symbols-outlined text-xl">call</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all placeholder:text-slate-400" placeholder="0123 456 789" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-medium">Website (Tùy chọn)</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 material-symbols-outlined text-xl">language</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all placeholder:text-slate-400" placeholder="https://www.vidu.vn" type="url"/>
+</div>
+</div>
+</div>
+</section>
+<div class="h-2 bg-slate-100 dark:bg-slate-900"></div>
+<!-- Hours Section -->
+<section class="p-4 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+                        Giờ mở cửa
+                    </h3>
+<button class="text-primary text-sm font-semibold">Mở cửa 24/7</button>
+</div>
+<div class="space-y-3">
+<!-- Day row template -->
+<div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-sm">
+<span class="w-20 font-medium text-slate-700 dark:text-slate-300">Thứ Hai</span>
+<div class="flex items-center gap-2">
+<input class="w-16 p-1 text-center text-sm border-none bg-slate-100 dark:bg-slate-700 rounded focus:ring-1 focus:ring-primary" type="text" value="08:00"/>
+<span class="text-slate-400">-</span>
+<input class="w-16 p-1 text-center text-sm border-none bg-slate-100 dark:bg-slate-700 rounded focus:ring-1 focus:ring-primary" type="text" value="22:00"/>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-sm">
+<span class="w-20 font-medium text-slate-700 dark:text-slate-300">Thứ Ba</span>
+<div class="flex items-center gap-2">
+<input class="w-16 p-1 text-center text-sm border-none bg-slate-100 dark:bg-slate-700 rounded focus:ring-1 focus:ring-primary" type="text" value="08:00"/>
+<span class="text-slate-400">-</span>
+<input class="w-16 p-1 text-center text-sm border-none bg-slate-100 dark:bg-slate-700 rounded focus:ring-1 focus:ring-primary" type="text" value="22:00"/>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800">
+<span class="w-20 font-medium text-slate-400 dark:text-slate-500">Chủ Nhật</span>
+<span class="flex-1 text-center text-sm text-slate-400 uppercase tracking-wider font-semibold">Đóng cửa</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-10 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<div class="h-2 bg-slate-100 dark:bg-slate-900"></div>
+<!-- Photos Section -->
+<section class="p-4 space-y-4 pb-28">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">add_a_photo</span>
+                    Hình ảnh doanh nghiệp
+                </h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Thêm ít nhất 1 ảnh về mặt tiền cửa hàng hoặc menu của bạn.</p>
+<div class="grid grid-cols-3 gap-3">
+<button class="aspect-square rounded-xl border-2 border-dashed border-slate-200 dark:border-slate-700 flex flex-col items-center justify-center gap-1 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-400">add</span>
+<span class="text-[10px] font-medium text-slate-500">Thêm ảnh</span>
+</button>
+<div class="aspect-square rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover" data-alt="Modern restaurant interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8R_PN_El5foX1UVy9r-swG4nSiL38AjsHL3vfm9fKJwNT6ovIrHDWwztxKERi_qluOsyDoVzIw0nVyND8i973cDnNRWVffmxRT2XhgT0M9hOB-VMAb7dXlKxcNjO6H5gy9RGi9BY7ZvqwzzUaWFkzorrTauIoKDnMQc9MCB0R5ff-XaMShY5g-mfQASm92Ltj2Xp1AN5YPe0jYEmOcOG2we9m4erCZm9_4qMKiep6cjxVTVq7LWdgIaykvA4MltMp5TuK_BTnzdA"/>
+<button class="absolute top-1 right-1 size-6 bg-black/50 backdrop-blur-sm rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover" data-alt="Delicious Vietnamese food presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADAI4Jtm2p34GB6r-CTQYFreSfXADRPPolHoRQuUyewAd3Uy5ZQXDV1hRCShREUE2kmF284Vs9cd9wpyo1dbmTg5bS3Te-nU_9o58W1FshxFyv6Dy4KsCMFZ4IpRiCMKt6Dm2uje3IIcCsFnUdoGrehyRRHeP-Ci4mAN0qqX0I9NnqqV_X8RYYDL8j1iUCQP8uh5eRIDkF6Kwgz0Nrjlo1PeA6-A8XTJbdMzKwC7I7gb008Fc6ClcdM7VsFm9E7y727y08oKvJbYc"/>
+<button class="absolute top-1 right-1 size-6 bg-black/50 backdrop-blur-sm rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Action Button -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[430px] p-4 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/25 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+                Tiếp theo
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

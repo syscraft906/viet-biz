@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Business Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .otp-input {
+            -webkit-appearance: none;
+            -moz-appearance: textfield;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container (Mobile Form Factor) -->
+<div class="relative flex min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Verify Business</h2>
+</div>
+<!-- Business Header -->
+<div class="flex p-6">
+<div class="flex w-full flex-col gap-4 items-start">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl min-h-20 w-20 shadow-sm border border-slate-200 dark:border-slate-700" data-alt="Traditional Vietnamese noodle soup bowl in a restaurant" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqCZO0Uu8QlvncipFehS2Yfs3y9fAeI5e5bA3WpiWKwOAuaO5hXWiR4N5zidIdAOPWZHXkqFQp8KUWD1HR0FcF8f_6Q9J0OragpvSEsdxFot_OQqupM5WFFE2jD4fi2M8H20KdkzRjZOv_X6TC_geXf9X6qxl2xvr-T5JZqHzNgOYk_IP0SdZOjvGtbXgsFlDeCd1IVajs7paCyrFPeBZGUgqBB_IHhzEYBTZgxHBVHPbnDxNv4G35WIj0QAXF7HTOe8WXN1kpNOM");'></div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight">Phở Gia Truyền</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal mt-1">49 Bát Đàn, Cửa Đông, Hoàn Kiếm, Hà Nội</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Verification Methods -->
+<div class="px-6 py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-md font-bold leading-tight tracking-tight mb-4">Choose verification method</h3>
+<div class="flex flex-col gap-3">
+<!-- SMS Option -->
+<label class="flex items-center gap-4 rounded-xl border-2 border-primary bg-primary/5 p-4 cursor-pointer">
+<input checked="" class="h-5 w-5 text-primary focus:ring-primary border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800" name="verify_method" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">sms</span>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">SMS to *******890</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 ml-7">We'll send a 6-digit code</p>
+</div>
+</label>
+<!-- Email Option -->
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 cursor-pointer">
+<input class="h-5 w-5 text-primary focus:ring-primary border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800" name="verify_method" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm">mail</span>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Email to b****@domain.com</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 ml-7">Verification link will be sent</p>
+</div>
+</label>
+<!-- Document Upload Option -->
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 cursor-pointer">
+<input class="h-5 w-5 text-primary focus:ring-primary border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800" name="verify_method" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400 text-sm">description</span>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Upload Business License</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5 ml-7">Review takes 1-2 business days</p>
+</div>
+</label>
+</div>
+</div>
+<!-- OTP Entry Section -->
+<div class="mt-8 px-6 text-center">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight mb-2">Enter 6-digit OTP code</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Sent to +84 *******890</p>
+<!-- OTP Input Fields -->
+<div class="flex justify-between gap-2 mb-8">
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+<input class="w-12 h-14 text-center text-xl font-bold border-2 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 rounded-lg focus:border-primary focus:ring-0 text-slate-900 dark:text-slate-100" maxlength="1" placeholder="•" type="text"/>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 transition-all">
+                Verify Now
+            </button>
+<p class="mt-4 text-slate-500 dark:text-slate-400 text-sm">
+                Didn't receive a code? <a class="text-primary font-semibold" href="#">Resend</a>
+</p>
+</div>
+<!-- Numeric Keypad (iOS Style) -->
+<div class="mt-auto bg-slate-200/50 dark:bg-slate-900/50 p-2 pb-8 backdrop-blur-sm">
+<div class="grid grid-cols-3 gap-1">
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">1</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">2</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">3</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">4</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">5</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">6</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">7</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">8</button>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">9</button>
+<div class="h-12"></div>
+<button class="flex items-center justify-center h-12 text-2xl font-medium bg-white dark:bg-slate-800 rounded shadow-sm active:bg-slate-300 transition-colors">0</button>
+<button class="flex items-center justify-center h-12 text-2xl bg-transparent active:bg-slate-300 rounded transition-colors">
+<span class="material-symbols-outlined">backspace</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

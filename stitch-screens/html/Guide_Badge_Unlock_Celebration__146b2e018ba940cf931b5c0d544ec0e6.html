@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .confetti-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(25, 127, 230, 0.15) 0%, rgba(17, 25, 33, 0) 70%);
+        }
+        .badge-glow {
+            box-shadow: 0 0 40px rgba(25, 127, 230, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-4">
+<!-- Main Modal Container -->
+<div class="relative flex h-full max-h-[812px] w-full max-w-[375px] flex-col bg-background-light dark:bg-background-dark overflow-hidden rounded-xl shadow-2xl border border-slate-200 dark:border-slate-800">
+<!-- Top App Bar / Close -->
+<div class="flex items-center p-4 justify-between z-10">
+<div class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Thành tựu mới</h2>
+</div>
+<!-- Celebration Content Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-6 pt-2 pb-8 relative">
+<!-- Confetti & Glow Background Decoration -->
+<div class="absolute inset-0 confetti-gradient pointer-events-none"></div>
+<!-- Badge Showcase Component -->
+<div class="relative mb-8 group">
+<!-- Outer Ring Decoration -->
+<div class="absolute inset-0 scale-125 opacity-20 bg-primary rounded-full blur-3xl"></div>
+<!-- Badge Image Container -->
+<div class="relative w-48 h-48 bg-slate-100 dark:bg-slate-800 rounded-full flex items-center justify-center badge-glow border-4 border-primary/30 overflow-hidden">
+<img alt="Biểu tượng huy hiệu Sử gia địa phương vàng rực rỡ" class="w-32 h-32 object-contain" data-alt="Biểu tượng huy hiệu Sử gia địa phương vàng rực rỡ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb4b67TEPRj0Mtzk39wGs15XABZW0tk3n-NmbOYzM_opl1iOkiW3ks37tb0a_p37GevhLywjg88BH5UtS5kSxgU_2-u9xa3xvI1J0U05PpYYP2K-uQS-0LfsijCmlU_4WzrPDht6fs7yo6Vr8ZVFzGsgUURAoeZX_bHR9lV6HTBK7sSH0zhSIADIowGkg5nw4iXPEk8ppditqZW0zMKuYiJwAxb3H28yvbA6iuVUcHRHpwJPja0iaFUSSEWcuElCrF-V9flksPVUw"/>
+</div>
+<!-- Sparkle Icons -->
+<span class="material-symbols-outlined absolute -top-4 -right-2 text-primary text-4xl opacity-80">auto_awesome</span>
+<span class="material-symbols-outlined absolute bottom-4 -left-6 text-primary text-3xl opacity-60">flare</span>
+<span class="material-symbols-outlined absolute -bottom-2 right-4 text-primary text-2xl opacity-70">stars</span>
+</div>
+<!-- Text Content -->
+<div class="text-center space-y-3 z-10">
+<h1 class="text-slate-900 dark:text-white tracking-tight text-4xl font-extrabold leading-tight">
+                    Chúc mừng!
+                </h1>
+<h2 class="text-primary text-xl font-bold leading-snug">
+                    Bạn đã trở thành Sử gia địa phương!
+                </h2>
+<div class="py-4 px-6 bg-primary/10 dark:bg-primary/5 rounded-lg border border-primary/20 mt-4">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">celebration</span>
+                        Ưu đãi đặc quyền của bạn
+                    </p>
+<p class="text-slate-900 dark:text-white text-base font-semibold mt-1">
+                        Giảm 2% phí hoa hồng cho các tour lịch sử
+                    </p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="p-6 space-y-3 bg-white dark:bg-slate-900/50 backdrop-blur-md">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all">
+<span class="material-symbols-outlined">share</span>
+                Chia sẻ lên bảng tin
+            </button>
+<button class="w-full bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold py-4 rounded-xl transition-all">
+                Tuyệt vời
+            </button>
+</div>
+<!-- Decorative Progress Indicator (iOS style) -->
+<div class="flex justify-center pb-2">
+<div class="h-1.5 w-32 bg-slate-300 dark:bg-slate-700 rounded-full opacity-20"></div>
+</div>
+</div>
+</body></html>

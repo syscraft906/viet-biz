@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#197fe6",
+              "background-light": "#f6f7f8",
+              "background-dark": "#111921",
+            },
+            fontFamily: {
+              "display": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-300 dark:bg-slate-950 flex items-center justify-center min-h-screen p-4">
+<!-- Mobile Container Emulator -->
+<div class="relative w-full max-w-[390px] h-[844px] bg-background-light dark:bg-background-dark overflow-hidden rounded-[3rem] border-[8px] border-slate-900 shadow-2xl">
+<!-- App Content (Background) -->
+<div class="absolute inset-0 p-6 flex flex-col gap-6 opacity-40">
+<div class="flex justify-between items-center">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">more_horiz</span>
+</div>
+<div class="h-48 w-full bg-slate-200 dark:bg-slate-800 rounded-xl"></div>
+<div class="space-y-4">
+<div class="h-6 w-3/4 bg-slate-200 dark:bg-slate-800 rounded"></div>
+<div class="h-4 w-1/2 bg-slate-200 dark:bg-slate-800 rounded"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-32 bg-slate-200 dark:bg-slate-800 rounded-xl"></div>
+<div class="h-32 bg-slate-200 dark:bg-slate-800 rounded-xl"></div>
+</div>
+</div>
+<!-- Overlay / Bottom Sheet -->
+<div class="absolute inset-0 bg-black/40 flex flex-col justify-end">
+<div class="bg-background-light dark:bg-background-dark rounded-t-xl overflow-hidden">
+<!-- BottomSheetHandle -->
+<div class="flex flex-col items-stretch">
+<button class="flex h-5 w-full items-center justify-center pt-2">
+<div class="h-1.5 w-10 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</button>
+<div class="flex-1">
+<h4 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal px-4 py-4 text-center">Chia sẻ bộ sưu tập</h4>
+<!-- Collection Preview Card -->
+<div class="px-4 pb-4">
+<div class="flex items-center justify-between gap-4 p-3 rounded-xl bg-primary/5 border border-primary/10">
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">Quán Phở yêu thích</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">12 địa điểm • Đã lưu bởi bạn</p>
+</div>
+<div class="w-20 h-20 bg-center bg-no-repeat bg-cover rounded-lg" data-alt="Traditional Vietnamese beef pho noodle soup bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBtoXXkYSi-kObWULvXWAt5_MgcXifBDKJoorXFTWvbyPH4shI46kF-H_CL_qtjQv8DDcHfx505ffvYQCL3lOMd6h4uEVxipRepovPueolw5VVHXlmUtZNAIly_vxa9gAOWIi53Dm8oIu0DYyZSicr1dB-U8NtUZ5eSyXYzfsufl1HAlhwXmkZnsb4ZQ5wAA9XCuaADqG4moifPYgysZ6kzEibctSroTp2HOiOvEPymwog_YjpYkmfaAZcZy3tvb3PXyGu1om9vAzo");'></div>
+</div>
+</div>
+<!-- Quick Share Contacts -->
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-tight px-4 pb-3 pt-2 uppercase tracking-wider opacity-60">Gửi nhanh</h3>
+<div class="flex items-center px-4 py-3 justify-start gap-4 overflow-x-auto no-scrollbar">
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-full border-2 border-background-light dark:border-background-dark shadow-sm bg-center bg-cover" data-alt="Young man profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRmiUVa3fR20Y93jme-QMvQUc0vAzVbOPAphfzz6-PTBNhgS3Q6ZmahdH8mRnfKvRAno9g0T6y_Xnc4KDcTlYx5pSHrq0QkFWCC7lhotLxn1fvn4fR1S7wHJZ7CPcTf-4BeLJHYu_Emjw80XYoODxjsJfbq9_fHNhKtSnR8cPVUM2A_tUCuDgo_4KbxxtxRGVKo-c27yuqwIb7f_giPbk7zmhiJFs74KPrkl2c7nTde9VNpzwPh0fXdPJWocHWiVqmTgDBFSpyogc')"></div>
+<span class="text-xs text-slate-600 dark:text-slate-400">An</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-full border-2 border-background-light dark:border-background-dark shadow-sm bg-center bg-cover" data-alt="Young woman smiling profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfgN71E-5q4ga0-lQxm4VTu88IW37sSkcba6EnQkolaZ8IfmUGwW0oxYugb6wnKYwHa3E6TS_YyCCp7uJitB6S1A1qZfFbdA2QzvnUlAuAZL4AOvw_hDxBsAVG_nhNEnIGQyx8Qo7ujqviN7G8tAZgA7gl0wlaioUR2Npoaygush5_4uPlIvoYFgw0SWhd0LZHe3yd_vzW-L2Gt8DhwzLbZx4L1QcAAf4CCw2CGsmZDFgHFUmL5bJy_5m5STw7yv9rGBCcAEOqJoI')"></div>
+<span class="text-xs text-slate-600 dark:text-slate-400">Linh</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-full border-2 border-background-light dark:border-background-dark shadow-sm bg-center bg-cover" data-alt="Man with glasses profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8D9deWpM0H8-9JuEHLnaf9XqpCAPeyFMoNYegQ1WgUJO_YjOtSMMisz47vtpLocsr7z8kZM3fvxG1OON60qdqVLdKhe2k85ykYFJ2V2YXy1ZeNtJyzmiU7lSS5NUl2-qibCOa6TwCFp4Y8sTR9kYW5aEfUmwIauDVlbFoJsT65u6gHnIrll1clUjuW7W8oxliR4CG8A4ShR7O3S7D0vz4zHWoMeiRH2MIV1feNHAEdQM1lvI79E43Ke2IYWy47-KjdFYrfi20QL0')"></div>
+<span class="text-xs text-slate-600 dark:text-slate-400">Minh</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-full border-2 border-background-light dark:border-background-dark shadow-sm bg-center bg-cover" data-alt="Woman in office profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAkwJw4fopVBeca91cC5pxnxMzEBg-f3VvxGdFvtk44f6Q15DqIRvkqs2sbfjAF4gZFLR0dMznbhOiDyDwLV880g6Xym-6vyj-xQqy42TTWxw_1pqsz496Q5fWeuSL8HTFS5oHEfUTo5j84gQv2NK0q2mUKjd2MtKL7cMribOME0BjSq58lNXY1qPbBokO-kt3mqQly5YbtWQghdImPmBHRfdYxRDbj-Xs71uiwbhhMCFU6UJr4Ce3O-ZCGDz_x-CLfbb1LB8t5K6g')"></div>
+<span class="text-xs text-slate-600 dark:text-slate-400">Thảo</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500">more_horiz</span>
+</div>
+<span class="text-xs text-slate-600 dark:text-slate-400">Thêm</span>
+</div>
+</div>
+<!-- App Grid -->
+<div class="px-4 pt-6 pb-12">
+<div class="grid grid-cols-4 gap-6">
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 bg-blue-500 rounded-2xl flex items-center justify-center shadow-sm">
+<span class="text-white font-bold text-xl">Z</span>
+</div>
+<span class="text-xs text-slate-700 dark:text-slate-300 font-medium">Zalo</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 bg-gradient-to-br from-blue-400 to-purple-500 rounded-2xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-white text-3xl">chat</span>
+</div>
+<span class="text-xs text-slate-700 dark:text-slate-300 font-medium text-center">Messenger</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 bg-[#1877F2] rounded-2xl flex items-center justify-center shadow-sm">
+<span class="text-white font-bold text-2xl">f</span>
+</div>
+<span class="text-xs text-slate-700 dark:text-slate-300 font-medium">Facebook</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="size-14 bg-slate-200 dark:bg-slate-800 rounded-2xl flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">link</span>
+</div>
+<span class="text-xs text-slate-700 dark:text-slate-300 font-medium">Sao chép</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Safe Area Bottom -->
+<div class="h-8 bg-background-light dark:bg-background-dark"></div>
+</div>
+<!-- iOS Home Indicator -->
+<div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-slate-900/30 dark:bg-slate-100/30 rounded-full"></div>
+</div>
+</body></html>

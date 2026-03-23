@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .checkbox-custom:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation Bar -->
+<div class="sticky top-0 z-20 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center px-4 py-4 justify-between">
+<div class="flex size-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors cursor-pointer text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">So sánh địa điểm</h2>
+</div>
+<!-- Search Section -->
+<div class="px-4 pb-4">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 bg-primary/5 dark:bg-white/5 border border-primary/10">
+<div class="flex items-center justify-center pl-4 text-primary">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full border-none bg-transparent focus:ring-0 text-base font-normal placeholder:text-slate-400 dark:placeholder:text-slate-500" placeholder="Tìm tên địa điểm để so sánh" type="text"/>
+</div>
+</label>
+</div>
+</div>
+<!-- Main Content -->
+<main class="pb-32">
+<div class="px-4 py-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight mb-2">Địa điểm tương tự</h3>
+<p class="text-slate-500 text-sm mb-4">Chọn thêm ít nhất 1 địa điểm để bắt đầu so sánh.</p>
+</div>
+<!-- Business List -->
+<div class="flex flex-col space-y-1">
+<!-- List Item 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 px-4 py-4 hover:bg-primary/5 transition-colors cursor-pointer border-y border-transparent">
+<div class="flex size-6 items-center justify-center shrink-0">
+<input checked="" class="checkbox-custom h-6 w-6 rounded-full border-primary/30 border-2 bg-transparent text-primary focus:ring-0 checked:bg-primary checked:border-primary transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="size-16 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="w-full h-full object-cover" data-alt="Bát phở bò nóng hổi truyền thống" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBraZ0Ua-TVBfTGuPgkrhUdSZy2MCNXqJCH2zv4vMcAfrPEwFjxIBacvecEG8yoZSW_7yiDGMZanqyB_05PDZQOFY2xMAiSfNoUjmaxDsxBfvli2XvLKU9pSaREhohVrFCPVYwlsTOLVmUCBAu5D0t5U6cJ5nb03Wt-8wqFubYpG3VdG1Fa7RLrkry4tAuvGeYJE0TOGVQqG2C08EZRREsMhpeWR7NoWA_ZCBvb2Wfaap3ohFyyMtTPcY3-glBrVY1mNHOhVl5jeBI"/>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-tight line-clamp-1">Phở Thìn Lò Đúc</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal mt-1">13 Lò Đúc, Hai Bà Trưng</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span>
+<span class="text-slate-500 text-xs">0.5 km</span>
+</div>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 px-4 py-4 hover:bg-primary/5 transition-colors cursor-pointer">
+<div class="flex size-6 items-center justify-center shrink-0">
+<input class="checkbox-custom h-6 w-6 rounded-full border-primary/30 border-2 bg-transparent text-primary focus:ring-0 checked:bg-primary checked:border-primary transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="size-16 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="w-full h-full object-cover" data-alt="Món phở truyền thống Việt Nam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRwNvUXGKME6grc9OaXa8KBzTjEg5NFg8T6n2UMIt4SvGiLkbdDxCnMHU_g3Bp3AS8hX-Yb7vd2DStrAhvp4C3mk2u6Amx0miVunHy7GSVl2BhCFay89UoOiORcTP1uNjsm-X2pRVIADNKoFlNuww62n5Wr4q--xKniTJDgyVArcYVG7dBjVLEoA55llsXMZ6uXRYmOdfw1Lqfg90WLZ18yXmhwrHpMSd5-XOKp4plYqxOJrsbwFLGVSYDB3sKyN6GoiES8dviAZM"/>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-tight line-clamp-1">Phở Bát Đàn</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal mt-1">49 Bát Đàn, Hoàn Kiếm</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span>
+<span class="text-slate-500 text-xs">1.2 km</span>
+</div>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 px-4 py-4 hover:bg-primary/5 transition-colors cursor-pointer">
+<div class="flex size-6 items-center justify-center shrink-0">
+<input class="checkbox-custom h-6 w-6 rounded-full border-primary/30 border-2 bg-transparent text-primary focus:ring-0 checked:bg-primary checked:border-primary transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="size-16 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="w-full h-full object-cover" data-alt="Không gian quán phở đông đúc" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXZLsR9ZS5VBUuYP9SQ4ZngrSD7imwAEc6p8bTkOGz1YqnPL2-dlaW9FGqNvyTfC02K82fqyrhO63_vFLDE9j6CR7mnqiMwdwDongIgpJzS2nJBj3Wk7_DwBwWAS3hl1XjKEsjB9N6Q6n_KmTcms1GaAHf5qoD40doHpNf6X2mDx4A-_fpgt_WdS5SJhteUuurrO7HsU9jBYDmR3WvCpBPuU-O5IxJG0Iv8FRKtA8anpWPQHtwfsTZOQTLKSvVbV7c6hfgMEoJW80"/>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-tight line-clamp-1">Phở Gia Truyền</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal mt-1">Hàng Đồng, Hoàn Kiếm</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span>
+<span class="text-slate-500 text-xs">1.5 km</span>
+</div>
+</div>
+</div>
+<!-- List Item 4 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 px-4 py-4 hover:bg-primary/5 transition-colors cursor-pointer">
+<div class="flex size-6 items-center justify-center shrink-0">
+<input class="checkbox-custom h-6 w-6 rounded-full border-primary/30 border-2 bg-transparent text-primary focus:ring-0 checked:bg-primary checked:border-primary transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="size-16 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="w-full h-full object-cover" data-alt="Nước dùng phở bò trong veo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxsE3ywLQ86qd3n5xuP94fMOMD-BZxQOx-iWi8Xa5t98MqG08SGl38cP5u48i07yJry591WwQbM9aAe-JtlY0AmBmA_mzS0Ns2NP-crmJx1c4hnfPSomCnW-CDwIHPNKAN7FOyH1wTgUC5dqs1qPbSh5bSG5g5ivNM6nGlqs3QdJNfWXzfYhPTuUSktRjAw1vlewLz3_czU1509ZNbjS5cQcEbszzd3DvY14vAe2sdhlZc3sHr6a9ZPNMmUJXA9y8fO6R-8deBGAE"/>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-tight line-clamp-1">Phở Lý Quốc Sư</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal mt-1">Phùng Hưng, Hoàn Kiếm</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span>
+<span class="text-slate-500 text-xs">2.1 km</span>
+</div>
+</div>
+</div>
+<!-- List Item 5 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 px-4 py-4 hover:bg-primary/5 transition-colors cursor-pointer">
+<div class="flex size-6 items-center justify-center shrink-0">
+<input class="checkbox-custom h-6 w-6 rounded-full border-primary/30 border-2 bg-transparent text-primary focus:ring-0 checked:bg-primary checked:border-primary transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="size-16 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="w-full h-full object-cover" data-alt="Đĩa rau sống kèm phở" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLOB3NSe2ntcCTyVOohbbq9xrLCPY8RVlhRy3vA4HsUljWl85Ab8Mk0IXcBnUcpKM0uqN6Doat04eJWeuz61fRaUydTDtT912XKBGjrU2pW7biGhBvEWpZ7fwkq600ejLsaPwFipCSCWgo8bdAt1buDcsUtc-lFIjOQjbF1NlzoiURmmjjKBcoBeypHGXQ6vPV8geW0mtfdBR2vkFN1WV_oiI7SikmtXiZMq70n7-hTfKhL_mX5BLCZJZ8y1IGMmV8T2VNwDQHED0"/>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-tight line-clamp-1">Phở Tư Lùn</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal mt-1">Hai Bà Trưng, Hà Nội</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-xs text-primary">location_on</span>
+<span class="text-slate-500 text-xs">2.8 km</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Fixed Bottom CTA -->
+<div class="fixed bottom-0 left-0 right-0 p-4 pb-8 bg-gradient-to-t from-background-light dark:from-background-dark via-background-light/95 dark:via-background-dark/95 to-transparent">
+<div class="flex flex-col gap-4 max-w-md mx-auto">
+<!-- Selected summary -->
+<div class="bg-primary/10 border border-primary/20 rounded-xl px-4 py-2 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+<span class="text-primary font-medium text-sm">Đã chọn 1 địa điểm</span>
+</div>
+<span class="text-primary/70 text-xs uppercase tracking-wider font-bold">1/3 Tối đa</span>
+</div>
+<!-- CTA Button -->
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span>So sánh ngay</span>
+<span class="material-symbols-outlined">compare_arrows</span>
+</button>
+</div>
+</div>
+<!-- Map FAB (Optional UI touch) -->
+<div class="fixed bottom-36 right-4 z-10">
+<button class="size-14 bg-white dark:bg-slate-800 shadow-xl rounded-full flex items-center justify-center border border-primary/10 text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-location="Hanoi">map</span>
+</button>
+</div>
+</body></html>

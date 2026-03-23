@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-star {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl cursor-pointer">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Hoàn thành chuyến đi</h2>
+</div>
+<!-- Header Section -->
+<div class="flex flex-col items-center pt-8 pb-4 px-6">
+<div class="bg-primary/10 dark:bg-primary/20 p-4 rounded-full mb-4">
+<span class="material-symbols-outlined text-primary text-5xl filled-star">verified</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-extrabold leading-tight text-center">Cảm ơn bạn!</h1>
+<p class="text-slate-500 dark:text-slate-400 text-center mt-2 text-sm">Hy vọng bạn đã có một hành trình tuyệt vời tại Việt Nam.</p>
+</div>
+<!-- Tour Summary Card -->
+<div class="p-4">
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-slate-800 p-4 shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="flex flex-[1.5_1.5_0px] flex-col justify-between gap-3">
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-semibold uppercase tracking-wider">Thông tin chuyến đi</p>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight">HDV: Nguyễn Văn A</p>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<p class="text-sm font-normal">Thời lượng: 4 giờ</p>
+</div>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary w-fit">
+<span class="material-symbols-outlined text-base">payments</span>
+<span class="font-bold text-sm">1.200.000đ</span>
+</div>
+</div>
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-xl shrink-0" data-alt="Scenic view of Halong Bay mountains and water" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9_8aHqZV7ODwJp07zcTRgzAYKIXveg3NMBXrepIP_Tf3aAZvGdy3hG0f3nfQ5rR3OW2o9j-8yHpanFKtYOpvkFh0Oo1q7hvTlA8qQJEgDSkTIV4onnJSYLmiSaRYeMnfzqnrExwxfC90yiQzBKOlAFo1hj6qbkLX9Ef5me-mzOlsWncK02IickYVTr_sGlV39vDE3A285GV2MXEaS6er1I9BREOF4oQnOWGErKhdcxf_QxV5W5p2Qjo8CTm14Zj8sUCC3xcq1RIY");'>
+</div>
+</div>
+</div>
+<!-- Review Section -->
+<div class="px-4 py-2">
+<h4 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal mb-4">Bạn thấy hướng dẫn viên thế nào?</h4>
+<!-- Star Rating -->
+<div class="flex justify-center gap-3 mb-6">
+<span class="material-symbols-outlined text-4xl text-primary filled-star cursor-pointer">star</span>
+<span class="material-symbols-outlined text-4xl text-primary filled-star cursor-pointer">star</span>
+<span class="material-symbols-outlined text-4xl text-primary filled-star cursor-pointer">star</span>
+<span class="material-symbols-outlined text-4xl text-primary filled-star cursor-pointer">star</span>
+<span class="material-symbols-outlined text-4xl text-slate-300 dark:text-slate-600 cursor-pointer">star</span>
+</div>
+<!-- Praise Tags -->
+<div class="flex flex-wrap gap-2 mb-6">
+<button class="px-4 py-2 rounded-full border border-primary bg-primary/10 text-primary text-sm font-medium">Nhiệt tình</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium">Kiến thức tốt</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium">Chụp ảnh đẹp</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium">Đúng giờ</button>
+<button class="px-4 py-2 rounded-full border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-sm font-medium">Thân thiện</button>
+</div>
+<!-- Detailed Review TextArea -->
+<div class="mb-6">
+<label class="block text-sm font-bold text-slate-900 dark:text-slate-100 mb-2">Đánh giá chi tiết</label>
+<textarea class="w-full h-32 p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all" placeholder="Chia sẻ trải nghiệm của bạn về chuyến đi này..."></textarea>
+</div>
+<!-- Add Photos -->
+<div class="mb-8">
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100 mb-3">Thêm ảnh kỷ niệm</p>
+<div class="flex gap-3 overflow-x-auto pb-2 scrollbar-hide">
+<div class="min-w-[80px] h-20 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-600 flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/50">
+<span class="material-symbols-outlined text-2xl">add_a_photo</span>
+<span class="text-[10px] mt-1 font-semibold uppercase">Thêm</span>
+</div>
+<div class="min-w-[80px] h-20 rounded-xl bg-center bg-cover border border-slate-100 dark:border-slate-700" data-alt="Vietnamese street food on a colorful plate" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBw7ZEdyvpewCP1SwbmcQdLMYnFQXVZRA4pd6yFRbWu7t3a8n8ZQBeiUT82ka4xgTJgCflvjCmQV3dK_hrz3YBFH2pLybnomQ5mkRYWBlkpumGr1llXqBqwalGrF8LxT93riiCey0cscQegbeu_OgRA4wWaAQem8Ai7g-9556OrPQqbBXEC2WlgEG_13H9mTKc_AQAiiYo_NW6_SjhTbRGCV6dc9NqS2fDfhUkb-h8m6tQF3awwk3FSFsMtKpOlimWau9L0FmIc6Mk");'>
+</div>
+<div class="min-w-[80px] h-20 rounded-xl bg-center bg-cover border border-slate-100 dark:border-slate-700" data-alt="Tourists smiling at a historic pagoda" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBF78sz-_0-7855wIJq6DkeM4zqpx3QOJsoJO9GYy9zE8OvF1jD4bGP8heoJRDqHiMuOQXC8s3URqpnmXxpuFB_oB2cF742k16KnsO2WANy7OeJY9Vd8rscggiBXZ6y3YkJK0UlYiYzSVZm1ArSKumNxBl4wU4HAvmSVm-BN--neFS8lAY3fPhLY-FtGH4fI7tGNtR-PahMgP21YEibP8GkIp4bUHLjOkttJ0uIjgPOMYrXIHxz6A_XjRAecMKdX8FG3HYPME4qtFU");'>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Button -->
+<div class="p-4 mt-auto border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-800/50 backdrop-blur-md sticky bottom-0">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-colors shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+<span>Gửi đánh giá &amp; Kết thúc</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<div class="h-6 bg-background-light dark:bg-background-dark"></div>
+</div>
+</body></html>

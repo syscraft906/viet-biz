@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Request Inbox</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#197fe6",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#111921",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab {
+            border-bottom: 3px solid #197fe6;
+            color: #197fe6;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden shadow-2xl">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-200 dark:border-slate-800 justify-between shrink-0">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Danh sách yêu cầu</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-transparent text-slate-900 dark:text-slate-100 relative">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="bg-white dark:bg-slate-900 shrink-0">
+<div class="flex border-b border-slate-200 dark:border-slate-800 px-4 justify-between">
+<a class="flex flex-col items-center justify-center active-tab pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Mới</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Đã báo giá</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Hoàn thành</p>
+</a>
+</div>
+</div>
+<!-- Request List Scroll Area -->
+<div class="flex-1 overflow-y-auto p-4 space-y-4">
+<!-- Card 1: Urgent -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+<div class="relative w-full aspect-video bg-slate-200 dark:bg-slate-800 overflow-hidden">
+<img alt="Broken pipe leaking water" class="w-full h-full object-cover" data-alt="Close up of a leaking metal water pipe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN1GyACyi362mBQRp002VeuHQCcgIFumk0taur3hgWnAv6o_7BX_PzvaHdz4bpbuygT9z9K0B1NCQ4tgsV6bWeNIFYHJHX-sDOwC86P-UGhCBtnmSpdmKwpPQ88zYEWbZoAVm6pbkcml5c504yVtUkgcawBg8K1pcxOYXCOL0BLYPlcYEiMoIixSv6nYpJ92W8Pg3PoHB-tHHCe1E3Rcte4F9XSo8v1fFw7jlt90cKDCLQeNazsXsVI9Z36BGNXV3qWl_-zP5YgAw"/>
+<div class="absolute top-3 right-3 bg-red-500 text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Khẩn cấp</div>
+<div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                        2.4 km
+                    </div>
+</div>
+<div class="flex flex-col gap-2 p-4">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Sửa rò rỉ nước</h3>
+<span class="text-slate-400 text-xs font-medium uppercase">Hôm nay</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-6 w-6 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">person</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-semibold leading-normal">Khách hàng: Anh Tuấn</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 italic">
+                        "Ống nước bồn rửa mặt bị vỡ gây tràn nước ra sàn nhà, cần xử lý gấp trong sáng nay."
+                    </p>
+<div class="pt-2">
+<button class="w-full flex cursor-pointer items-center justify-center rounded-lg h-11 px-4 bg-primary text-white text-sm font-bold leading-normal transition-opacity hover:opacity-90">
+<span>Xem chi tiết</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Standard -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
+<div class="relative w-full aspect-video bg-slate-200 dark:bg-slate-800 overflow-hidden">
+<img alt="Modern shower head installation" class="w-full h-full object-cover" data-alt="Modern silver shower head in a tiled bathroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa_kJOD2kAPTJ_uhHMGnjURLtHhN44FfmjFPHeVLz6z7d_8vbTPWH5iDDe82qQl39y2NX9E3TEZuJABDG2FpTwVA0Adupc0io4bhKmYXBzL5xOk6firmpTEVXViDy2geTvBm8Tu8YXyiqAAbffOUvwuSe_k_MXWdCE3NiWFGVuuTARuI5C8KHd16wdGpJrJnFhlI50bKy7HZcsXrVCIQ_EiGxpAKsXJbvh6PpYNAqJkYii8nTmejURauY2LtNY5agwwRbknX8Nq7I"/>
+<div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                        5.1 km
+                    </div>
+</div>
+<div class="flex flex-col gap-2 p-4">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Thay vòi hoa sen</h3>
+<span class="text-slate-400 text-xs font-medium uppercase">10:30 AM</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-6 w-6 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">person</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-semibold leading-normal">Khách hàng: Chị Lan</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 italic">
+                        "Vòi sen cũ bị rỉ sét và tia nước yếu, muốn thay sang loại tăng áp mới."
+                    </p>
+<div class="pt-2">
+<button class="w-full flex cursor-pointer items-center justify-center rounded-lg h-11 px-4 bg-primary text-white text-sm font-bold leading-normal transition-opacity hover:opacity-90">
+<span>Xem chi tiết</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Standard -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden opacity-90">
+<div class="relative w-full aspect-video bg-slate-200 dark:bg-slate-800 overflow-hidden">
+<img alt="Electrical panel repair" class="w-full h-full object-cover" data-alt="Open electrical panel with multicolored wires" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvd7TzUEgcb4Y27WMLD08bQll_TBkzUmACfw2GDAsuM-ocmCcddbgHl6PQR21xN42bdsCppQ-oH-7evFY-_YeEzcDXldWQ0IE1ukVaNfywPIAQfUD-4ure5EDxjoLSwjYfrEh3XpE53BrwR2a6CdazvcgaeiaJT2wTEV09RXs15hylJO6-_djduUqKyBiXOAkLLCPsPYqouDRBm1lLgfrKnw1spiZr49tR9v0oPaa9BcRIsMDxTnQx8nAZwCCNTVYXhkr0Ox03dno"/>
+<div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-[11px] px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">location_on</span>
+                        0.8 km
+                    </div>
+</div>
+<div class="flex flex-col gap-2 p-4">
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Sửa bảng điện hỏng</h3>
+<span class="text-slate-400 text-xs font-medium uppercase">Hôm qua</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="h-6 w-6 rounded-full bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">person</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-semibold leading-normal">Khách hàng: Chú Hùng</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 italic">
+                        "Bảng điện có mùi khét và hay bị nhảy aptomat liên tục khi dùng điều hòa."
+                    </p>
+<div class="pt-2">
+<button class="w-full flex cursor-pointer items-center justify-center rounded-lg h-11 px-4 bg-primary text-white text-sm font-bold leading-normal transition-opacity hover:opacity-90">
+<span>Xem chi tiết</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pb-6 pt-2 shrink-0">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined fill-1" style="font-variation-settings: 'FILL' 1;">inbox</span>
+</div>
+<p class="text-xs font-bold leading-normal tracking-[0.015em]">Yêu cầu</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Lịch hẹn</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Báo cáo</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-500 dark:text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Hồ sơ</p>
+</a>
+</div>
+</div>
+</body></html>
